@@ -1,0 +1,122 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN006 | Date: 2026-11-20 | Language: en
+
+Sophie: Hi Lucas, can you hear me okay? The line was a bit crackly when I dialed in.
+
+Lucas: Yes, I can hear you. Sorry, I'm on speakerphone in the office, so if I sound far away that's why. Give me one second, I'm closing the door.
+
+Sophie: No problem at all. Thanks for making time today, I know it's a busy week for you.
+
+Lucas: It's always busy in the coffee world, honestly. Harvest talk, shipping delays, everyone's nervous about something. So yes, fine, let's do it.
+
+Sophie: Great. Just to confirm for the recording, this is an expert network call, you're speaking in your personal capacity, and nothing you say should be attributed to Serra Alta by name without checking with compliance first. Is that still fine?
+
+Lucas: Yes, that's the standard setup and it's fine. I'm not going to say anything I wouldn't say at a trade fair anyway.
+
+Sophie: Perfect. So, for the background, can you tell me a bit about your role and Serra Alta?
+
+Lucas: Sure. I'm the green coffee buyer, so I'm the person who decides what beans we bring into Hamburg, from which origin, at what price, and when. We're a mid-size importer. We're not one of the giants, but we're big enough that roasters take our calls. We source mostly from Brazil and Vietnam, with smaller lots from Colombia and occasionally Central America when the cup profile requires it. I've been here about nine years, before that I was on the trading side at a smaller house in Santos.
+
+Sophie: So you've seen a couple of cycles.
+
+Lucas: More than a couple. You learn to distrust anyone who only started in the last two years. The market has a memory, and it's a short-term memory, which is the problem.
+
+Sophie: Let's start with the Brazil crop, since that's what everyone's asking about. What are you hearing from farmers and cooperatives on the ground right now?
+
+Lucas: Right now the mood is cautiously optimistic, which in coffee means people are not yet saying the word "disaster" out loud. The trees look good in most of the main growing areas. Flowering was reasonable, and the rains came at a useful moment. There's always a but, though. The farmers who had problems with the drought earlier are still rebuilding, and some of the older plantings are being replaced, which takes time before they yield properly.
+
+Sophie: And how does that translate into a number for the next cycle? I know it's early.
+
+Lucas: It is early, and anybody who gives you a precise figure this far out is guessing with a spreadsheet. But my view is that the 2027/28 arabica crop in Brazil will exceed 45 million 60-kg bags. That's my central case. I'd say it's more likely than not, but I wouldn't bet the house on it. Weather can take a lot off in a single frost event.
+
+Sophie: Sorry, could you repeat that last part? I was writing and missed the end of the sentence.
+
+Lucas: Sure. The 2027/28 Brazil arabica crop will exceed 45 million 60-kg bags, that's the central case I'm working with. More likely than not, but weather can still knock it down.
+
+Sophie: Got it, thank you. Does that number surprise you compared with what the market is pricing?
+
+Lucas: Partly. The market has been pricing a tighter balance for a while, because people remember the run of poor years. If the crop comes in where I think, you'd expect the pressure to ease, and that's something the forward curve is only slowly catching up with.
+
+Sophie: Which brings us to prices. Where do you see the arabica futures going over the next period?
+
+Lucas: Okay, so I'm going to be honest, price forecasting is the part I like least. We talk about it internally every week and we're usually wrong by more than we'd like. But the direction I'm thinking about is down. I expect ICE arabica futures to trade below 3 US dollars a pound by the end of June 2027. That's a meaningful move from where things have been, and it depends on the crop I just described, plus stocks in the exchange warehouses coming back up, plus demand softening a little at the retail end.
+
+Sophie: Would you say that's a consensus view among buyers you talk to?
+
+Lucas: No, I'd say it's a minority view among the people I talk to, which is why I'm careful about it. A lot of roasters I know are still pricing as if the high levels are structural. I don't think they are. Some of the premium was driven by panic, and panic fades.
+
+Sophie: Can you walk me through what you're actually doing with your purchasing given that view?
+
+Lucas: We're mostly hedging, not speculating. We don't want to be the importer who's stuck with a lot of expensive green coffee when the market turns. So we're buying in smaller tranches, more often, and we're trying to keep forward cover in place for the roasters who have fixed-price contracts with us. It's boring, but boring is how you survive this business.
+
+Sophie: Let's talk about robusta, because I know that's a big part of what you do too. How much of your robusta now comes from Vietnam?
+
+Lucas: Good question. About a quarter of the company's robusta volume now comes from Vietnam. The rest is spread across a few other origins, including some Indian and African lots, but Vietnam is the anchor. It's been that way for a while, but it has grown as we've built relationships with the exporters in the central highlands.
+
+Sophie: Has the quality of Vietnamese robusta changed over the years?
+
+Lucas: Yes, quite a lot, and that's something people who only know the old reputation don't always appreciate. Ten or fifteen years ago a lot of Vietnamese robusta was pretty rough, inconsistent moisture, lots of defects. Now the top lots are very clean, and the better exporters do proper sorting and screen sizes. It's still a commodity in many ways, but the spread between a good lot and a bad lot is narrower than it used to be.
+
+Sophie: Okay, I want to ask about how roasters are using robusta. Is there a shift happening?
+
+Lucas: Yes, and this is one of the more important trends, I think. Roasters are blending more robusta because the arabica premium has made arabica-heavy blends unaffordable for a lot of them. When the gap between arabica and robusta widens that much, the cost of a blend with a high arabica share becomes hard to defend on a shelf price. So they move a few percentage points, I mean, they move the blend ratio toward robusta, and they try to hide it with better processing and roasting. Some of them are quite good at it now.
+
+Sophie: Sorry, did you say a few percentage points? I want to make sure I don't attribute a number to you that you didn't give.
+
+Lucas: No, sorry, that was me being loose. I didn't mean a specific figure. I just meant they move the ratio a bit. I don't have a number I'd stand behind for that, so please don't write one down.
+
+Sophie: Understood, I'll note it as directional only. So what's driving the price gap that's forcing that shift?
+
+Lucas: Mostly the arabica side. Arabica has had a much bigger run, and the premium has been high for long enough that roasters have had to change behaviour. Robusta has been more stable, relatively speaking, partly because the Vietnamese crop has been decent and partly because there's been less speculative money in it. So when you put them side by side, a lot of people have simply done the maths.
+
+Sophie: Let's move on to regulation. I know the EUDR is a big thing for you. How are you preparing for it?
+
+Lucas: It's been a lot of work, honestly, and a lot of it has been unglamorous. We've had to map which farms our coffee comes from, collect the geolocation data, and link that to the lots we ship. For the larger estates and cooperatives, that's doable, they have decent systems and staff who understand it. For the smallholders, it's much harder.
+
+Sophie: Can you say a bit more about that? What's the core problem?
+
+Lucas: So, the EUDR is the right idea. I want to be clear about that, because people in the trade sometimes sound like they're against deforestation rules, and that's not my position at all. Nobody wants coffee that's grown on cleared forest. The problem is that the geolocation paperwork is badly designed for smallholder coffee. It assumes that every farm has a clean, precise plot boundary and a person who can file data in the right format. In reality, a lot of smallholders have a few hectares scattered across a hillside, they don't have a formal title, and they may not have a smartphone with good signal. The system is asking them to do something that the current infrastructure just doesn't support.
+
+Sophie: What happens to those farmers in practice, if the paperwork is that difficult?
+
+Lucas: The risk is that they get pushed out of the supply chain, not because their coffee is bad or deforested, but because the cost of compliance is too high for the buyer to handle them. Exporters will start favouring larger suppliers who can produce the data easily. That would be a shame, because a lot of those smallholders are farming in ways that actually protect tree cover, shade-grown, mixed systems. The rule could end up rewarding the wrong producers.
+
+Sophie: Do you think the regulators understand that?
+
+Lucas: Some do, some clearly don't. I've been on calls where it's obvious the people designing the systems have never visited a coffee farm. And I say that with respect, they're under political pressure too. But the practical effect is what matters to me. If the system is too clumsy, people will try to game it, or they'll simply stop buying from smaller producers, and neither outcome is what the EU says it wants.
+
+Sophie: Has the EUDR changed how you're pricing the coffee?
+
+Lucas: Not yet in any direct way that I can show you on an invoice. But our exporters are already adding costs for the traceability work, and some of them are quietly saying they'll pass that on. I think in the next period you'll see a premium for compliant lots, and some of that will show up in the price of smaller-origin coffees.
+
+Sophie: Sorry, I'm going to interrupt for a second. Did I hear you say the premium would be large?
+
+Lucas: No, I didn't say large, and I don't have a size for it. I just think there will be a premium. Please don't put a magnitude on it.
+
+Sophie: Noted. Going back to the market for a moment, what would make you change your view on the crop?
+
+Lucas: Two things would make me revise. One is a frost event in the southern growing areas during the winter period. That's the classic risk and it's always there. The other is more boring: if the rains in the spring are patchy, the fruit set can suffer, and that shows up in the numbers much later. I'd watch the flowering reports and the farm-level surveys more than the headline forecasts, honestly.
+
+Sophie: And on the Vietnam side, anything similar?
+
+Lucas: Weather again, mostly. Vietnam can have heavy rains at the wrong time and that affects drying and quality. The other factor is the exporters' stocks. If they're holding back, prices can firm up quickly, even when the crop looks fine.
+
+Sophie: Right. Let me ask you a broader question. Where do you think the industry will be in a couple of years?
+
+Lucas: I think we'll see a bit of normalisation. The shock of the last period has made roasters more aware of supply risk, so they're diversifying their origins and their blends. I also think the trade will get more transparent, partly because of the traceability requirements. That's not all bad. The smaller players who can prove where their coffee comes from may have an advantage, if the system doesn't squeeze them out first.
+
+Sophie: That's helpful. Is there anything I should ask you that I haven't?
+
+Lucas: Maybe the shipping side. Freight has been erratic and that adds a layer of cost and timing risk that people underestimate. But that's a separate conversation, and I'd rather not guess on freight rates on a recorded line.
+
+Sophie: Fair enough. I think I have what I need. Thank you, Lucas, this has been really useful.
+
+Lucas: You're welcome. Send me the summary before it goes anywhere, would you? I'd like to check that I didn't say anything too strong about the market.
+
+Sophie: Of course, I'll send the transcript notes to you through the network for review. Thanks again, and enjoy the rest of your week.
+
+Lucas: You too. Speak soon, and good luck with the rest of your calls.
+
+Sophie: Thanks, bye.
+
+Lucas: Bye.

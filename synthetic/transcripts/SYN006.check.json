@@ -1,0 +1,32 @@
+[
+  {
+    "id": "F1",
+    "present": true,
+    "faithful": true,
+    "quote": "the 2027/28 arabica crop in Brazil will exceed 45 million 60-kg bags. That's my central case. I'd say it's more likely than not, but I wouldn't bet the house on it."
+  },
+  {
+    "id": "F2",
+    "present": true,
+    "faithful": true,
+    "quote": "I expect ICE arabica futures to trade below 3 US dollars a pound by the end of June 2027."
+  },
+  {
+    "id": "F3",
+    "present": true,
+    "faithful": true,
+    "quote": "About a quarter of the company's robusta volume now comes from Vietnam."
+  },
+  {
+    "id": "F4",
+    "present": true,
+    "faithful": false,
+    "quote": "Roasters are blending more robusta because the arabica premium has made arabica-heavy blends unaffordable for a lot of them."
+  },
+  {
+    "id": "F5",
+    "present": true,
+    "faithful": true,
+    "quote": "So, the EUDR is the right idea. ... the geolocation paperwork is badly designed for smallholder coffee."
+  }
+]

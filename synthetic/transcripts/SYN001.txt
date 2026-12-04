@@ -1,0 +1,130 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN001 | Date: 2026-01-15 | Language: en
+
+Sophie: Hi Harun, can you hear me okay? The line sounded a bit echoey when we connected.
+
+Harun: Yes, hello, I can hear you. Sorry, I moved to the small meeting room because the open office is chaos today. Can you hear me properly?
+
+Sophie: Perfect, much better. Thanks for making time. Before we start, I just need to read the standard notice. This call is being recorded for our compliance records. Our notes are for internal research only, and we won't attribute anything to Lintas Nabati Trading by name in anything we distribute. You're free to decline any question, and you can ask me to strike something you said. Is that all fine?
+
+Harun: Yes, that's fine. Your compliance people are very thorough, I like that.
+
+Sophie: They would be upset if I skipped it. So, how's Medan treating you this week?
+
+Harun: Wet. It's the rainy season, so every afternoon it floods somewhere on the main road to the port and everyone is late. My drivers now plan their whole day around the rain clouds. Honestly, it's the only thing I can control. The palm oil I can't control at all.
+
+Sophie: I think that's a good place to start actually. Can you give me a quick sense of what Lintas Nabati does day to day? I have your website open but it's a bit thin.
+
+Harun: Sure. We're a trader. We buy crude palm oil and palm kernel from mills, mostly in North Sumatra and a bit in Riau, and we sell to refiners and some food and oleochemical buyers, both here and in Europe and South Asia. We don't own plantations. We own some storage tanks at a terminal, and we have a small fleet of trucks, but mostly we're a logistics and credit business with a trading desk on top. I run that desk. So I'm the one who gets the calls when a buyer wants a cargo at a price that doesn't make sense.
+
+Sophie: And how big is the desk, roughly? Just the sense of it, you don't need to be exact.
+
+Harun: We're mid-sized. In Indonesia, if you talk to the big groups, we're small. In Europe people have never heard of us. We move a meaningful amount each month, but it's not the scale of the majors.
+
+Sophie: Fair enough. Let's go to the supply picture, which is what the clients really want to hear about. Starting broad: how do you see Malaysian production this year?
+
+Harun: Okay, so Malaysia is the benchmark for everyone. My view is that Malaysian crude palm oil production for the full year 2026 will come in around 19.5 million tonnes. That's my central case. I'd say it's a fairly ordinary year, not a big rebound. The trees that were stressed by the dry spell a while back are still recovering, and labour is still tight on the estates, so I don't expect a surprise either way.
+
+Sophie: When you say ordinary, is that flat on last year, or...?
+
+Harun: Honestly, I'd say flat-ish. The Malaysian statistics are always a bit messy, the revisions come later, and the market sometimes forgets that. So I'd focus on the direction rather than the exact figure. But 19.5 is what I'm working with.
+
+Sophie: Got it. Now, a big question for us is demand policy. What's your read on Indonesia's biodiesel programme?
+
+Harun: Oh, everyone's favourite topic. Yes, so Indonesia will implement B50 biodiesel blending in the second half of 2026. I think that's now the planning assumption at the ministry and at the big refiners, and the money is behind it, because the subsidy fund needs the domestic blend to pull oil out of the export pipe. Whether it runs on time is always the question. Delays are normal here. But I'd be surprised if the official date moved much.
+
+Sophie: And what does that do to exports, in your view?
+
+Harun: Mostly it takes volume out of exports and keeps more at home. Our exporter customers hate it, but the domestic buyers like it. For a trader like us, the volatility is the thing. When a new blend date gets announced, the spreads move before the cargo moves, so you need a lot of inventory discipline.
+
+Sophie: Okay. Let's shift to the farmer side, because I know that's where you spend a lot of time. What share of your fresh fruit bunch purchases come from smallholders?
+
+Harun: About 40 percent of the fresh fruit bunches our mills buy come from independent smallholders. So a big chunk. The rest is from estates, company-owned plantations and some plantations under contract. The smallholder share is high in North Sumatra. It's the reality of the region, the smallholders are everywhere, they have one or two hectares, sometimes less, and they sell to whichever mill is nearest and pays on time.
+
+Sophie: And that's been stable?
+
+Harun: Stable-ish. It moves around with the price, because when prices are high, more people plant, and when they're low, some stop harvesting properly. But it's been around that level for a while.
+
+Sophie: You mentioned yields earlier in our pre-call notes. What's happening on the productivity side for those smallholders?
+
+Harun: So this is my worry. The replanting gap is building. A lot of the trees planted in the big replanting wave are now old, and the farmers didn't replant on time because they couldn't afford the seedlings or because the price wasn't there. Once the replanting gap bites, yields on North Sumatra smallholdings will drop by more than 10 percent. I think that's a realistic number, not a worst case. The estates can afford to replant, the smallholders often can't, so it's a structural problem.
+
+Sophie: Right, and that's a fairly strong statement. Are you confident in that, or is it more of a feeling?
+
+Harun: It's a feeling backed by what I see at the weighbridges. Fruit weights per hectare are falling in the villages I visit. I don't have a perfect data series, I'm not going to pretend I do. But the drivers tell me the same thing every month.
+
+Sophie: Okay, that's useful colour. Let's talk about certification, because I think a lot of our clients want to understand the price gap. How does certification affect what you pay for fruit?
+
+Harun: Yes, this is the bit people don't understand. Mills pay less for fruit from uncertified smallholders, and the reason is simple. That oil cannot be sold into segregated RSPO supply chains. So if the fruit comes from a farmer who isn't in a certified group, the mill's oil is only good for the commodity market, and the commodity market pays less. So the mill passes that discount back to the farmer. It's not really a moral thing, it's just arithmetic.
+
+Sophie: So the premium is there for the certified stuff.
+
+Harun: Yes, but not every farmer can get certified. Smallholder certification costs time and money, and the paperwork is a burden. A lot of farmers are in groups, and the groups have to be managed. So there's a real gap, and the gap is widening, I'd say, because the buyers are getting stricter.
+
+Sophie: Which brings us to the EU. I know you've been preparing for the regulation. Where has Lintas Nabati got to on EUDR?
+
+Harun: Right. So in 2025 the company moved to sourcing only from mills with GPS-mapped plantations, to prepare for EUDR. That was a big internal decision, because it meant dropping some suppliers who didn't have clean maps. We lost some volume, honestly. But our European customers wanted it, and it's cheaper to do it now than to scramble later.
+
+Sophie: How hard was the mapping process? Was it the farmers themselves doing it, or your team?
+
+Harun: Both, and it was messy. The mills did most of the heavy lifting, but a lot of the maps were drawn by hand in villages, and then we had to check them against satellite images. Some of the boundaries overlap with forest land or with neighbours' plots, and that's where it gets complicated. We had to make a lot of judgment calls, and I'm not sure all of them will survive an audit.
+
+Sophie: That's interesting. What's your personal view on the regulation itself? I know you have to be careful with what you say publicly.
+
+Harun: No, you can say what you want on this call, I'm not quoting myself in the newspaper. My honest view: EUDR is a well-meaning law that will mostly end up punishing smallholders. The people in Brussels want no deforestation, and nobody here disagrees with that. But the way it's designed, the compliance burden falls on the first buyer and then the chain pushes it down. The big mills can absorb it. The smallholder with two hectares can't produce a geolocation file with a laptop and a lawyer. So they'll be the ones who lose access, not the estates.
+
+Sophie: Do you see that happening already?
+
+Harun: A bit. Some of the middlemen in the villages have stopped buying from farmers who don't have clean titles. That's already a problem. The farmers still need to sell, so they sell to whoever will still take the fruit, usually at a lower price, and sometimes to places with less oversight. That's the irony.
+
+Sophie: So the regulation could push volume into less transparent channels.
+
+Harun: Potentially, yes. That's the risk I worry about. I don't think anyone in Europe wants that, but the incentives are there.
+
+Sophie: Let me ask about timing. Do you expect the EU to keep the current enforcement timeline?
+
+Harun: That's the million-dollar question. My guess, and it's only a guess, is that the EU will again delay EUDR enforcement for small companies. They've done it before, and the political pressure from member states who have small operators is still there. I wouldn't bet the business on it, but if I had to put money on something, I'd put it on another delay for the smaller players.
+
+Sophie: Would that delay include the traders like you, or mainly the downstream importers?
+
+Harun: Hard to say. I think the smaller importers would be the ones who get breathing room. For us, we're already compliant on our own book, so a delay doesn't change our operations much. It changes the pressure we feel from customers, though, because some of them will relax their timelines too.
+
+Sophie: Okay. Let's move to the market and prices. How has the palm olein discount to soybean oil been behaving?
+
+Harun: The discount has been wide for a while, which is good for the Indian and Chinese buyers who prefer olein for cooking. My view is that the palm olein discount to soybean oil will narrow to below 50 US dollars a tonne by the end of the second quarter of 2026. So a fairly quick compression. The main reason is that soybean oil has its own story, with the US biofuel demand, and that supports the soy side. Palm has to find the buyer, and if the discount doesn't close, the palm is harder to sell.
+
+Sophie: Do you think that's consensus, or are you a bit out on a limb?
+
+Harun: I'd say I'm slightly ahead of consensus. Most people I speak to think the discount stays wide longer. But I've been wrong before, and the market is fast when it moves.
+
+Sophie: And what about the refiners? How are they doing?
+
+Harun: Refining margins will stay under pressure. That's my honest view. The refiners in our region are working with thin spreads, the cost of energy and the freight have been awkward, and the end demand from food manufacturers hasn't been as strong as they hoped. So they're trying to hold volume and accept lower margins, which means they're careful about what they buy from us.
+
+Sophie: That makes sense. Sorry, one quick check on the B50 point we talked about earlier. Would the domestic blend change refining demand as well?
+
+Harun: Hmm, yes, a bit. More blending means more feedstock for the biodiesel plants, and the refiners who supply crude to those plants get a bit of support. But it doesn't rescue the refining margin for the food-grade side, which is the part I'm talking about. So it's a mixed picture.
+
+Sophie: Got it. Last area I want to cover: how do you see the next year for the trading business itself? Is there anything you'd flag for our clients?
+
+Harun: Honestly, my main worry is that the compliance costs keep rising faster than the premiums. We're investing in mapping, audit trails, and staff, and the buyers are not always willing to pay for it. If you're a mid-size trader, you can't simply pass that on. So we'll probably consolidate, and I'd expect more of the small mills to sell out or to team up with bigger groups.
+
+Sophie: Would that mean fewer independent traders over time?
+
+Harun: I think so, yes. It's getting harder to be independent in this business. You need software, you need lawyers, you need a relationship with a bank that understands the risk. Those things cost money, and the economics of a small trader are tight.
+
+Sophie: That's a sobering view. Thank you. Is there anything I should have asked but didn't?
+
+Harun: Hmm. Maybe ask about labour. Half the problem on the estates and smallholdings is people. The young people in the villages don't want to work the harvest, they go to the cities or to Malaysia, and then the fruit sits on the tree too long. That affects quality and it affects what the mill can pay. Nobody talks about that enough.
+
+Sophie: That's a great point, and I'll make sure our notes include it. Would you be comfortable with us following up later in the quarter?
+
+Harun: Sure, you can contact my assistant, she handles the calendar. Just send it in writing, because my WhatsApp is a mess.
+
+Sophie: Will do. Thanks very much, Harun, this has been really helpful. I hope the rain lets up for you.
+
+Harun: Me too. Thank you, Sophie. Good luck with the notes, and tell your compliance team I said hello.
+
+Sophie: I will. Bye for now.
+
+Harun: Bye.

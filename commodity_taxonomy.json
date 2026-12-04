@@ -1,0 +1,204 @@
+{
+  "description": "Complete 3-level commodity taxonomy for expert tagging",
+  "metadata": {
+    "total_categories": 24,
+    "total_commodities": 144,
+    "total_derivatives": 885,
+    "version": "1.1",
+    "last_updated": "2026-11-24"
+  },
+  "taxonomy": {
+    "Grains": {
+      "All Grains Commodities": ["General"],
+      "Corn": ["All Corn Derivatives", "Corn grain", "Cornmeal", "Corn flour", "Corn starch", "Corn gluten meal", "Animal feed (whole/ground)", "DDGS (ethanol by-product)", "Ethanol (fuel)", "High-fructose corn syrup (HFCS)", "Bioplastics"],
+      "Wheat": ["All Wheat Derivatives", "Wheat grain", "Wheat flour", "Semolina", "Wheat bran", "Wheat germ", "Vital wheat gluten", "Wheat starch", "Animal feed", "Ethanol (fuel)", "Bakery ingredient mixes"],
+      "Hops": ["All Hops Derivatives", "Dried whole cones", "Pellets", "Hop extracts (CO₂, ethanol, etc.)", "Hop oils", "Spent hops (feed / compost)"],
+      "Rice": ["All Rice Derivatives", "Brown rice", "White rice", "Broken rice", "Rice flour", "Rice starch", "Rice bran", "Rice bran oil", "Rice husk", "Rice milk", "Animal feed"],
+      "Barley": ["All Barley Derivatives", "Feed barley grain", "Malting barley grain", "Pearled barley", "Barley flour", "Malt", "Beer", "Spent grain (brewing residues)", "Animal feed"],
+      "Oats": ["All Oats Derivatives", "Oat grain", "Oat groats", "Oatmeal", "Oat flour", "Oat milk", "Oat hulls", "Animal feed"],
+      "Sorghum": ["All Sorghum Derivatives", "Sorghum grain", "Cleaned grain", "Sorghum flour", "Syrup (sweet sorghum)", "Animal feed", "Ethanol (fuel)", "DDGS (sorghum ethanol by-product)", "Spent grain (brewing residues)"],
+      "Millet": ["All Millet Derivatives", "Millet grain", "Millet flour", "Porridge", "Beer", "Snacks", "Animal feed"],
+      "Rye": ["All Rye Derivatives", "Rye grain", "Rye flour", "Rye bread", "Animal feed", "Ethanol (fuel)", "Whiskey"],
+      "Triticale": ["All Triticale Derivatives", "Triticale grain", "Triticale flour", "Forage", "Animal feed", "Ethanol (fuel)"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Oilseeds": {
+      "All Oilseeds Commodities": ["General"],
+      "Soybean": ["All Soybean Derivatives", "Soybean grain", "Soybean meal", "Crude soybean oil", "Refined soybean oil", "Soy flour", "Textured soy protein (TSP)", "Soy protein isolate", "Lecithin", "Tofu", "Soy milk", "Biodiesel", "Oleochemicals"],
+      "Sunflower": ["All Sunflower Derivatives", "Sunflower grain", "Sunflower meal", "Crude sunflower oil", "Refined sunflower oil", "Margarine", "Animal feed", "Oleochemicals"],
+      "Canola-Colza": ["All Canola Derivatives", "Canola grain", "Canola meal", "Crude canola oil", "Refined canola oil", "Biodiesel", "Oleochemicals", "Animal feed"],
+      "Palm Kernel": ["All Palm Kernel Derivatives", "Palm Kernel grain", "Palm kernel cake", "Crude palm kernel oil", "Refined PKO", "Palm kernel olein", "Palm kernel stearin", "Hydrogenated palm kernel oil", "Fatty acids", "Soap", "Cosmetics", "Biodiesel", "Animal feed"],
+      "Palm Oil": ["All Palm Oil Derivatives", "Fresh fruit bunches (FFB)", "Crude palm oil (CPO)", "Refined palm oil (RBD)", "Palm olein", "Palm stearin", "Palm fatty acid distillate (PFAD)", "Hydrogenated palm oil", "Fatty acids", "Fatty alcohols", "Glycerin", "Surfactants", "Biodiesel", "Oleochemicals", "Animal feed"],
+      "Coconut Oil": ["All Coconut Oil Derivatives", "Copra", "Crude coconut oil", "Refined coconut oil (RBD)", "Virgin coconut oil", "Coconut meal", "Fatty acids", "Fatty alcohols", "Glycerin", "Oleochemicals", "Cosmetics", "Animal feed"],
+      "Peanut": ["All Peanut Derivatives", "Peanut grain", "Peanut cake", "Crude peanut oil", "Refined peanut oil", "Peanut flour", "Roasted peanuts", "Peanut paste", "Confectionery", "Animal feed"],
+      "Cottonseed": ["All Cottonseed Derivatives", "Cotton grain", "Cottonseed meal", "Crude cottonseed oil", "Refined cottonseed oil", "Soap", "Oleochemicals", "Animal feed"],
+      "Flaxseed-linseed": ["All Flaxseed Derivatives", "Flaxseed grain", "Flax meal", "Crude linseed oil", "Refined linseed oil", "Nutraceuticals", "Paints", "Feed"],
+      "Sesame": ["All Sesame Derivatives", "Sesame seeds", "Sesame meal", "Crude sesame oil", "Tahini", "Roasted seeds", "Bakery ingredients", "Animal feed"],
+      "Safflower": ["All Safflower Derivatives", "Safflower grains", "Safflower meal", "Crude safflower oil", "Refined safflower oil", "Birdseed", "Cosmetics", "Animal feed"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Pulses": {
+      "All Pulses Commodities": ["General"],
+      "Lentils": ["All Lentils Derivatives", "Whole lentils", "Split lentils", "Lentil flour", "Canned lentils", "Protein isolate", "Animal feed"],
+      "Chickpeas": ["All Chickpeas Derivatives", "Whole chickpeas", "Chickpea flour", "Roasted chickpeas", "Hummus", "Protein isolate", "Animal feed"],
+      "Dry Beans": ["All Dry Beans Derivatives", "Whole beans", "Bean flour", "Canned beans", "Protein powders", "Textured protein", "Animal feed"],
+      "Dry Peas": ["All Dry Peas Derivatives", "Whole peas", "Pea flour", "Pea starch", "Pea protein", "Pea fiber", "Aquafeed", "Animal feed"],
+      "Lupins": ["All Lupins Derivatives", "Lupin grain", "Lupin flour", "Protein isolate", "Gluten-free ingredients", "Animal feed"],
+      "Mung Beans": ["All Mung Beans Derivatives", "Whole mung beans", "Bean sprouts", "Mung bean flour", "Noodles", "Starch", "Animal feed"],
+      "Pigeon Peas": ["All Pigeon Peas Derivatives", "Whole pigeon peas", "Split dhal", "Protein flour", "Animal feed"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Sugar": {
+      "All Sugar Commodities": ["General"],
+      "Sugarcane": ["All Sugarcane Derivatives", "Raw sugar", "Refined sugar", "Molasses", "Bagasse", "Ethanol (fuel)", "Rum", "Paper pulp", "Animal feed"],
+      "Sugar beet": ["All Sugar beet Derivatives", "Raw sugar beet", "Refined sugar", "Beet pulp", "Beet molasses", "Ethanol (fuel)", "Animal feed"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Coffee": {
+      "All Coffee Commodities": ["General"],
+      "Coffee": ["All Coffee Derivatives", "Green beans", "Roasted coffee", "Roasted & ground coffee", "Instant coffee", "Coffee extracts", "Coffee oil", "Cascara", "Spent grounds (compost)"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Livestock": {
+      "All Livestock Commodities": ["General"],
+      "Beef Cattle": ["All Beef Cattle Derivatives", "Carcass beef", "Beef cuts", "Leather", "Tallow", "Bone meal", "Gelatin", "Collagen", "Blood meal"],
+      "Pork": ["All Pork Derivatives", "Carcass pork", "Pork cuts", "Bacon", "Sausage", "Lard", "Leather", "Bristles", "Gelatin", "Casings"],
+      "Poultry": ["All Poultry Derivatives", "Whole chicken", "Chicken cuts", "Processed meat", "Eggs", "Feathers", "Bone meal", "Blood meal", "Pet food"],
+      "Sheep/Goat": ["All Sheep/Goat Derivatives", "Carcass meat", "Meat cuts", "Wool", "Hides", "Lanolin", "Bone meal"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Dairy": {
+      "All Dairy Commodities": ["General"],
+      "Cow Milk": ["All Cow Milk Derivatives", "Fluid milk", "Cream", "Butter", "Cheese", "Yogurt", "Milk powder", "Whey", "Casein", "Lactose"],
+      "Goat Milk": ["All Goat Milk Derivatives", "Fluid goat milk", "Goat cheese", "Goat yogurt", "Goat milk powder", "Infant formula"],
+      "Buffalo Milk": ["All Buffalo Milk Derivatives", "Fluid buffalo milk", "Paneer", "Butterfat products", "Ghee", "Buffalo milk powder"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Fruits": {
+      "All Fruits Commodities": ["General"],
+      "Apples": ["All Apples Derivatives", "Fresh apples", "Apple juice", "Apple puree", "Cider", "Vinegar", "Dried apples", "Pomace"],
+      "Bananas": ["All Bananas Derivatives", "Fresh bananas", "Banana puree", "Banana chips", "Banana flour", "Dried bananas"],
+      "Citrus": ["All Citrus Derivatives", "Fresh citrus", "Citrus juice", "Peel oil", "Citrus oil", "Pectin", "Marmalade"],
+      "Grapes": ["All Grapes Derivatives", "Grape must", "Wine", "Raisins", "Grape juice", "Grape pomace", "Tartaric acid", "Grape seed oil", "Vinegar"],
+      "Mangoes": ["All Mangoes Derivatives", "Fresh mango", "Mango puree", "Mango juice", "Concentrate", "Dried mango"],
+      "Pineapples": ["All Pineapples Derivatives", "Fresh pineapple", "Pineapple juice", "Canned pineapple", "Dried pineapple", "Vinegar"],
+      "Berries": ["All Berries Derivatives", "Fresh berries", "Frozen berries", "Berry juice", "Puree", "Extracts", "Dried berries"],
+      "Blueberries": ["All Blueberries Derivatives", "Fresh blueberries", "Frozen blueberries", "Blueberry juice", "Blueberry puree", "Dried blueberries", "Extracts"],
+      "Tomatoes": ["All Tomatoes Derivatives", "Fresh tomatoes", "Tomato paste", "Canned tomatoes", "Tomato juice", "Tomato puree", "Ketchup", "Dried tomato"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Legumes": {
+      "All Legumes Commodities": ["General"],
+      "Green Beans": ["All Green Beans Derivatives", "Fresh green beans", "Frozen green beans", "Canned green beans", "Puree", "Feed residue"],
+      "Fresh Peas": ["All Fresh Peas Derivatives", "Fresh peas", "Frozen peas", "Canned peas", "Puree", "Feed residue"],
+      "Broad Beans": ["All Broad Beans Derivatives", "Whole broad beans", "Cooked beans", "Broad bean flour", "Protein isolate", "Feed"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Spices": {
+      "All Spices Commodities": ["General"],
+      "Black Pepper": ["All Black Pepper Derivatives", "Whole peppercorns", "Cracked pepper", "Ground pepper", "Pepper oil", "Oleoresin"],
+      "Chili Peppers": ["All Chili Peppers Derivatives", "Whole dried chili", "Chili flakes", "Chili powder", "Paprika", "Capsaicin extract"],
+      "Turmeric": ["All Turmeric Derivatives", "Dried turmeric", "Turmeric powder", "Curcumin extract", "Dye", "Medicinal products"],
+      "Ginger": ["All Ginger Derivatives", "Fresh ginger", "Dried ginger slices", "Powdered ginger", "Ginger oil", "Ginger extracts"],
+      "Cinnamon": ["All Cinnamon Derivatives", "Cinnamon sticks", "Ground cinnamon", "Cinnamon oil"],
+      "Cloves": ["All Cloves Derivatives", "Whole cloves", "Ground cloves", "Clove oil", "Oleoresin"],
+      "Cardamom": ["All Cardamom Derivatives", "Whole pods", "Seeds", "Ground cardamom", "Essential oil"],
+      "Saffron": ["All Saffron Derivatives", "Dried threads", "Ground saffron", "Saffron extract"],
+      "Wasabi": ["All Wasabi Derivatives", "Fresh rhizome", "Grated wasabi", "Wasabi powder", "Condiments"],
+      "Horseradish": ["All Horseradish Derivatives", "Fresh root", "Grated horseradish", "Horseradish powder", "Prepared sauces"]
+    },
+    "Nuts": {
+      "All Nuts Commodities": ["General"],
+      "Almonds": ["All Almonds Derivatives", "In-shell almonds", "Shelled kernels", "Blanched almonds", "Almond milk", "Almond flour", "Almond oil"],
+      "Walnuts": ["All Walnuts Derivatives", "In-shell walnuts", "Walnut kernels", "Walnut oil", "Walnut flour"],
+      "Hazelnuts": ["All Hazelnuts Derivatives", "In-shell hazelnuts", "Shelled kernels", "Roasted hazelnuts", "Hazelnut flour", "Hazelnut spread", "Hazelnut oil"],
+      "Cashews": ["All Cashews Derivatives", "Raw cashews", "Roasted cashews", "Cashew butter", "Cashew flour", "Cashew oil"],
+      "Pistachios": ["All Pistachios Derivatives", "In-shell pistachios", "Shelled pistachios", "Pistachio paste", "Pistachio flour"],
+      "Brazil Nuts": ["All Brazil Nuts Derivatives", "In-shell Brazil nuts", "Kernels", "Brazil nut oil", "Brazil nut flour"],
+      "Macadamia": ["All Macadamia Derivatives", "In-shell macadamia", "Kernels", "Roasted macadamia", "Macadamia oil", "Macadamia flour"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Wine": {
+      "All Wine Commodities": ["General"],
+      "Grapes": ["All Grapes Derivatives", "Grape must", "Wine", "Grape pomace", "Tartaric acid", "Grape seed oil", "Vinegar"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Cotton": {
+      "All Cotton Commodities": ["General"],
+      "Cotton": ["All Cotton Derivatives", "Cotton lint", "Yarn", "Textiles", "Linters", "Cottonseed oil", "Cottonseed meal", "Animal feed", "Oleochemicals", "Paper"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Rubber": {
+      "All Rubber Commodities": ["General"],
+      "Natural Rubber": ["All Natural Rubber Derivatives", "Latex", "Ribbed smoked sheets", "Crepe rubber", "Vulcanized rubber", "Tires", "Gloves", "Footwear", "Hoses", "Adhesives", "Coatings"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Hemp": {
+      "All Hemp Commodities": ["General"],
+      "Industrial Hemp": ["All Industrial Hemp Derivatives", "Hemp stalks", "Hemp fiber", "Hemp hurds", "Hemp seeds", "Hemp seed oil", "Hemp protein", "CBD extract", "Biomass", "Paper", "Bioplastics", "Animal bedding"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Tea": {
+      "All Tea Commodities": ["General"],
+      "Tea Leaves": ["All Tea Leaves Derivatives", "Raw leaf", "Black tea", "Green tea", "Oolong tea", "White tea", "Instant tea", "Tea extracts", "RTD beverages", "Caffeine extracts"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Cocoa": {
+      "All Cocoa Commodities": ["General"],
+      "Cocoa": ["All Cocoa Derivatives", "Cocoa nibs", "Cocoa liquor", "Cocoa butter", "Cocoa powder", "Chocolate", "Animal feed from husks", "Cosmetics", "Pharmaceuticals"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Vanilla": {
+      "All Vanilla Commodities": ["General"],
+      "Vanilla Beans": ["All Vanilla Beans Derivatives", "Cured beans", "Vanilla seeds", "Vanilla extract", "Vanilla powder", "Oleoresin", "Flavor compounds"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Agave": {
+      "All Agave Commodities": ["General"],
+      "Agave": ["All Agave Derivatives", "Pinas", "Cooked agave", "Agave juice", "Agave syrup", "Agave inulin", "Tequila", "Mezcal", "Fiber", "Animal feed pulp"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Specialty Crop": {
+      "All Specialty Crop Commodities": ["General"],
+      "Aloe Vera": ["All Aloe Vera Derivatives", "Aloe leaves", "Aloe gel", "Aloe juice", "Concentrate", "Powder", "Extracts"],
+      "Stevia": ["All Stevia Derivatives", "Dried leaves", "Crude extract", "Purified steviol glycosides", "Rebaudioside A", "Sweeteners"],
+      "Guar": ["All Guar Derivatives", "Guar splits", "Guar gum", "Guar powder", "Modified guar", "Industrial fluids"],
+      "Psyllium": ["All Psyllium Derivatives", "Psyllium seeds", "Husks", "Psyllium powder", "Capsules", "Animal feed"],
+      "Cassava": ["All Cassava Derivatives", "Fresh roots", "Dried chips", "Tapioca starch", "Cassava flour", "Ethanol (fuel)", "Pellets", "Animal feed", "Sweeteners"],
+      "Yerba Mate": ["All Yerba Mate Derivatives", "Green leaf", "Aged leaf", "Roasted leaf", "Tea bags", "RTD beverages", "Extract"],
+      "Hibiscus": ["All Hibiscus Derivatives", "Dried calyces", "Hibiscus tea", "Concentrate", "Colorant", "Extract"],
+      "Tamarind": ["All Tamarind Derivatives", "Tamarind pods", "Pulp", "Concentrate", "Paste", "Juice", "Powder", "Sauces"],
+      "Passion Fruit": ["All Passion Fruit Derivatives", "Fresh fruit", "Pulp", "Juice", "Concentrate", "Flavoring", "Dried fruit"],
+      "Papaya": ["All Papaya Derivatives", "Fresh fruit", "Pulp puree", "Juice", "Dried fruit", "Papain enzyme", "Seed oil"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Alternative & Synthetic Proteins": {
+      "All Alternative & Synthetic Proteins Commodities": ["General"],
+      "Plant-Based Protein": ["All Plant-Based Protein Derivatives", "Textured vegetable protein (TVP)", "Protein isolates (soy, pea, faba, etc.)", "Protein concentrates", "Blends (multi-crop)", "Meat analogues (burgers, nuggets, sausages)", "Dairy analogues (milk, yogurt, cheese)", "Egg replacers"],
+      "Microbial Fermentation": ["All Microbial Fermentation Derivatives", "Single-cell protein (SCP)", "Mycoprotein (Quorn-type)", "Precision fermentation proteins (e.g. casein, whey, ovalbumin)", "Enzymes & functional proteins"],
+      "Cultivated Meat & Dairy": ["All Cultivated Meat & Dairy Derivatives", "Cultivated beef", "Cultivated poultry", "Cultivated pork", "Cultivated seafood (fish, crustaceans)", "Cultivated milk proteins (casein, whey)", "Hybrid products (plant-based & cultivated blends)"],
+      "Insect Protein": ["All Insect Protein Derivatives", "Whole dried insects", "Insect meal (feed & aquafeed)", "Insect oil", "Protein powders", "Functional ingredients (chitosan, bioactives)"],
+      "Algae & Seaweed Protein": ["All Algae & Seaweed Protein Derivatives", "Whole algae biomass", "Algal protein concentrates", "Spirulina / Chlorella powders", "Omega-3 rich oils (EPA/DHA)", "Functional extracts (pigments, polysaccharides)"]
+    },
+    "Roots & Tubers": {
+      "All Roots & Tubers Commodities": ["General"],
+      "Potato": ["All Potato Derivatives", "Fresh potatoes", "Frozen potatoes (fries, wedges)", "Dehydrated flakes / granules", "Potato starch", "Potato flour", "Chips / crisps", "Alcohol (vodka, akvavit)", "Animal feed (residues, culls)", "Industrial starch (paper, adhesives, bioplastics)"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Citrus": {
+      "All Citrus Commodities": ["General"],
+      "Orange": ["All Orange Derivatives", "Fresh oranges", "Orange juice", "Orange juice concentrate", "Peel oil", "Marmalade", "Dried orange peel", "Citrus fiber"],
+      "Lemon": ["All Lemon Derivatives", "Fresh lemons", "Lemon juice", "Lemon juice concentrate", "Essential oil", "Citric acid", "Lemon zest/dried peel"],
+      "Lime": ["All Lime Derivatives", "Fresh limes", "Lime juice", "Essential oil", "Lime zest/dried peel"],
+      "Grapefruit": ["All Grapefruit Derivatives", "Fresh grapefruit", "Grapefruit juice", "Peel oil", "Marmalade"],
+      "Mandarins/Tangerines": ["All Mandarins/Tangerines Derivatives", "Fresh mandarins/tangerines", "Juice", "Canned mandarins", "Peel oil"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    },
+    "Eggs & Ovoproducts": {
+      "All Eggs & Ovoproducts Commodities": ["General"],
+      "Shell Eggs": ["All Shell Eggs Derivatives", "Fresh whole eggs", "Graded eggs (by size/quality)"],
+      "Ovoproducts": ["All Ovoproduct Derivatives", "Liquid whole egg", "Liquid egg yolk", "Liquid egg white", "Dried whole egg powder", "Egg yolk powder", "Egg white (albumen) powder", "Pasteurized egg products", "Specialty ingredients (lysozyme, lecithin, protein isolates)", "Eggshells (calcium carbonate, fertilizer, feed use)"],
+      "Organic": ["All Organic Categories", "Certified Organic (EU / USDA / JAS / other)", "Raw (unprocessed)", "Processed ingredients", "Feed use", "Industrial use"]
+    }
+  }
+}

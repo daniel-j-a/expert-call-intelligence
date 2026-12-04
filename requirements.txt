@@ -1,0 +1,12 @@
+anthropic==0.120.2
+streamlit==1.50.0
+# Authlib 1.6.6+ breaks Streamlit's st.login ("'NoneType' object does not support item assignment")
+Authlib==1.6.5
+supabase>=2.31
+requests
+pandas
+jsonschema
+python-docx
+google-auth
+google-api-python-client
+modal

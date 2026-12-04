@@ -1,0 +1,387 @@
+{
+  "_about": "Synthetic test transcripts (spec v0.2 section 7.5). People and companies are fictional. Each planted claim is the answer key for claim extraction: kind, is_falsifiable and horizon_source were fixed here before any extraction ran (2026-11-30).",
+  "transcripts": [
+    {
+      "id": "SYN001",
+      "call_type": "expert",
+      "language": "en",
+      "call_date": "2026-01-15",
+      "expert": "Harun Siregar, head of trading at Lintas Nabati Trading, a mid-size palm oil trader based in Medan, Indonesia",
+      "analyst": "Sophie, analyst at an expert network",
+      "topic": "Palm oil supply, smallholders and EUDR",
+      "planted": [
+        {
+          "id": "P1",
+          "text": "Malaysian crude palm oil production for the full year 2026 will come in around 19.5 million tonnes.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "P2",
+          "text": "Indonesia will implement B50 biodiesel blending in the second half of 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "P3",
+          "text": "Once the replanting gap bites, yields on North Sumatra smallholdings will drop by more than 10 percent.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "inferred"
+        },
+        {
+          "id": "P4",
+          "text": "About 40 percent of the fresh fruit bunches the company's mills buy come from independent smallholders.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "P5",
+          "text": "Mills pay less for fruit from uncertified smallholders because that oil cannot be sold into segregated RSPO supply chains.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "P6",
+          "text": "In 2025 the company moved to sourcing only from mills with GPS-mapped plantations, to prepare for EUDR.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "P7",
+          "text": "EUDR is a well-meaning law that will mostly end up punishing smallholders.",
+          "kind": "opinion",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "P8",
+          "text": "Refining margins will stay under pressure.",
+          "kind": "forecast",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "P9",
+          "text": "The palm olein discount to soybean oil will narrow to below 50 US dollars a tonne by the end of the second quarter of 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "P10",
+          "text": "The expert would guess (hedged) that the EU will again delay EUDR enforcement for small companies.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "SYN002",
+      "call_type": "expert",
+      "language": "fr",
+      "call_date": "2026-02-10",
+      "expert": "Claire Dubois-Mensah, responsable des achats de cacao chez Chocolaterie Varenne, un chocolatier de taille moyenne basé à Lyon",
+      "analyst": "Julien, analyste dans un réseau d'experts",
+      "topic": "Approvisionnement en cacao, prix et traçabilité",
+      "planted": [
+        {
+          "id": "C1",
+          "text": "Les prix du cacao à Londres resteront au-dessus de 5 000 livres la tonne jusqu'à la fin de la campagne 2025/26, en septembre 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "C2",
+          "text": "La récolte ivoirienne de la campagne 2025/26 sera inférieure à 1,8 million de tonnes.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "C3",
+          "text": "Le swollen shoot fait baisser les rendements parce que les planteurs ne replantent pas, faute de financement.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "C4",
+          "text": "L'entreprise a réduit la teneur en cacao de deux de ses tablettes en 2025.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "C5",
+          "text": "Environ 30 % du cacao de l'entreprise est aujourd'hui traçable jusqu'à la parcelle.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "C6",
+          "text": "L'entreprise atteindra 100 % de traçabilité jusqu'à la parcelle (aucune date donnée).",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "inferred"
+        },
+        {
+          "id": "C7",
+          "text": "Le système de prix garanti au Ghana décourage l'investissement dans les plantations.",
+          "kind": "opinion",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "C8",
+          "text": "Les marges des chocolatiers vont rester sous pression.",
+          "kind": "forecast",
+          "is_falsifiable": false,
+          "horizon_source": null
+        }
+      ]
+    },
+    {
+      "id": "SYN003",
+      "call_type": "discovery",
+      "language": "en",
+      "call_date": "2026-03-03",
+      "expert": "Tom Reyes, manager at Halden Partners, a strategy consulting firm; he buys expert calls for due diligence and has no commodity expertise",
+      "analyst": "Marco, founder of a new expert network, interviewing a potential client about how they use expert networks",
+      "topic": "How consulting teams buy and use expert calls",
+      "planted": [
+        {
+          "id": "D1",
+          "text": "The team uses three expert networks in parallel on most due diligences.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "D2",
+          "text": "Roughly 15 percent of a due diligence budget goes on expert calls.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "D3",
+          "text": "Transcript libraries are mostly useless for niche commodity questions.",
+          "kind": "opinion",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "D4",
+          "text": "The firm will cut the number of expert networks it uses to two by the end of 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "D5",
+          "text": "Junior consultants prefer 30-minute calls because they can fit more calls into a week.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        }
+      ]
+    },
+    {
+      "id": "SYN004",
+      "call_type": "expert",
+      "language": "en",
+      "call_date": "2026-01-28",
+      "expert": "Maribel Santos, senior analyst at Visayas Oleo Research, a Manila research house covering coconut and lauric oils",
+      "analyst": "Sophie, analyst at an expert network",
+      "topic": "Copra, coconut oil and lauric oil markets",
+      "planted": [
+        {
+          "id": "K1",
+          "text": "Philippine copra output in 2026 will fall by at least 8 percent year on year, because of the lagged effect of the 2024 El Niño drought.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "K2",
+          "text": "Coconut trees respond to drought with a lag of 12 to 18 months before nut output falls.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "K3",
+          "text": "Coconut oil will trade at a premium of more than 300 US dollars a tonne over palm kernel oil through the third quarter of 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "K4",
+          "text": "It would not surprise the expert (speculative) if Indonesia restricted copra exports.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "inferred"
+        },
+        {
+          "id": "K5",
+          "text": "Lauric oils are mainly used in soaps, detergents and cosmetics.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "K6",
+          "text": "Demand from oleochemicals will keep growing.",
+          "kind": "forecast",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "K7",
+          "text": "About 70 percent of Philippine coconut farmers are tenants or smallholders with under 4 hectares.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        }
+      ]
+    },
+    {
+      "id": "SYN005",
+      "call_type": "expert",
+      "language": "en",
+      "call_date": "2026-01-20",
+      "expert": "Daniel Okafor, head of the oils and fats desk at Meridian Price Reporting, a price reporting agency in Singapore",
+      "analyst": "Sophie, analyst at an expert network",
+      "topic": "Palm kernel oil prices, Malaysian supply and the EUDR premium",
+      "style_notes": "Make the interviewee say [M1] and [M2] in one single sentence, and [M3] and [M4] in one single sentence, the way analysts talk. State [M5], [M7] and [M8] with their numbers in a confident present or past tense.",
+      "planted": [
+        {
+          "id": "M1",
+          "text": "Crude palm kernel oil currently trades at about 1,900 US dollars a tonne.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M2",
+          "text": "Crude palm kernel oil will be above 2,100 US dollars a tonne by the end of June 2026.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "M3",
+          "text": "Malaysian palm oil production reached a record 20.2 million tonnes in 2025.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M4",
+          "text": "Malaysian palm oil production will be lower in 2026 than in 2025.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "M5",
+          "text": "Building a 1,000-tonne-a-day palm kernel crushing plant costs about 25 million US dollars.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M6",
+          "text": "Palm oil supply growth will be slow.",
+          "kind": "forecast",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M7",
+          "text": "About 1 million tonnes of new fatty alcohol capacity came on stream in late 2025.",
+          "kind": "fact",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M8",
+          "text": "The premium for EUDR-compliant palm kernel oil is about 350 US dollars a tonne CIF Rotterdam today.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "M9",
+          "text": "The EUDR premium will halve once enforcement for large companies has bedded in (no date given).",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "inferred"
+        },
+        {
+          "id": "M10",
+          "text": "Processors refine locally instead of exporting crude because buyers pay a premium for traceable product.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        }
+      ]
+    },
+    {
+      "id": "SYN006",
+      "call_type": "expert",
+      "language": "en",
+      "call_date": "2026-11-20",
+      "expert": "Lucas Ferreira, green coffee buyer at Serra Alta Coffee Importers, a mid-size importer based in Hamburg sourcing from Brazil and Vietnam",
+      "analyst": "Sophie, analyst at an expert network",
+      "topic": "Arabica and robusta supply, prices and EUDR for coffee",
+      "planted": [
+        {
+          "id": "F1",
+          "text": "Brazil's 2027/28 arabica crop will exceed 45 million 60-kg bags.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "F2",
+          "text": "ICE arabica futures will trade below 3 US dollars a pound by the end of June 2027.",
+          "kind": "forecast",
+          "is_falsifiable": true,
+          "horizon_source": "stated"
+        },
+        {
+          "id": "F3",
+          "text": "About a quarter of the company's robusta volume now comes from Vietnam.",
+          "kind": "estimate",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "F4",
+          "text": "Roasters are blending more robusta because the arabica premium has made arabica-heavy blends unaffordable.",
+          "kind": "mechanism",
+          "is_falsifiable": false,
+          "horizon_source": null
+        },
+        {
+          "id": "F5",
+          "text": "The EUDR is the right idea but the geolocation paperwork is badly designed for smallholder coffee.",
+          "kind": "opinion",
+          "is_falsifiable": false,
+          "horizon_source": null
+        }
+      ]
+    }
+  ]
+}

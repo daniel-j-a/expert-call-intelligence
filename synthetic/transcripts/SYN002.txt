@@ -1,0 +1,126 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN002 | Date: 2026-02-10 | Language: fr
+
+Julien: Allô, bonjour Claire, vous m'entendez bien ?
+
+Claire: Oui, très bien. Excusez-moi, je suis dans le bureau, il y a le chauffage qui fait un bruit bizarre depuis ce matin, je ne sais pas si ça passe au micro.
+
+Julien: Ça passe très bien, ne vous inquiétez pas. Merci d'avoir pris le temps, je sais que vous avez un calendrier chargé.
+
+Claire: Ça, vous pouvez le dire. Depuis lundi c'est le rush, on a des devis qui arrivent de partout, des négociants qui relancent... Enfin bon, on va faire avec.
+
+Julien: Vous êtes à Lyon, c'est bien ça ?
+
+Claire: Oui, on est dans le sud de la ville, dans la zone industrielle, avec la fabrication et les entrepôts juste à côté. Il fait gris aujourd'hui, ça change un peu après le week-end qu'on a eu.
+
+Julien: Chez nous à Paris c'est pareil, le ciel n'arrête pas de bouger. Bon, pour le cadre : le réseau m'a transmis votre profil, vous êtes responsable des achats de cacao chez Chocolaterie Varenne. Vous pouvez me décrire un peu votre rôle au quotidien ?
+
+Claire: Alors, moi je m'occupe de toute la matière première cacao. Ça veut dire les contrats avec nos importateurs et nos négociants, le suivi des cours, les décisions de couverture quand on en a besoin, et puis la relation avec nos fournisseurs de fèves et de produits transformés. On achète de la fève, de la masse et du beurre de cacao, selon ce qu'on a besoin de fabriquer. Et depuis un an ou deux, j'ai aussi pris en charge tout le volet traçabilité, ce qui n'était pas du tout dans ma fiche de poste au départ.
+
+Julien: Justement, on va y venir. Vous êtes une entreprise de taille moyenne, c'est bien ça ? Quel est le poids des achats cacao dans votre coût matière total ?
+
+Claire: Oui, on se situe clairement dans le moyen, on a une fabrication artisanale poussée mais avec des volumes qui permettent d'avoir une vraie production industrielle sur certaines gammes. Le cacao, c'est évidemment le poste principal. Quand les cours montent, c'est tout le compte d'exploitation qui s'en ressent, donc on est très sensibles à ce qui se passe à Londres et en Afrique de l'Ouest.
+
+Julien: Parlons justement des cours. Comment vous suivez le marché aujourd'hui ? Vous regardez surtout Londres ou New York ?
+
+Claire: Pour nous, c'est Londres qui compte, parce que c'est la référence pour le cacao qu'on achète en Europe, avec les primes et les différentiels qui vont avec. New York on regarde, mais c'est plus pour le contexte américain. Moi je regarde les cours le matin, puis on a une réunion hebdo avec la direction financière. Ça reste assez suivi, en ce moment c'est même devenu un peu compliqué à anticiper.
+
+Julien: Compliqué en quel sens ?
+
+Claire: Eh bien, il y a eu une telle volatilité depuis deux saisons que plus personne n'ose faire de vraies prévisions. Les négociants eux-mêmes sont prudents. Donc on achète par tranches, on essaie de sécuriser une partie des volumes pour le semestre et on garde une marge de manœuvre sur le reste.
+
+Julien: Et vous, quelle est votre vision à court terme pour les prix ? Vous pensez que la tendance va se maintenir ?
+
+Claire: Alors, je vais être franche : je pense que les prix du cacao à Londres resteront au-dessus de 5 000 livres la tonne jusqu'à la fin de la campagne 2025/26, en septembre 2026. Ça, c'est mon scénario de travail, en tout cas c'est ce qu'on a mis dans nos budgets. Je ne vous dis pas que c'est certain, personne ne peut le dire vraiment, mais c'est là qu'on se place.
+
+Julien: Vous avez des éléments précis qui vous amènent à ce niveau-là ?
+
+Claire: Oui, principalement l'offre. Il y a une vraie pression sur la production, et les stocks sont bas. Donc tant que l'offre ne revient pas, je ne vois pas les cours redescendre fortement.
+
+Julien: Justement, parlons de l'offre. Vous suivez la Côte d'Ivoire de près ?
+
+Claire: Oui, c'est le premier producteur mondial, donc forcément. Et là, ce qu'on voit, c'est une récolte qui va être nettement plus faible que ce qu'on espérait en début de campagne. Je pense que la récolte ivoirienne de la campagne 2025/26 sera inférieure à 1,8 million de tonnes. Ça reste une estimation, mais les remontées de terrain nous font pencher nettement dans ce sens.
+
+Julien: Qu'est-ce qui explique cette baisse ? C'est seulement la météo ?
+
+Claire: Non, la météo y est pour une part, avec des saisons des pluies pas très régulières. Mais le problème de fond, c'est les arbres. Il y a le swollen shoot qui fait énormément de dégâts. En gros, le virus touche les cacaoyers, les rendements baissent, et les planteurs ne replantent pas, faute de financement. Ils ont besoin de quelques années avant qu'un nouveau verger produise, donc ils attendent, et entre-temps leur production continue de baisser.
+
+Julien: Vous diriez que c'est une question de moyens plutôt que de connaissances techniques ? Les planteurs savent comment faire ?
+
+Claire: Techniquement, les solutions existent, les programmes de replantation et les variétés résistantes existent aussi. Mais il faut payer les plants, il faut payer la main-d'œuvre pendant les années où l'arbre ne rapporte rien. Et la plupart des petits producteurs n'ont tout simplement pas la trésorerie pour ça. Donc ils gardent les vieux arbres malades le plus longtemps possible.
+
+Julien: Et côté Ghana, la situation est différente ?
+
+Claire: Un peu, oui, mais il y a un problème qui me semble tout aussi structurel. Au Ghana, le système de prix garanti aux producteurs fonctionne comme un filet de sécurité, ce qui part d'une bonne intention. Sauf que ça décourage l'investissement dans les plantations. Quand le prix est fixé à l'avance et que l'État a des difficultés à payer ou à financer la filière, les planteurs ne savent pas trop sur quoi s'appuyer pour investir sur le long terme. Donc peu de nouvelles plantations, peu de renouvellement.
+
+Julien: Vous pensez que ça pourrait changer ?
+
+Claire: Je ne sais pas. Ça dépend beaucoup de la politique du gouvernement et des recettes qu'ils arrivent à dégager. Mais honnêtement, je ne vois pas de changement rapide.
+
+Julien: Revenons à votre entreprise. Vous avez fait des changements de recette récemment, non ?
+
+Claire: Oui, on a dû réduire la teneur en cacao de deux de nos tablettes en 2025. C'était une décision difficile. On a travaillé sur les proportions, on a ajouté un peu plus de sucre et de matière grasse végétale sur certaines références. Le but, c'était de maîtriser le prix de revient sans dégrader trop le produit, parce qu'on tient beaucoup à notre image de qualité.
+
+Julien: Comment les clients ont réagi ?
+
+Claire: Mitigé. Les grossistes ont plutôt bien accepté, les clients fidèles un peu moins. On a eu quelques commentaires sur les réseaux, des gens qui ont trouvé que ça avait moins de goût. Mais on a aussi gardé certaines références intactes, précisément pour ceux qui veulent du cacao plus élevé.
+
+Julien: Vous attendez-vous à devoir faire d'autres ajustements de ce type ?
+
+Claire: Ça dépend des cours. Si on reste sur les niveaux actuels, oui, il faudra peut-être recommencer sur d'autres produits. C'est pour ça que je dis que les marges des chocolatiers vont rester sous pression. Entre le cacao qui reste cher, l'énergie, le sucre, les emballages, et puis la concurrence des marques de distributeurs, c'est très tendu. On n'a pas beaucoup de latitude pour répercuter les hausses sur le consommateur.
+
+Julien: Vous répercutez quand même une partie des hausses ?
+
+Claire: Oui, mais par à-coups, et toujours avec beaucoup de précautions. Une hausse trop brutale, les rayons se vident. Donc on négocie avec les distributeurs, on attend les fêtes, on joue sur les formats. C'est un équilibre assez fragile.
+
+Julien: Parlons maintenant de traçabilité, puisque vous en avez la responsabilité. Où en êtes-vous aujourd'hui ?
+
+Claire: Alors, on est encore au début. Aujourd'hui, environ 30 % de notre cacao est traçable jusqu'à la parcelle. Le reste, on le connaît jusqu'à la coopérative ou jusqu'au négociant, mais pas plus loin. Et ça, ça nous gêne, parce que nos clients nous posent de plus en plus de questions là-dessus.
+
+Julien: Pourquoi c'est si difficile d'aller plus loin ?
+
+Claire: D'abord parce que la chaîne est longue et très fragmentée. Il y a des milliers de petits producteurs, qui vendent à des collecteurs, qui livrent à des coopératives, qui vendent aux exportateurs. À chaque étape, les lots sont mélangés. Il faut des outils de géolocalisation, des formations, des registres. Et puis il faut payer tout ça, ce qui n'est pas simple quand les marges sont déjà serrées.
+
+Julien: Et vous, quel est votre objectif ?
+
+Claire: L'entreprise s'est engagée à atteindre 100 % de traçabilité jusqu'à la parcelle. Maintenant, je ne peux pas vous donner de date, il n'y a pas d'échéance fixée à ce stade. C'est une ambition affichée, mais le calendrier dépend beaucoup de nos fournisseurs et de la vitesse à laquelle on arrive à déployer les outils.
+
+Julien: Vous pouvez me dire quelles sont les difficultés concrètes sur le terrain ?
+
+Claire: Oui, par exemple la fiabilité des données. Quand un collecteur vous envoie un registre papier, avec des noms écrits à la main et des parcelles décrites de mémoire, vous n'avez aucune garantie. Donc il faut vérifier, recouper, parfois aller sur place. Ça prend du temps et ça coûte cher.
+
+Julien: Et la prime de traçabilité, est-ce que les producteurs la touchent ?
+
+Claire: Parfois, oui. Mais ça dépend des programmes. Certains produisent des fèves certifiées et touchent un supplément, d'autres non. Et le supplément n'est pas toujours suffisant pour couvrir ce que coûte la traçabilité. Donc il y a un vrai sujet de partage de la valeur.
+
+Julien: Revenons un peu au marché. Vous diriez que la pression sur les approvisionnements va durer ?
+
+Claire: Je le pense, oui, au moins jusqu'à la fin de la campagne. Ensuite, on verra. Mais tant que la replantation ne repart pas, je ne vois pas d'amélioration structurelle. Et ça, c'est un sujet qui prend du temps, on parle de plusieurs années, pas de quelques mois.
+
+Julien: Est-ce que vous avez déjà envisagé de diversifier vos sources, par exemple vers l'Amérique latine ou l'Asie ?
+
+Claire: On y réfléchit, oui. On a fait quelques essais avec des fèves d'Équateur, qui ont un profil aromatique assez différent. Pour certains produits, ça peut être intéressant. Mais la grosse majorité de nos recettes repose sur des fèves africaines, donc on ne peut pas tourner le dos à l'Afrique de l'Ouest du jour au lendemain.
+
+Julien: Et les autres chocolatiers de votre taille, ils font quoi selon vous ?
+
+Claire: Pour la plupart, ils se regroupent, ils cherchent des partenariats avec des torréfacteurs ou des négociants qui ont plus de volume. Certains réduisent leur gamme. D'autres se concentrent sur le haut de gamme, où ils peuvent mieux faire passer les hausses. C'est un peu la course, et il y a des gens qui vont décrocher.
+
+Julien: Vous êtes optimiste pour votre entreprise ?
+
+Claire: Prudemment, oui. On a une bonne image, une vraie clientèle, un savoir-faire. Mais je ne suis pas naïve, la période est dure. Excusez-moi, j'ai quelqu'un qui frappe à la porte, une seconde.
+
+Julien: Pas de souci, je vous attends.
+
+Claire: Désolée. Ce sont les livraisons de sucre, on a un souci de palette. Bon, où on en était ?
+
+Julien: On parlait de votre optimisme. Peut-être une dernière question : si vous deviez donner un conseil à un analyste qui suit le secteur, ce serait quoi ?
+
+Claire: Regardez moins les cours du jour et plus les arbres. Ce qui se passe dans les plantations, la replantation, le financement, c'est ça qui va déterminer les prix dans deux ou trois saisons. Les cours, c'est le bruit, la production, c'est le signal.
+
+Julien: C'est un bon conseil. Merci beaucoup Claire, c'était très riche.
+
+Claire: Avec plaisir. Si vous avez besoin de précisions sur la traçabilité, n'hésitez pas à repasser par le réseau, je pourrai vous orienter vers quelqu'un de notre service qualité.
+
+Julien: Parfait, je vous remercie encore. Bonne fin de journée.
+
+Claire: Merci à vous, bonne journée.

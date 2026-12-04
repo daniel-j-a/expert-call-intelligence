@@ -1,0 +1,546 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Expert Interview Extraction Schema",
+  "description": "Dual-purpose schema: (1) Expert taxonomy building, (2) Research hypothesis validation. All substantive extractions require evidence and confidence scores.",
+  "type": "object",
+  "required": ["interview_id", "bronze_source", "extraction_status"],
+  "properties": {
+    "interview_id": {
+      "type": "string",
+      "description": "Unique identifier (e.g., EX001)"
+    },
+    "bronze_source": {
+      "type": "string",
+      "description": "Path to source text file (e.g., EX001_Sample_Call_on_Commodities_Expert_Platform.txt)"
+    },
+    "extraction_status": {
+      "type": "string",
+      "enum": ["success", "partial", "failed", "manual_review_needed"],
+      "description": "Overall extraction quality flag"
+    },
+    "expert": {
+      "type": "object",
+      "description": "Expert biographical and organizational context",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Expert's name"
+        },
+        "title": {
+          "type": "string",
+          "description": "Job title/role within organization",
+          "example": "VP Procurement"
+        },
+        "seniority": {
+          "type": "string",
+          "enum": ["Individual Contributor", "Manager", "Senior Manager", "Director", "VP", "C-Level", "Owner/Founder", "Unknown"],
+          "description": "Seniority level based on title and context"
+        },
+        "organization": {
+          "type": "string",
+          "description": "Current or primary organization"
+        },
+        "contact_email": {
+          "type": ["string", "null"],
+          "description": "Email address if mentioned"
+        },
+        "linkedin": {
+          "type": ["string", "null"],
+          "description": "LinkedIn profile URL if mentioned"
+        }
+      },
+      "required": ["name"]
+    },
+    "taxonomy": {
+      "type": "object",
+      "description": "Expert knowledge mapped to 4-dimensional taxonomy framework",
+      "properties": {
+        "commodities": {
+          "type": "object",
+          "description": "3-level commodity hierarchy with evidence. See commodity_taxonomy.json for complete list of valid L1 categories, L2 commodities, and L3 derivatives.",
+          "properties": {
+            "level_1_categories": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "description": "L1 category from commodity_taxonomy.json. Examples: Grains, Oilseeds, Pulses, Sugar, Coffee, Livestock, Dairy, Fruits, Legumes, Spices, Nuts, Wine, Cotton, Rubber, Hemp, Tea, Cocoa, Vanilla, Agave, Specialty Crop, Alternative & Synthetic Proteins, Roots & Tubers, Citrus, Eggs & Ovoproducts"
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Confidence score (0.0-1.0)"
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "description": "Quote or passage supporting this tag"
+                  }
+                },
+                "required": ["category", "confidence"]
+              },
+              "description": "Broad commodity categories where expert has visibility. Use exact names from commodity_taxonomy.json"
+            },
+            "level_2_commodities": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "commodity": {
+                    "type": "string",
+                    "description": "Specific commodity from commodity_taxonomy.json. Examples: Corn, Wheat, Hops, Rice, Barley, Oats, Sorghum, Millet, Rye, Triticale, Soybean, Sunflower, Canola-Colza, Palm Kernel, Palm Oil, Coconut Oil, Peanut, Cottonseed, Flaxseed-linseed, Sesame, Safflower, Lentils, Chickpeas, Dry Beans, Dry Peas, Lupins, Mung Beans, Pigeon Peas, Sugarcane, Sugar beet, Coffee, Beef Cattle, Pork, Poultry, Sheep/Goat, Cow Milk, Goat Milk, Buffalo Milk, Apples, Bananas, Citrus, Grapes, Mangoes, Pineapples, Berries, Blueberries, Tomatoes, Green Beans, Fresh Peas, Broad Beans, Black Pepper, Chili Peppers, Turmeric, Ginger, Cinnamon, Cloves, Cardamom, Saffron, Wasabi, Horseradish, Almonds, Walnuts, Hazelnuts, Cashews, Pistachios, Brazil Nuts, Macadamia, Natural Rubber, Industrial Hemp, Tea Leaves, Cocoa, Vanilla Beans, Agave, Aloe Vera, Stevia, Guar, Psyllium, Cassava, Yerba Mate, Hibiscus, Tamarind, Passion Fruit, Papaya, Plant-Based Protein, Microbial Fermentation, Cultivated Meat & Dairy, Insect Protein, Algae & Seaweed Protein, Potato, Orange, Lemon, Lime, Grapefruit, Mandarins/Tangerines, Shell Eggs, Ovoproducts"
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  },
+                  "depth": {
+                    "type": "string",
+                    "enum": ["general_awareness", "working_knowledge", "deep_expertise", "unknown"],
+                    "description": "Assessed depth of expertise in this commodity"
+                  }
+                },
+                "required": ["commodity", "confidence"]
+              },
+              "description": "PRIMARY TAGGING LEVEL — most common extraction. Use exact names from commodity_taxonomy.json L2 lists"
+            },
+            "level_3_derivatives": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "derivative": {
+                    "type": "string",
+                    "description": "Specialized product/derivative from commodity_taxonomy.json. Extract ONLY when expert explicitly specializes in specific derivative products. Examples: Soy protein isolate, Wheat flour, Corn starch, Cocoa butter, Soybean meal, Coffee extract, etc."
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": ["derivative", "confidence"]
+              },
+              "description": "HYPER-SPECIALISTS ONLY. Extract only when expert explicitly specializes in specific derivative products. Use exact names from commodity_taxonomy.json L3 lists"
+            }
+          },
+          "required": ["level_2_commodities"]
+        },
+        "value_chain": {
+          "type": "object",
+          "description": "6 universal value chain stages with expertise indicators",
+          "properties": {
+            "stages": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "stage": {
+                    "type": "string",
+                    "enum": [
+                      "Primary Production",
+                      "Primary Processing",
+                      "Secondary Processing",
+                      "Trading & Distribution",
+                      "End Product Manufacturing",
+                      "Retail / Food Service"
+                    ]
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  },
+                  "depth": {
+                    "type": "string",
+                    "enum": ["observer", "participant", "leader", "unknown"],
+                    "description": "How involved is expert in this stage"
+                  }
+                },
+                "required": ["stage", "confidence"]
+              },
+              "description": "Value chain stages where expert operates or has significant knowledge"
+            }
+          }
+        },
+        "functions": {
+          "type": "object",
+          "description": "Functional expertise: Tier 1 (client-facing), Tier 2 (supporting), Thematics (cross-cutting)",
+          "properties": {
+            "tier_1": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "function": {
+                    "type": "string",
+                    "enum": [
+                      "Procurement & Sourcing",
+                      "Strategy & M&A",
+                      "R&D & Product Development",
+                      "Regulatory & Compliance",
+                      "Technology & Innovation"
+                    ]
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": ["function", "confidence"]
+              },
+              "description": "5 core client-facing functions"
+            },
+            "tier_2": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "function": {
+                    "type": "string",
+                    "enum": [
+                      "Trading & Commercial",
+                      "Operations",
+                      "Finance"
+                    ]
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": ["function", "confidence"]
+              },
+              "description": "3 supporting functions"
+            },
+            "thematics": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "thematic": {
+                    "type": "string",
+                    "enum": [
+                      "Climate & ESG",
+                      "Regulation & Policy",
+                      "Geopolitics & Trade",
+                      "Capital Markets"
+                    ]
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": ["thematic", "confidence"]
+              },
+              "description": "Cross-cutting expertise areas"
+            }
+          }
+        },
+        "companies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "company_name": {
+                "type": "string",
+                "description": "Company name"
+              },
+              "company_type": {
+                "type": "string",
+                "enum": [
+                  "Farmer / Producer Cooperative",
+                  "Primary Processor / Miller",
+                  "Trader / Merchant (Physical)",
+                  "Food Manufacturer / CPG",
+                  "Ingredient Supplier",
+                  "Logistics / Warehousing Provider",
+                  "Retailer / Food Service",
+                  "Technology / Service Provider",
+                  "Financial / Investment Firm",
+                  "Consulting / Advisory Firm",
+                  "Expert Network",
+                  "Unknown"
+                ],
+                "description": "Category of company"
+              },
+              "company_size": {
+                "type": "string",
+                "enum": [
+                  "SME (< €50M revenue)",
+                  "Mid-Market (€50-500M)",
+                  "Corporate (€500M-5B)",
+                  "Multinational (> €5B)",
+                  "Unknown"
+                ],
+                "description": "Approximate company size"
+              },
+              "relationship": {
+                "type": "string",
+                "enum": [
+                  "Current Employer",
+                  "Past Employer",
+                  "Current Client",
+                  "Past Client",
+                  "Partnership",
+                  "Competitor",
+                  "Supplier / Service Provider",
+                  "Market Reference",
+                  "Unknown"
+                ],
+                "description": "Expert's relationship to this company. Market Reference = company mentioned as an example with no direct relationship"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "string"
+              }
+            },
+            "required": ["company_name", "confidence"]
+          },
+          "description": "Companies expert works/worked at, with, or competes against"
+        },
+        "regulations_certifications": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["EUDR", "RSPO", "MSPO", "ISCC", "Other"]
+          },
+          "uniqueItems": true,
+          "description": "Regulations and certifications the expert discusses. Plain tags, no confidence or evidence"
+        }
+      }
+    },
+    "research_context": {
+      "type": "object",
+      "description": "Original research hypothesis validation — client demand, service level design, market observations",
+      "properties": {
+        "interview_purpose": {
+          "type": "string",
+          "description": "Original goal/hypothesis this interview was designed to test"
+        },
+        "client_demand_insights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "insight": {
+                "type": "string",
+                "description": "Specific client need or demand observation"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "string",
+                "description": "Quote supporting this insight"
+              },
+              "applies_to": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Which company types or segments does this apply to (if specified)"
+              }
+            },
+            "required": ["insight"]
+          },
+          "description": "What did the expert say about client demand, willingness to pay, market gaps?"
+        },
+        "service_level_feedback": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "category": {
+                "type": "string",
+                "enum": [
+                  "Response Time",
+                  "Reporting Frequency",
+                  "Depth of Analysis",
+                  "Scope/Breadth",
+                  "Engagement Model",
+                  "Pricing",
+                  "Expertise Requirements",
+                  "Expert Quality & Matching",
+                  "Compliance & Security",
+                  "Deliverables & Transcripts",
+                  "Platform & Booking Experience",
+                  "Other"
+                ],
+                "description": "Service level dimension"
+              },
+              "feedback": {
+                "type": "string",
+                "description": "Specific feedback or requirement"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "string",
+                "enum": ["critical", "important", "nice_to_have", "unknown"],
+                "description": "How important is this according to the expert"
+              }
+            }
+          },
+          "description": "Expectations around turnaround time, frequency, depth, reporting, pricing, team composition"
+        },
+        "competitive_landscape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "observation": {
+                "type": "string",
+                "description": "Market trend, competitor activity, or landscape observation"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "string"
+              }
+            }
+          },
+          "description": "What did the expert say about the competitive landscape, alternatives, market trends?"
+        },
+        "use_cases_problems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "use_case": {
+                "type": "string",
+                "description": "Problem or use case clients are trying to solve"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "frequency": {
+                "type": "string",
+                "enum": ["common", "occasional", "rare", "unknown"],
+                "description": "How often does this problem come up"
+              }
+            }
+          },
+          "description": "Specific business problems, decisions, or questions clients face"
+        },
+        "key_insights": {
+          "type": "string",
+          "description": "Synthesized summary of the most important research findings from this interview"
+        },
+        "hypothesis_validation": {
+          "type": "object",
+          "description": "Explicit validation of research hypotheses",
+          "properties": {
+            "hypotheses_tested": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "hypothesis": {
+                    "type": "string"
+                  },
+                  "validation": {
+                    "type": "string",
+                    "enum": ["confirmed", "contradicted", "no_data", "unclear"],
+                    "description": "Did the interview support or contradict the hypothesis?"
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                }
+              },
+              "description": "List specific hypotheses and whether this expert validated them"
+            }
+          }
+        }
+      }
+    },
+    "quality_flags": {
+      "type": "object",
+      "description": "Metadata about extraction quality and confidence",
+      "properties": {
+        "avg_taxonomy_confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Average confidence across all taxonomy tags"
+        },
+        "extraction_ambiguities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Fields where extraction was uncertain or unclear"
+        },
+        "manual_review_needed": {
+          "type": "boolean",
+          "description": "Flag for human review"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Any additional notes about this extraction"
+        }
+      }
+    },
+    "source_info": {
+      "type": "object",
+      "description": "Provenance tracking",
+      "properties": {
+        "extraction_date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When this extraction was performed"
+        },
+        "extractor_version": {
+          "type": "string",
+          "description": "Version of extraction agent/prompt used"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN005 | Date: 2026-01-20 | Language: en
+
+Sophie: Hi Daniel, can you hear me okay?
+
+Daniel: Yes, loud and clear. Sorry, I've got the air conditioning going, it's been a bit of a racket in here all morning.
+
+Sophie: No problem at all. Thanks for making the time. I know your week is busy, especially with the month-end cycle.
+
+Daniel: It always is, to be honest. Quieter than it used to be, though. Everyone's a bit more careful about what they publish now, so we spend more time on methodology notes than on the numbers themselves.
+
+Sophie: That's interesting, I'd like to come back to that. Before we start, can you give me a quick overview of your role at Meridian?
+
+Daniel: Sure. I run the oils and fats desk. So that's palm oil, palm kernel, coconut, soy, rapeseed, the usual. We assess physical prices across Southeast Asia and Northwest Europe and we publish the daily and weekly assessments that a lot of contracts reference. I've been on this desk a while, longer than I'd like to admit. Before that I was on the fertilizer side, which nobody asks me about any more.
+
+Sophie: Ha, fair enough. And the palm kernel desk specifically, how big is that team?
+
+Daniel: It's me and three reporters, plus a data person who handles the shipping and customs side. We talk to traders, crushers, refiners, a few buyers in Europe. Probably forty or so regular contacts across the chain, and we speak to a handful of them every single day.
+
+Sophie: Right. Let's get into it, then. Palm kernel oil is the topic today, and specifically what's going on with prices. Where is crude palm kernel oil trading at the moment?
+
+Daniel: Okay, so, crude palm kernel oil currently trades at about 1,900 US dollars a tonne, and that's on the fob Malaysia basis, more or less, depending on the cargo and the timing. There's been a bit of movement over the past couple of weeks, nothing dramatic, but it's been firmer than people expected.
+
+Sophie: Firmer because of what, in your view?
+
+Daniel: Mostly tightness in the crude market itself. Crushers have been running at a steady pace, but the pipeline of crude available for export has been thinner than usual. Some of that is domestic demand, some of it is that refiners are buying earlier to lock in supply. You also get a bit of speculative buying on the back of soyoil and the broader vegetable oil complex, which tends to pull palm kernel along even though the fundamentals are a bit different.
+
+Sophie: Okay. So where do you think prices go from here? Is there a view on the next few months?
+
+Daniel: Yeah, so, I think crude palm kernel oil will be above 2,100 US dollars a tonne by the end of June 2026, and that's my central view, but I'd put a fair amount of caveat around it, because the shipping and weather side can move things quickly.
+
+Sophie: Got it. What would have to happen for that to be wrong, on the downside?
+
+Daniel: Honestly, a sharp recovery in Indonesian output would do it, or a big drop in demand from the oleochemical side. Those are the two things I'd watch. If the Indonesian export policy shifts again, that changes the whole balance. We've seen that happen before and it caught everyone out.
+
+Sophie: Let's talk about the supply side, then, because I think that's where a lot of clients want to focus. How is Malaysian production looking?
+
+Daniel: Right, so the big headline is that Malaysian palm oil production reached a record 20.2 million tonnes in 2025, and so Malaysian palm oil production will be lower in 2026 than in 2025. That's the one that gets people's attention, because on the surface it looks contradictory, a record year followed by a decline, but it's really about the age profile of the trees and a few years of weaker replanting.
+
+Sophie: Sorry, can you say a bit more about the age profile? I'm not sure I follow why a record year leads to a dip.
+
+Daniel: Sure, sorry, I jumped ahead. So a lot of the estates were planted in the late nineties and early two thousands, and they're getting old. Yields flatten and then start to drop off. Replanting is slow, partly because the trees take years to come into bearing, and partly because the labour situation has been tough. So you get a peak, then a plateau, then a slow decline. The 2025 crop was strong because of good rainfall in the back half of 2024 and a relatively benign dry season. Weather gave the industry a gift, basically.
+
+Sophie: And that gift is not going to repeat?
+
+Daniel: Not in the same way, no. I'd expect a bit of a giveback. Also you've got the labour shortage at harvest. Estates that couldn't get enough pickers in certain months left fruit on the palm, which is lost output that never shows up in the statistics properly.
+
+Sophie: Okay. Is that why you're saying supply growth is going to be slow, or is there something else?
+
+Daniel: Yeah, I mean, palm oil supply growth will be slow. It's a structural thing. New planting has been limited for several years now, partly because of land constraints and partly because of the regulatory environment, which has gotten tighter. So even if prices are attractive, you're not going to see a big surge in area coming into production quickly. Anyone who's modelling a big supply wave in the next year or two is going to be disappointed, in my view.
+
+Sophie: Sorry, I just want to check one thing. You said slow growth. Are you saying flat, or actually shrinking?
+
+Daniel: Slow growth, I'd say. Not shrinking overall across the whole palm complex, but the palm oil side, the crude production, I'd expect it to be soft. Some regions will go down, some will hold up. Sabah has been a bit more resilient than Sarawak in recent seasons, for example, but I wouldn't read too much into a single state.
+
+Sophie: Good, that's clearer. Let me switch to the kernel side specifically. How does the crushing economics look right now?
+
+Daniel: Okay, so this is where it gets interesting for a lot of people thinking about investment. Building a 1,000-tonne-a-day palm kernel crushing plant costs about 25 million US dollars to build, that's the all-in number including the land prep, the utilities and the basic effluent treatment. The equipment price has moved around quite a bit since the pandemic, mostly because of steel and freight, so you should take that as a rough figure rather than a precise quote.
+
+Sophie: Sorry, is that greenfield or brownfield? Does it make a difference?
+
+Daniel: Good question. Brownfield can be cheaper if you're adding a line to an existing refinery site, because you already have the utilities and some of the tankage. Greenfield is more expensive and takes longer to permit, and in Malaysia the permitting can drag. So if someone's asking me for a budget, I always say it depends heavily on whether you're starting from scratch.
+
+Sophie: Right. And who's actually building these plants? Is it mostly the big integrated groups?
+
+Daniel: Mostly, yes, but there are some mid-sized players too. The big integrated groups have the plantation feedstock and the refining capacity, so they can justify a crushing expansion. The smaller ones tend to be toll crushers or they buy crude kernels on the open market. That's where the margins get squeezed in a tight market.
+
+Sophie: Okay. Now, I want to go to something that came up in a couple of client calls I've been on. Fatty alcohol. There seems to be a lot of talk about new capacity on the oleochemical side. Is that relevant to kernel demand?
+
+Daniel: It's very relevant. Palm kernel oil is one of the main feedstocks for lauryl alcohol and the fatty alcohol chain more broadly, so when the derivatives people build capacity, it pulls kernel oil through the system. About 1 million tonnes of new fatty alcohol capacity came on stream in late 2025, and a chunk of that is in China and Indonesia. So that's been a real source of incremental demand for crude kernel oil, and it's one of the reasons the crude market has been firmer than the crude palm oil market.
+
+Sophie: Hold on, I want to make sure I understand. Is the fatty alcohol capacity directly consuming the crude oil or the refined?
+
+Daniel: It's usually the crude kernel oil, or the kernel itself, which then gets split into the fatty acid fraction. So the crude is the input and then the derivative producers do the fractionation. That's why the crude price is so sensitive to fatty alcohol operating rates.
+
+Sophie: Got it. And operating rates at those new plants, are they running full?
+
+Daniel: Not yet, a lot of them are still ramping up. Some of the commissioning took longer than expected, and there were a couple of teething problems with the hydrogenation units. So I'd say there's still some upside to demand as those plants come fully online. That's a view I hold with moderate confidence, because I've been wrong about commissioning timelines before.
+
+Sophie: Ha, I think everyone has. Can we talk about the EUDR side now? I know that's a big topic for your European clients.
+
+Daniel: Yes, absolutely. Honestly, this is the area where the market has changed the most in the last little while. The EU deforestation regulation has created a split in the market. You've got compliant product, which has a documented chain of custody back to the plantation and shows no deforestation after the cutoff, and you've got everything else. And the compliant stuff is commanding a premium.
+
+Sophie: How big is that premium right now?
+
+Daniel: The premium for EUDR-compliant palm kernel oil is about 350 US dollars a tonne CIF Rotterdam today. That's our assessment, and it's based on the trades we've been able to verify, so it's not a perfect number because the trade volume is still fairly thin. But it's the figure the market is working off.
+
+Sophie: Okay. And how do you see that premium developing? Is it going to stay around that level?
+
+Daniel: I think it's going to narrow over time, and I'd say the EUDR premium will halve once enforcement for large companies has bedded in. I can't give you a date on that, because it depends on how the enforcement actually plays out, and the authorities have been slow to publish guidance. But my reasoning is that once compliance is routine, the compliant product becomes the norm and the premium erodes, because it stops being a differentiator.
+
+Sophie: So the premium is essentially a function of scarcity in compliant supply?
+
+Daniel: Partly, yes. Right now, the compliant supply chain is still being built out. Traceability systems are expensive, and smallholders are hard to bring on board. So there's a bottleneck, and that bottleneck is what's holding the premium up. Once more of the supply has the documentation, the premium compresses.
+
+Sophie: That makes sense. Are you seeing a lot of refiners moving to process in-country because of this?
+
+Daniel: Yes, and this is one of the more interesting structural shifts. Processors refine locally instead of exporting crude because buyers pay a premium for traceable product. If you can prove the chain of custody end to end, and you do the refining in Malaysia, you capture that premium yourself, rather than selling crude to someone else who captures it. So you see more refining capacity being added domestically, and fewer straight crude exports than there used to be.
+
+Sophie: Sorry, one quick thing. When you say traceable, does that mean the whole chain has to be documented, from the plantation onward?
+
+Daniel: Yes, all the way. The mill, the plantation block, theGPS data, the supplier declarations, the transport records. If there's a gap anywhere, the product can't be sold as compliant. That's why the refiners who can show it end to end are the ones getting the best prices.
+
+Sophie: And is the documentation burden hitting the smaller producers hardest?
+
+Daniel: Very much so. A lot of smallholders don't have the digital records, or they sell through middlemen who mix their fruit with other sources. So the traceability is a real barrier. Some of the bigger groups have been helping smallholders with mapping and training, but it's slow, and in some cases it's been quite expensive.
+
+Sophie: Okay. I want to go back to something you mentioned earlier about Indonesia. How much of an influence is their policy on what you assess?
+
+Daniel: Enormous, honestly. Indonesia is the largest producer, and their export policy, their levy structure and their domestic market obligations, all of that feeds straight into the global price. When Jakarta changes a rule, the whole curve moves. That's why I always tell clients to keep one eye on Jakarta and one eye on the weather.
+
+Sophie: Right. And the Malaysian side, is there anything specific happening on policy there?
+
+Daniel: There's been talk about changes to the export duty framework and some discussion of labour rules for plantations. Nothing has been finalised as far as I know, so I'd be careful about putting too much weight on it. But if the labour rules tighten, that's a supply risk, because the labour shortage is already biting.
+
+Sophie: Sorry, I've got a question about how you collect your data. Do you rely mostly on trade reports, or direct conversations?
+
+Daniel: It's mostly direct. We do a lot of calls, like this one, and we also look at the customs data and the shipping manifests. The problem is that customs data lags, sometimes by weeks. So the real-time view comes from talking to people in the market, and we cross-check everything we can. We also have a rule that if we only have one source for a number, we flag it.
+
+Sophie: That's a good rule. How many sources do you usually need before you publish?
+
+Daniel: For a benchmark assessment, we want at least three independent points where possible. Two if the market is really thin. And we have a committee that reviews outliers every week. I know that sounds bureaucratic, but it keeps us honest.
+
+Sophie: No, I think that's exactly what clients want. Let me ask about the crude versus refined spread. Where is that sitting?
+
+Daniel: Hmm, the spread is still fairly wide, which is part of why the refiners are happy to add capacity. The refined product carries a premium for food grade and for the oleochemical specs, and the crude is discounted because it's a less processed input. The margin depends a lot on the traceability premium we talked about. If you can get the premium, the spread looks good. If you can't, it's a lot tighter.
+
+Sophie: So the EUDR premium is almost what makes the refining margin work?
+
+Daniel: For a lot of the new capacity, yes. That's a bit of a worry for the sector, because if the premium halves, as I was saying, some of those margins get squeezed. People who built capacity on the assumption of a permanent premium could be caught out. So I'd say there's a bit of risk in the investment cases.
+
+Sophie: That's a useful point. Are there any other risks you'd flag for the next six months or so?
+
+Daniel: Weather is always the wild card. A dry spell in the east of Malaysia or in Sumatra can move the picture quickly. Freight rates have been volatile too, and that affects the delivered price. And currency, the ringgit has been moving around, which matters for the local producers.
+
+Sophie: Sorry, one more on freight. How much does that move the CIF number?
+
+Daniel: It can move it a lot, honestly. A spike in freight can add a noticeable amount to the delivered cost, and sometimes the buyers in Rotterdam are paying the freight risk. We try to account for that in our assessment, but the freight market has been noisy.
+
+Sophie: Okay, I think I've got a good picture. Is there anything you'd like to add that I haven't asked about?
+
+Daniel: Maybe just that people should be careful with the headline numbers. The crude price is one thing, but the real story is the spread between compliant and non-compliant product, and between crude and refined. If you only look at the front-month price, you miss a lot of what's going on underneath.
+
+Sophie: That's helpful, thank you. Would it be all right if I came back to you with a couple of follow-up questions later in the week?
+
+Daniel: Sure, just send them through the network and I'll get back to you when I can. Happy to help. Sorry if I went off on tangents a bit, I get carried away with this stuff.
+
+Sophie: Not at all, the tangents are the best part. Thanks very much, Daniel, I really appreciate your time.
+
+Daniel: Thanks, Sophie. Have a good rest of your day, and stay dry if you're heading out, it's been pouring here since lunch.
+
+Sophie: Will do. Bye now.
+
+Daniel: Bye.

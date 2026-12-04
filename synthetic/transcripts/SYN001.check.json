@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P1",
+    "present": true,
+    "faithful": true,
+    "quote": "My view is that Malaysian crude palm oil production for the full year 2026 will come in around 19.5 million tonnes. That's my central case."
+  },
+  {
+    "id": "P2",
+    "present": true,
+    "faithful": false,
+    "quote": "Indonesia will implement B50 biodiesel blending in the second half of 2026. I think that's now the planning assumption at the ministry and at the big refiners... Whether it runs on time is always the question. Delays are normal here. But I'd be surprised if the official date moved much."
+  },
+  {
+    "id": "P3",
+    "present": true,
+    "faithful": true,
+    "quote": "Once the replanting gap bites, yields on North Sumatra smallholdings will drop by more than 10 percent. I think that's a realistic number, not a worst case."
+  },
+  {
+    "id": "P4",
+    "present": true,
+    "faithful": true,
+    "quote": "About 40 percent of the fresh fruit bunches our mills buy come from independent smallholders."
+  },
+  {
+    "id": "P5",
+    "present": true,
+    "faithful": true,
+    "quote": "Mills pay less for fruit from uncertified smallholders... That oil cannot be sold into segregated RSPO supply chains."
+  },
+  {
+    "id": "P6",
+    "present": true,
+    "faithful": true,
+    "quote": "So in 2025 the company moved to sourcing only from mills with GPS-mapped plantations, to prepare for EUDR."
+  },
+  {
+    "id": "P7",
+    "present": true,
+    "faithful": true,
+    "quote": "My honest view: EUDR is a well-meaning law that will mostly end up punishing smallholders."
+  },
+  {
+    "id": "P8",
+    "present": true,
+    "faithful": true,
+    "quote": "Refining margins will stay under pressure. That's my honest view."
+  },
+  {
+    "id": "P9",
+    "present": true,
+    "faithful": true,
+    "quote": "My view is that the palm olein discount to soybean oil will narrow to below 50 US dollars a tonne by the end of the second quarter of 2026."
+  },
+  {
+    "id": "P10",
+    "present": true,
+    "faithful": true,
+    "quote": "My guess, and it's only a guess, is that the EU will again delay EUDR enforcement for small companies."
+  }
+]

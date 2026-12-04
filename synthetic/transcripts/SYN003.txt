@@ -1,0 +1,98 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN003 | Date: 2026-03-03 | Language: en
+
+Marco: Okay, I think we're recording. Can you hear me alright?
+
+Tom: Yeah, loud and clear. Sorry, I was on the other line with a client when they sent the invite, so I'm a bit scattered.
+
+Marco: No problem at all. Thanks for making the time. Before we start, I just need to confirm you're fine with me recording this for our notes. It's only for internal use, and I'll send you the transcript if you want it.
+
+Tom: Yeah, that's fine. Go ahead.
+
+Marco: Great. So, I'm Marco, I'm building a new expert network, and what we're trying to figure out right now is how the buy side actually uses these services day to day. Most of what we hear comes from the experts themselves, and we figured we'd be foolish not to talk to the people who write the checks.
+
+Tom: Fair enough. Honestly, I'm not sure how useful I'll be for a supply-side view, I'm on the other end of it. I'm a manager at Halden Partners. We're a strategy consulting firm, mostly doing commercial due diligence and some operational work for private equity clients.
+
+Marco: And how long have you been there?
+
+Tom: Long enough to have opinions about the tools. Maybe a bit over a decade in consulting overall, the last few years in management. I run teams on deals, so I'm the one who ends up deciding what research we need and whether we're going to pay for it.
+
+Marco: Right, so you're not really the person who knows the commodity markets yourself.
+
+Tom: God, no. I'd be useless on that. I'm a generalist. I've spent a fair amount of time on packaging deals, a couple of industrial chemicals deals, a food processing one. I know enough to ask the right questions and to tell when someone's bluffing, but I'm not the one who knows how the resin market actually moves. That's what the experts are for.
+
+Marco: That's interesting, because a lot of our prospective clients are people who do have that background. So let's start with the basics. When a new deal comes in, what does the expert call part of the process look like?
+
+Tom: Okay, so typically the deal team scopes the work with the partner, we figure out the three or four big questions the investment committee needs answered, and then research is one of the workstreams. Expert calls are a chunk of that. We'll use three expert networks in parallel on most due diligences. Not one, not one preferred vendor, three. And we'll sometimes run calls through a fourth if someone on the team has a contact.
+
+Marco: Why three? Why not just pick the best one?
+
+Tom: Because they overlap less than you'd think. The people you get from one network are often the same type of person, like former sales reps or former plant managers, and the pools differ. If you only use one, you get the same three perspectives over and over. Running them in parallel means you hit different pockets of the market. Also, quality varies a lot by sourcing team, so you're kind of hedging on that.
+
+Marco: That makes sense. Can I ask, when you're hedging like that, how do you actually decide who gets booked?
+
+Tom: We've got a sort of checklist. Does the person have recent experience, like within the last couple of years? Are they at the right level? Do they have a conflict with the target or a competitor? Honestly, a lot of it comes down to whether the associate who's running the project has a feel for the sector. The senior people will give a list of who they want to hear from and then the associate goes and finds them.
+
+Marco: And who pays for all this? Is it a line item in the deal budget?
+
+Tom: Yeah, it's in the budget. We'll have a research line, and then the expert calls and any data licences sit under it. I'd say roughly 15 percent of a due diligence budget goes on expert calls, give or take depending on how heavy the work is. For a commodity-heavy deal it can go higher, for a software deal it can be almost nothing.
+
+Marco: Okay, so 15 percent is kind of the typical number for you.
+
+Tom: For us, on the deals we do, yeah. I wouldn't generalise it to the whole industry. Other firms have their own habits. Some of the bigger shops spend more on data and less on calls, and some of the smaller boutiques barely use them at all.
+
+Marco: Got it. You mentioned data licences. Do you also use transcript libraries? Like, searchable archives of past calls?
+
+Tom: We have access to a couple. Honestly, for niche commodity questions they're mostly useless. I know that's not what the vendors want to hear. For a broad question, like what's the general outlook for a sector, or how do customers usually think about switching, they can be a decent starting point. But when you're asking something specific, like what's the typical margin on a certain grade of a specialty input in a particular region, the transcript is three years old and it's about a different grade. You're better off just booking a fresh call.
+
+Marco: That's really useful. A lot of people have told us the libraries are the value proposition.
+
+Tom: Yeah, I think they're good for the first day of a project, when you're trying to get oriented. After that, the live calls do the real work. If I'm honest, I'd rather pay for a good live call than browse a library for two hours.
+
+Marco: Let's talk about the people actually making the calls. Who on your team is doing the interviewing?
+
+Tom: Usually the associates and the analysts. The senior people will join the high-stakes ones, but the day-to-day is juniors. And this is where I see a real split. Junior consultants prefer 30-minute calls because they can fit more calls into a week. They feel productive. Seniors want an hour, sometimes more, because they want to get past the scripted answers.
+
+Marco: Do you agree with the juniors, or do you think the 30-minute format is a problem?
+
+Tom: I think it's a trap. You get maybe twenty minutes of useful content after the pleasantries and the compliance bit. Thirty minutes feels efficient, but you end up with a thin set of notes and then you have to book another call to follow up. So I push people toward longer calls on the important questions, and I'm fine with short ones for quick fact checks.
+
+Marco: That's an interesting tension. Does that come up in how the networks price things?
+
+Tom: Sometimes, yes. Some networks charge by the hour with a minimum, so a 30-minute call can be almost the same price per minute, but the minimum bites. We've had arguments with procurement about it. It's a small thing but it adds up across a big project.
+
+Marco: Okay, I want to ask about the vendors more broadly. How do you feel about the networks you're using right now?
+
+Tom: Mixed. Some are very good at sourcing hard-to-find people and quick at scheduling. Others are fine for the mainstream stuff but struggle the moment you need someone who used to work at a particular supplier. The compliance side has also got heavier, which is good in principle, but it makes everything slower. Everybody in the industry has been through that.
+
+Marco: Do you see that changing over the next year or so?
+
+Tom: I think we're going to consolidate. Honestly, the firm is going to cut the number of expert networks it uses to two by the end of 2026. We've looked at the overlap, we've looked at the spend, and we think two good partners give us most of what we need, with a third as backup. The three-in-parallel approach works, but it's expensive to manage. Juggling three contracts, three sets of compliance forms, three sourcing teams, that's a lot of admin.
+
+Marco: So you're going down to two. What would make you pick one over another when it comes to that cut?
+
+Tom: Speed on niche requests and quality of the screening. Price matters, but it's not the top criterion. If a network can give me three good candidates within a day on a hard question, I'll pay more for that. If they're sending me retired people who've been on every other call in the sector, I'm not interested.
+
+Marco: That's a clear answer. Going back to the process for a second, how do you know whether a call was worth it?
+
+Tom: That's the hard part. We try to write a short note afterward. What did we learn that we didn't know before? Did it change a number in the model? If the answer is no, then the call probably didn't earn its keep, though sometimes it confirms something important, and that's worth something too. We don't track it super rigorously, I'll be honest.
+
+Marco: Would a tool that helps with that be useful to you?
+
+Tom: Possibly. Anything that helps us tie a call back to a specific assumption in the model would be useful. But I'd want it to be lightweight. The associates will not fill out a form. They'll fill out a sentence if you're lucky.
+
+Marco: Fair. I'll make a note of that. Is there anything else on your mind that we haven't covered?
+
+Tom: I guess the thing I'd flag is that the compliance and the calendar stuff takes up more time than people think. On a typical project, the associate spends a lot of hours just scheduling and getting consent forms signed. If someone could fix that, I think a lot of the friction goes away.
+
+Marco: That's really helpful. Would you be open to a follow-up call once we have a prototype? We'd love to show you something and get your reaction.
+
+Tom: Sure, yeah. Send me something and I'll look at it. I can't promise I'll be a good test user, but I'll give honest feedback.
+
+Marco: That's all I need. Thank you, Tom, this has been really useful.
+
+Tom: No problem. Good luck with the build. Let me know when you've got something to show.
+
+Marco: Will do. Have a good afternoon.
+
+Tom: You too. Bye.

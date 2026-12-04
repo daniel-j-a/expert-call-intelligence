@@ -1,0 +1,201 @@
+"""
+Numbers for the ops dashboard (Tier 1 step 6). Plain queries over the Tier 1 tables, no LLM.
+Synthetic test calls are left out unless include_synthetic=True.
+"""
+
+from collections import Counter
+from datetime import date, datetime, timedelta, timezone
+
+
+def _all(q, page=1000):
+    rows, start = [], 0
+    while True:
+        chunk = q.range(start, start + page - 1).execute().data
+        rows += chunk
+        if len(chunk) < page:
+            return rows
+        start += page
+
+
+def _ts(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+
+
+def collect(db, include_synthetic=False, today=None):
+    today = today or date.today()
+    now = datetime.now(timezone.utc)
+    d7, d30 = now - timedelta(days=7), now - timedelta(days=30)
+
+    trans = _all(db.table("transcripts").select(
+        "id,legacy_interview_id,source,source_filename,state,quarantine_reason,is_synthetic,engagement_id,created_at,updated_at"))
+    if not include_synthetic:
+        trans = [t for t in trans if not t["is_synthetic"]]
+    tids = {t["id"] for t in trans}
+    engs = {e["id"]: e for e in _all(db.table("engagements").select("id,kind,call_date"))}
+    ee = _all(db.table("engagement_experts").select("engagement_id,expert_id"))
+    experts = {e["id"]: e for e in _all(db.table("experts").select("id,full_name,is_synthetic"))}
+    if not include_synthetic:
+        experts = {k: v for k, v in experts.items() if not v["is_synthetic"]}
+    direct_experts = {x["expert_id"] for x in ee
+                      if engs.get(x["engagement_id"], {}).get("kind") != "discovery" and x["expert_id"] in experts}
+
+    claims = [c for c in _all(db.table("claims").select(
+        "id,transcript_id,expert_id,kind,is_falsifiable,horizon_end,horizon_source,review_state,claim_text"))
+        if c["transcript_id"] in tids]
+    queue = _all(db.table("review_queue").select("id,item_type,item_id,priority,state,opened_at,reason"))
+    claim_tid = {c["id"]: c["transcript_id"] for c in claims}
+    queue = [q for q in queue if (claim_tid.get(q["item_id"]) if q["item_type"] == "claim" else q["item_id"]) in tids]
+    open_q = [q for q in queue if q["state"] in ("pending", "in_review")]
+
+    runs = _all(db.table("agent_runs").select("agent,state,cost_usd,error,trigger_ref,started_at,latency_ms")
+                .gte("started_at", d30.isoformat()))
+    searches = _all(db.table("search_log").select("query,search_path,result_ids,latency_ms,answer_cost_usd,rating,created_at,options,user_email")
+                    .gte("created_at", d30.isoformat()))
+    searches = [s for s in searches if (s.get("options") or {}).get("answered", True)]
+
+    # Coverage: experts per commodity (L2) and per regulation, from expert calls only
+    cov = _all(db.table("expert_coverage").select("expert_id,node_id"))
+    nodes = {n["id"]: n for n in _all(db.table("taxonomy_nodes").select("id,kind,path,label"))}
+    per_commodity, per_reg = Counter(), Counter()
+    for r in cov:
+        if r["expert_id"] not in experts:
+            continue
+        n = nodes.get(r["node_id"])
+        if n and n["kind"] == "commodity" and n["path"].count("/") == 1:
+            per_commodity[n["label"]] += 1
+        elif n and n["kind"] == "regulation_certification":
+            per_reg[n["label"]] += 1
+    l2_total = sum(1 for n in nodes.values() if n["kind"] == "commodity" and n["path"].count("/") == 1)
+
+    # Claim ledger
+    live_claims = [c for c in claims if c["review_state"] != "rejected"]
+    fals = [c for c in live_claims if c["is_falsifiable"]]
+    due = sorted([c for c in fals if c["horizon_end"] and date.fromisoformat(c["horizon_end"]) <= today + timedelta(days=90)],
+                 key=lambda c: c["horizon_end"])
+    names = {k: v["full_name"] for k, v in experts.items()}
+    legacy = {t["id"]: t["legacy_interview_id"] for t in trans}
+
+    # Search health
+    s7 = [s for s in searches if _ts(s["created_at"]) >= d7]
+    rated = [s for s in searches if s["rating"] is not None]
+    lat = sorted(s["latency_ms"] for s in searches if s["latency_ms"] is not None)
+
+    # Pipeline
+    pipe = [r for r in runs if r["agent"] == "pipeline"]
+    # Only each file's latest attempt counts: a file that failed and then went through is fine
+    latest = {}
+    for r in sorted(pipe, key=lambda r: r["started_at"]):
+        latest[r["trigger_ref"]] = r
+    pipe_fail_7 = [r for r in latest.values() if r["state"] == "failed" and _ts(r["started_at"]) >= d7]
+    drive_trans = [t for t in trans if t["source"] == "drive"]
+    last_drive = max((t["created_at"] for t in drive_trans), default=None)
+
+    cost_runs = sum(float(r["cost_usd"] or 0) for r in runs)
+    cost_search = sum(float(s["answer_cost_usd"] or 0) for s in searches)
+    per_transcript = [float(r["cost_usd"] or 0) for r in runs if r["agent"] in ("profile", "claims")]
+
+    attention = []
+    stuck = [t for t in trans if t["state"] in ("received", "converting", "extracting")
+             and _ts(t["updated_at"]) < now - timedelta(hours=1)]
+    if stuck:
+        attention.append(("warning", f"{len(stuck)} transcript(s) stuck mid-pipeline for over an hour",
+                          ", ".join(t["legacy_interview_id"] or t["source_filename"] for t in stuck)))
+    # Quarantine covers files rejected before a transcript row exists (e.g. unreadable), so it
+    # comes from the pipeline runs (30 days), not from transcripts.state
+    q_files = [r for r in latest.values() if r["state"] == "failed"
+               and (r["error"] or "").startswith("quarantined")]
+    retrying = [r for r in pipe_fail_7 if not (r["error"] or "").startswith("quarantined")]
+    if q_files:
+        attention.append(("warning", f"{len(q_files)} file(s) sent to Quarantine in the last 30 days",
+                          "; ".join((r["error"] or "")[13:110] for r in q_files[:3])
+                          + ". Fix and re-upload, or delete from the Quarantine folder."))
+    if retrying:
+        attention.append(("warning", f"{len(retrying)} file(s) failing and waiting to retry",
+                          (retrying[-1]["error"] or "")[:160]))
+    fallback = [s for s in searches if "failed" in (s["search_path"] or "")]
+    if fallback:
+        attention.append(("warning", f"{len(fallback)} search(es) ran keyword-only because vector search failed",
+                          "Usually the Voyage rate limit; add a payment method in Voyage to lift it."))
+    old_q = [q for q in open_q if _ts(q["opened_at"]) < now - timedelta(days=7)]
+    if old_q:
+        attention.append(("info", f"{len(old_q)} review item(s) open for more than 7 days",
+                          "Oldest opened " + min(q["opened_at"] for q in old_q)[:10]))
+    overdue = [c for c in fals if c["horizon_end"] and date.fromisoformat(c["horizon_end"]) < today]
+    if overdue:
+        attention.append(("info", f"{len(overdue)} forecast(s) past their horizon and not yet checked",
+                          "Resolution tracking comes with the ledger's next phase."))
+    try:
+        evals = db.table("eval_runs").select("suite,passed,total,ok,metrics,run_at") \
+            .order("run_at", desc=True).limit(10).execute().data
+    except Exception:          # table not created yet
+        evals = []
+    last_eval = evals[0] if evals else None
+    if last_eval and not last_eval["ok"]:
+        attention.append(("warning", f"Retrieval eval below the bar: {last_eval['passed']}/{last_eval['total']} questions pass",
+                          f"Run {last_eval['run_at'][:10]}. See the per-question results under Search health."))
+    elif not last_eval or _ts(last_eval["run_at"]) < now - timedelta(days=8):
+        attention.append(("info", "No retrieval eval in the last 8 days",
+                          "The weekly eval runs on Modal on Mondays; check the expert-intel-app logs."))
+    attention.append(("info", "No redaction step (internal prototype)",
+                      "Client names stay in transcripts. Required before anything is client-facing (spec §14)."))
+
+    return {
+        "overview": {
+            "experts_searchable": len(direct_experts),
+            "interviewees": len({x["expert_id"] for x in ee if x["expert_id"] in experts}),
+            "transcripts": len(trans),
+            "open_review": len(open_q),
+            "open_review_claims": sum(1 for q in open_q if q["item_type"] == "claim"),
+            "falsifiable": len(fals),
+            "falsifiable_accepted": sum(1 for c in fals if c["review_state"] == "accepted"),
+            "questions_7d": len(s7),
+            "helpful_rate": (sum(1 for s in rated if s["rating"] == 1) / len(rated)) if rated else None,
+            "rated": len(rated),
+            "cost_30d": cost_runs + cost_search,
+            "cost_per_question": (cost_search / len(searches)) if searches else None,
+            "cost_per_transcript": (sum(per_transcript) / max(1, len([r for r in runs if r["agent"] == "claims"])))
+                                   if per_transcript else None,
+        },
+        "attention": attention,
+        "pipeline": {
+            "by_state": Counter(t["state"] for t in trans),
+            "by_source": Counter(t["source"] for t in trans),
+            "drive_received": len(drive_trans),
+            "last_drive_file": last_drive,
+            "runs_30d": Counter((r["agent"], r["state"]) for r in runs),
+        },
+        "queue": {
+            "by_type": Counter(q["item_type"] for q in open_q),
+            "by_priority": Counter(q["priority"] for q in open_q),
+            "decided_30d": Counter(q["state"] for q in queue if q["state"] not in ("pending", "in_review")),
+        },
+        "coverage": {"commodities": per_commodity.most_common(), "regulations": per_reg.most_common(),
+                     "l2_covered": len(per_commodity), "l2_total": l2_total},
+        "search": {
+            "per_day": Counter(s["created_at"][:10] for s in searches),
+            "paths": Counter(s["search_path"] for s in searches),
+            "no_result": sum(1 for s in searches if not s["result_ids"]),
+            "total_30d": len(searches),
+            "latency_p50": lat[len(lat) // 2] if lat else None,
+            "latency_p90": lat[int(len(lat) * 0.9)] if lat else None,
+            "thumbs_up": sum(1 for s in rated if s["rating"] == 1),
+            "thumbs_down": sum(1 for s in rated if s["rating"] == -1),
+            "recent_down": [s["query"] for s in sorted(searches, key=lambda s: s["created_at"], reverse=True)
+                            if s["rating"] == -1][:5],
+            "users_30d": len({s.get("user_email") for s in searches if s.get("user_email")}),
+            "evals": evals,
+        },
+        "ledger": {
+            "claims": len(live_claims),
+            "by_kind": Counter(c["kind"] for c in live_claims),
+            "by_review": Counter(c["review_state"] for c in fals),
+            "horizon_source": Counter(c["horizon_source"] for c in fals),
+            "due": [{"Resolves by": c["horizon_end"], "Expert": names.get(c["expert_id"], "?"),
+                     "Call": legacy.get(c["transcript_id"]), "Horizon": c["horizon_source"],
+                     "Reviewed": c["review_state"], "Claim": c["claim_text"]} for c in due],
+        },
+        "failures": [{"When": r["started_at"][:16].replace("T", " "), "Step": r["agent"],
+                      "Ref": (r["trigger_ref"] or "")[:12], "Error": (r["error"] or "")[:200]}
+                     for r in sorted(runs, key=lambda r: r["started_at"], reverse=True)
+                     if r["state"] == "failed"][:10],
+    }

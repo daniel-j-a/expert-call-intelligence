@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D1",
+    "present": true,
+    "faithful": true,
+    "quote": "We'll use three expert networks in parallel on most due diligences. Not one, not one preferred vendor, three."
+  },
+  {
+    "id": "D2",
+    "present": true,
+    "faithful": true,
+    "quote": "I'd say roughly 15 percent of a due diligence budget goes on expert calls, give or take depending on how heavy the work is."
+  },
+  {
+    "id": "D3",
+    "present": true,
+    "faithful": false,
+    "quote": "for niche commodity questions they're mostly useless. ... For a broad question ... they can be a decent starting point."
+  },
+  {
+    "id": "D4",
+    "present": true,
+    "faithful": true,
+    "quote": "the firm is going to cut the number of expert networks it uses to two by the end of 2026."
+  },
+  {
+    "id": "D5",
+    "present": true,
+    "faithful": false,
+    "quote": "Junior consultants prefer 30-minute calls because they can fit more calls into a week. They feel productive."
+  }
+]
