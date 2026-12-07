@@ -23,6 +23,11 @@ from pathlib import Path
 
 PINK_PAGE = "https://www.worldbank.org/en/research/commodity-markets"
 PINK_LINK = re.compile(r"https://thedocs\.worldbank\.org/en/doc/[0-9a-f-]+/related/CMO-Historical-Data-Monthly\.xlsx")
+# GBP/USD, monthly average. Bank of England first (reachable from the Modal servers); FRED as a fallback
+# (FRED times out from Modal's network, 2026-12-07).
+BOE_URL = ("https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2020"
+           "&Dateto=now&SeriesCodes=XUMAUSS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N")
+BOE_PAGE = BOE_URL     # the CSV the figures come from
 FX_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXUSUK"
 FX_PAGE = "https://fred.stlouisfed.org/series/EXUSUK"
 CACHE = Path("/tmp/pink_sheet_cache.xlsx")
@@ -68,10 +73,25 @@ def pink_sheet():
 
 
 def usd_per_gbp():
-    """{'YYYY-MM': USD per GBP}, monthly average (FRED EXUSUK)."""
-    rows = csv.reader(io.StringIO(_get(FX_URL).text))
-    next(rows)
-    return {r[0][:7]: float(r[1]) for r in rows if len(r) == 2 and r[1] not in ("", ".")}
+    """{'YYYY-MM': USD per GBP}, monthly average, plus '_source' naming where it came from."""
+    from datetime import datetime
+    errors = []
+    try:   # Bank of England series XUMAUSS: spot US$ into sterling, monthly average
+        rows = list(csv.reader(io.StringIO(_get(BOE_URL, timeout=20).text)))[1:]
+        out = {datetime.strptime(r[0].strip(), "%d %b %Y").strftime("%Y-%m"): float(r[1]) for r in rows if len(r) >= 2 and r[1].strip()}
+        if out:
+            return {**out, "_source": ("Bank of England (XUMAUSS)", BOE_PAGE)}
+        errors.append("Bank of England returned no rows")
+    except Exception as e:
+        errors.append(f"Bank of England: {type(e).__name__}")
+    try:
+        rows = csv.reader(io.StringIO(_get(FX_URL, timeout=20).text))
+        next(rows)
+        out = {r[0][:7]: float(r[1]) for r in rows if len(r) == 2 and r[1] not in ("", ".")}
+        return {**out, "_source": ("FRED (EXUSUK)", FX_PAGE)}
+    except Exception as e:
+        errors.append(f"FRED: {type(e).__name__}")
+    raise RuntimeError("GBP/USD unavailable (" + "; ".join(errors) + ")")
 
 
 # ---------------------------------------------------------------------------
@@ -186,8 +206,8 @@ def evaluate(rule, ps=None, fx=None):
         "note": f"{rule['says']}. {rule['caveat']} Monthly figures: " +
                 ", ".join(f"{m} {_fmt(v, rule['unit'])}" for m, v in vals.items()) + ".",
         "evidence": {
-            "source_url": PINK_PAGE + (" · " + FX_PAGE if rule["unit"] == "GBP/t" else ""),
-            "source_name": f"World Bank Pink Sheet ({ps.get('_updated') or 'monthly prices'})" + (", GBP/USD from FRED" if rule["unit"] == "GBP/t" else ""),
+            "source_url": PINK_PAGE + (" · " + fx.get("_source", ("", FX_PAGE))[1] if rule["unit"] == "GBP/t" else ""),
+            "source_name": f"World Bank Pink Sheet ({ps.get('_updated') or 'monthly prices'})" + (", GBP/USD from " + fx.get("_source", ("FRED",))[0] if rule["unit"] == "GBP/t" else ""),
             "observed_value": observed, "series_label": f"{label} ({rule['unit']})", "unit": rule["unit"],
             "series": series_out, "threshold": thr, "op": op, "window": [rule["start"], rule["end"]], "how": rule["how"],
         },

@@ -61,6 +61,13 @@ h2, h3, h4 {{font-weight: 650; letter-spacing: -0.015em;}}
 .stTabs [data-baseweb="tab-list"] {{gap: 0.25rem; border-bottom: 1px solid {LINE};}}
 .stTabs [data-baseweb="tab"] {{padding: 0.55rem 0.9rem;}}
 blockquote {{border-left: 3px solid {GREEN}; background: #fff; padding: 0.5rem 1rem; border-radius: 0 8px 8px 0;}}
+/* running indicator: replace Streamlit's animated sports figures with a plain spinner and label */
+[data-testid="stStatusWidget"] {{font-size: 0.85rem; color: {MUTED}; display: flex; align-items: center; gap: 0.5rem;}}
+[data-testid="stStatusWidget"] > * {{display: none !important;}}
+[data-testid="stStatusWidget"]::before {{content: ""; width: 14px; height: 14px; border-radius: 50%;
+  border: 2px solid {LINE}; border-top-color: {GREEN}; animation: ei-spin 0.8s linear infinite;}}
+[data-testid="stStatusWidget"]::after {{content: "Running"; font-weight: 550;}}
+@keyframes ei-spin {{to {{transform: rotate(360deg);}}}}
 </style>
 """
 

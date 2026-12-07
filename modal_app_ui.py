@@ -4,8 +4,8 @@ Expert Insights on Modal (Tier 1 step 7).
   ui            the Streamlit app (search, review queue, ops dashboard) behind Google sign-in,
                 at https://<modal-workspace>--expert-insights.modal.run. Refuses to start if
                 sign-in isn't configured, so it can't be exposed without auth by mistake.
-                Keeps one container warm (min_containers=1) so there is no cold start; this
-                bills around the clock.
+                Scales to zero when idle (scaledown_window=300), so it costs nothing between
+                uses; the first visit after a quiet spell takes a cold start (~20-40 s).
   weekly_eval   the free retrieval eval every Monday 06:00 UTC; results go to eval_runs and
                 show on the ops dashboard.
 
@@ -48,7 +48,7 @@ image = (
 
 @app.function(image=image,
               secrets=[modal.Secret.from_name("expert-intel-tier1"), modal.Secret.from_name("expert-intel-app-auth")],
-              max_containers=1, min_containers=1, timeout=3600,
+              max_containers=1, min_containers=0, scaledown_window=300, timeout=3600,
               region="eu-west")     # next to the Supabase database: 80 ms per query instead of 350 ms from the US
 @modal.concurrent(max_inputs=50)
 @modal.web_server(8000, startup_timeout=120, label=APP_LABEL)

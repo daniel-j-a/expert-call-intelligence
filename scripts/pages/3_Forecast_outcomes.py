@@ -74,9 +74,15 @@ def done(msg):
 
 
 @st.cache_data(ttl=6 * 3600, show_spinner=False)
-def _data():
-    """Latest World Bank prices and GBP/USD; cached for six hours."""
-    return OS.pink_sheet(), OS.usd_per_gbp()
+def _prices():
+    """Latest World Bank Pink Sheet prices; cached for six hours."""
+    return OS.pink_sheet()
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner=False)
+def _fx():
+    """GBP/USD monthly averages (Bank of England, FRED as fallback); only fetched for GBP forecasts."""
+    return OS.usd_per_gbp()
 
 
 def who(c):
@@ -118,7 +124,7 @@ for heading, _cs in grouped(F["due"]):
                 if st.button("Check against World Bank data", key=f"chk_{c['id']}", icon=":material/query_stats:"):
                     with st.spinner("Fetching the latest prices…"):
                         try:
-                            st.session_state[f"prop_{c['id']}"] = OS.evaluate(rule, *_data())
+                            st.session_state[f"prop_{c['id']}"] = OS.evaluate(rule, _prices(), _fx() if rule['unit'] == 'GBP/t' else {})
                         except Exception as err:
                             st.error(f"Couldn't fetch the data: {type(err).__name__}: {str(err)[:150]}")
                 prop = st.session_state.get(f"prop_{c['id']}")
@@ -128,7 +134,8 @@ for heading, _cs in grouped(F["due"]):
                     st.caption(prop["note"])
                     if ev.get("series"):
                         st.altair_chart(OS.chart(ev), use_container_width=True)
-                    st.caption("A proposal from the data, scored by the fixed tolerance rules. It isn't saved until you record it.")
+                    st.caption("A proposal from the data, scored by the fixed tolerance rules. It isn't saved until you record it."
+                               + ("" if resolver else " **To record it, type your name in the sidebar and press Enter.**"))
                     if st.button("Record this outcome", key=f"rec_{c['id']}", type="primary", icon=":material/save:",
                                  disabled=not resolver):
                         try:
