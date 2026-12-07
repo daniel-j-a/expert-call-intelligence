@@ -1,0 +1,132 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN009 | Date: 2026-11-26 | Language: en
+
+Sophie: Hi Camila, can you hear me okay? I've got a bit of an echo on my end.
+
+Camila: Hi Sophie, yes, I can hear you fine. Maybe it's my headset. Give me one second. Is that better?
+
+Sophie: Much better, thank you. Thanks for making time today, I know the week is busy for you.
+
+Camila: No problem. It's a busy time of year, but honestly the post-harvest period is always a bit calmer than the picking season, so I'm glad to talk. Sorry, my assistant just brought me coffee, and I'm trying not to spill it on the keyboard.
+
+Sophie: Ha, the classic. Before we get into it, I just need to run through the usual housekeeping. We're not going to ask you for anything confidential about your cooperative's internal pricing contracts or any member-level financials that aren't public. If we drift there, just tell me and we'll move on. Is that all fine?
+
+Camila: Yes, that's fine. Honestly, most of what I'd talk about is what everyone in the region already knows. The gossip is in the coffee shops, not in my office.
+
+Sophie: Great. So, for the record, could you give me a quick overview of your role and the cooperative?
+
+Camila: Sure. I'm head of origination at Cooperativa Sul de Minas. Origination basically means I'm responsible for buying coffee from our members and from the other producers we work with, grading it, deciding what goes into which lot, and then selling it to exporters and directly to roasters when we do direct trade. So I'm between the farm gate and the export side. I've been here a long time, long enough to remember when we were still doing everything on paper in the back office.
+
+Sophie: And the cooperative is based in Minas Gerais?
+
+Camila: Yes, south of Minas. It's a very mountainous area, lots of small plots on hillsides, which makes mechanisation hard. That shapes a lot of what we do. You can't just send a big combine through everything the way you can in some of the flatter regions.
+
+Sophie: Right, and I want to get into the membership side a bit later. But first, I wanted to ask about the harvest. The 2026/27 season has just wrapped up, right?
+
+Camila: Yes, we've basically finished receiving coffee for the season. There's still some processing and some late picking on a few farms, but the bulk is in. And, I'll be honest with you, the crop came in smaller than the market expected. Smaller than what the trade was pencilling in back in the middle of the year, anyway.
+
+Sophie: Can you say a bit more about what drove that? Was it weather, or something else?
+
+Camila: Mostly weather, but it's not as simple as one bad event. We had irregular rain through the early part of the growing season, and then some of the trees didn't set as much fruit as the agronomists were hoping for. You get a lot of flower drop when the timing is off. Then there's the usual stuff, the coffee berry borer and some leaf issues on the older plantings that we're still trying to manage. None of it is catastrophic on its own, but they add up.
+
+Sophie: Sorry, go on.
+
+Camila: No, that's fine. I was just going to say that the quality on what we did get is quite good, which is a bit of a silver lining. Fewer beans, but cleaner cup profiles in a lot of lots. Roasters are happy with the samples, which is nice, but it doesn't really change the volume problem.
+
+Sophie: Got it. How did the volume you received compare with last season, roughly?
+
+Camila: Lower. Noticeably lower. I don't want to get into our exact intake figures because that's internal, but the general direction is clear. Most of the cooperatives I talk to in the region had the same experience. Everyone was a bit more optimistic in the spring than they ended up being.
+
+Sophie: Okay. Now, looking ahead, what's the feeling in the region about next year, the 2027/28 crop?
+
+Camila: That's the big question everybody's asking right now. And I'll be direct with you: Brazil's 2027/28 arabica crop will be below 40 million 60-kg bags, and the main reason is the dry spell during flowering. When the rains don't come at the right time in the spring, the flowers don't open properly, or they open and then fall off. We saw a version of that in some areas this year, but what we're hearing from the agronomists on the ground is that the dry period is going to be more severe than we'd like, and that's going to take a big bite out of the crop.
+
+Sophie: Are you saying that's the central case you're hearing, or is it more of a risk scenario?
+
+Camila: Honestly, the people I trust are treating it as the base case, not a tail risk. I know some of the big forecasting houses have a range, and some of them are a bit more hopeful. But on the farms, the agronomists are looking at the flowering conditions and they're not happy. So I'd say the mood in the cooperative is cautious.
+
+Sophie: That's helpful. Let me switch to prices for a second. Where do you think ICE arabica futures are heading?
+
+Camila: Okay, so, prices are obviously the thing everyone wants to know about. I think ICE arabica futures will still be above 3.50 US dollars a pound at the end of June 2027. That's my view. Supply is tight, the stocks in the certified warehouses have been drawing down, and with a smaller Brazilian crop coming, there's not a lot of room for the market to fall back quickly.
+
+Sophie: Sorry, just to be clear, you're saying above 3.50 dollars a pound at the end of June 2027, not just at some point during the year?
+
+Camila: Yes, at the end of June 2027. Not a peak, not a spike, but the level at that point in time. I'm not saying prices can't go up and down in between, because they will. Volatility is going to be high. But my expectation is that we're not going back to the levels people were comfortable with a couple of years ago.
+
+Sophie: Okay, that's clear. What about the farmers themselves? How are they reacting to these prices?
+
+Camila: Well, the farmers are happy in one sense and worried in another. Happy because the prices have been good, and they've been able to pay off some debts and invest in the older plots. Worried because the input costs have gone up. Fertiliser, labour, fuel, all of that. So the margin is better than it was, but it's not as fat as the headline prices make it look. And a lot of them remember how fast things can turn, so they're being careful about how much they commit to expansion.
+
+Sophie: Right. Let me ask you about your members, then. Can you describe the typical member for me?
+
+Camila: Sure. This is a cooperative of small producers, so the typical member is a family farm. About 60 percent of the cooperative's members farm less than 20 hectares. A lot of them are multigenerational, the son or daughter is working alongside the parents, sometimes they're doing a bit of coffee and a bit of dairy or some other crop on the side. The bigger farms exist, but they're the minority in our membership.
+
+Sophie: Sorry, I think you cut out for a second there. Did you say about 60 percent are under 20 hectares?
+
+Camila: Yes, sorry, it dropped. About 60 percent of our members farm less than 20 hectares. That's the number I'd use. The rest are spread across the bigger holdings.
+
+Sophie: Thanks. And how does that affect the way you do business? Does a small-farm membership mean the cooperative handles things differently?
+
+Camila: Oh, absolutely. We do a lot of the aggregation, so individual members bring their cherry or parchment to our collection points, we handle the drying, milling, and sorting, and then we sell the lots. For a small farmer, that's the only way they can get access to the export market, because they can't meet the minimum lot sizes on their own. So a lot of our work is basically making a small farm's coffee look like something a roaster in Europe or the United States will pay a premium for.
+
+Sophie: And do you do any traceability or certification work on top of that?
+
+Camila: We do some. There are a few certifications that the members can opt into, and the roasters who buy direct often want traceability down to a specific group of farms. We've put a lot of investment into the data side, so each lot has a record of which members contributed. It takes time, but the buyers value it.
+
+Sophie: Okay, let's talk about the buyers, then. What are roasters asking for right now?
+
+Camila: Roasters are under pressure. The costs of green coffee have gone up a lot, and their customers aren't always willing to pay more for their retail products. So they're looking at every way they can to manage cost while keeping the flavour profile their customers expect. That's leading to some changes in blend design.
+
+Sophie: What kind of changes?
+
+Camila: The most obvious one is that roasters are putting more robusta into their blends because arabica has become too expensive relative to robusta. That's been happening for a while, but it's accelerated this year. Robusta gives you body and crema, and it's cheaper, so for a blend that's sold at a particular price point, it makes sense. Some of the big roasters have been quite open about it with us. They say, look, we can't keep paying for pure arabica at this level and still sell the product at the shelf price consumers are used to.
+
+Sophie: Hmm. And does that hurt your business, or is it more of a shift that you can work around?
+
+Camila: It's a bit of both. We do sell some robusta, and we have partners in Espírito Santo, but our core is arabica, and the premium arabica buyers are still there. The issue is the price-sensitive segment. That's where the robusta switch is happening. So we're focusing more on the specialty and the high-end lots, where the roasters still want the arabica character.
+
+Sophie: Are you seeing any roasters go the other way, sticking with higher arabica content?
+
+Camila: A few, yes. The ones that are positioning themselves as premium brands. They're not going to compromise on the arabica, because that's the whole story they're selling. But they're also the ones who are most sensitive to quality, so they're pushing us hard on consistency. If a lot doesn't match the sample, they won't take it again.
+
+Sophie: That makes sense. Going back to the weather, how are you thinking about risk management for the cooperative over the next season?
+
+Camila: Well, we've tried to be more conservative. We're not locking in everything at today's prices, because we don't know where the market is going, but we're also not leaving everything open. We use a mix of forward contracts and some hedging through the futures market, but I'm not going to tell you the exact split. And we're spending more time talking to our members about the dry-season management, things like mulching, shade management, irrigation where they have access to it. Anything that helps the trees get through a dry spell better.
+
+Sophie: Is irrigation common among your members?
+
+Camila: Not very. It's expensive, and a lot of our members are on hillsides where water is a real challenge to get to. So it's more of a selective thing. The bigger farms have some, the smaller ones are mostly relying on rainfall and whatever they can do with mulch and cover crops.
+
+Sophie: Okay, that's interesting. Let me ask you about the logistics side. Have you seen any changes in shipping or port delays?
+
+Camila: Some, but nothing dramatic compared with a few years back. The main thing is that the schedules are less predictable than they used to be, so we're planning with more buffer. Freight rates have come down from the peaks, but they're still higher than the old normal, and insurance is a line item people are paying closer attention to.
+
+Sophie: Sorry, can you hear me? I think my line dropped.
+
+Camila: Yes, I can hear you. Your line was breaking up a bit. Do you want to repeat the question?
+
+Sophie: Sorry, I think I lost it. Could you say a bit more about the financing side? Are banks lending to the cooperative and to members the way they were?
+
+Camila: Yes, mostly. The rural credit lines have been available, though the conditions are tighter than they were. Interest rates are high by historical standards, so the members who are borrowing are being careful. The good news is that with the prices we've had, many of them have been able to repay more than they expected, so the balance sheets look healthier than they did a few years back. Some of that goodwill is going to be tested if the crop is short, of course.
+
+Sophie: Right. And how are the younger members? Is there an interest in staying in coffee?
+
+Camila: There's definitely more interest than there was ten years ago, honestly. Coffee prices have made it look like a real career again, not just something the parents do. But it's still a hard life. The work is physical, the weather is unpredictable, and a lot of young people want to go to the city for other jobs. So we're trying to make the cooperative attractive to them with training, with better technology, and with access to the buyers, so they can see a path.
+
+Sophie: Is there anything you'd want the market to understand that it's probably missing?
+
+Camila: I'd say the supply side is more fragile than the headline numbers suggest. People look at the national totals and think there's a big cushion somewhere. But a lot of the production is in small lots, scattered across many farms, and when a dry spell hits during flowering, you don't get a single disaster, you get a thousand small losses that add up. That's hard to see from far away.
+
+Sophie: That's a really useful point. Last question from me, do you expect the cooperative's volumes to recover next season, or is it going to be another tight year for you?
+
+Camila: Honestly, it's going to be tight. If the dry spell in flowering is as bad as people are worried about, we'll be working with less coffee again, and that means more competition among buyers for the lots we do have. That's probably good for prices, but it's tough for our roasting customers, and it's tough for the members who need stable income.
+
+Sophie: Thank you, Camila. That's been really helpful. Is there anything you think I should have asked but didn't?
+
+Camila: Not really. Maybe just that if you talk to other cooperatives in the region, you'll hear similar stories but with different details. Some of the smaller associations are more exposed than we are, because they have less access to finance and fewer buyers. So don't just take one view from one cooperative.
+
+Sophie: Good point, I'll make sure we speak to a few more. Thanks again for your time, and enjoy the rest of your coffee.
+
+Camila: Thank you, Sophie. Good luck with the rest of your calls. Bye now.
+
+Sophie: Bye.

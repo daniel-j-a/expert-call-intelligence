@@ -161,18 +161,57 @@ def main():
     # pass the recall bar (6 of 7 today), fixed 2026-12-01.
     passed = sum(1 for r in rows if r["newd_all"][0] is not None and r["newd_all"][0] >= bar)
     total = sum(1 for r in rows if r["newd_all"][0] is not None)
+    builtin_ok = total > 0 and passed >= 0.8 * total
+    custom = run_custom(custom_questions())
+    c_passed = sum(1 for r in custom if r["passed"])
+    custom_ok = not custom or c_passed >= 0.8 * len(custom)
     summary = {
-        "suite": "retrieval@tier1", "passed": passed, "total": total, "ok": passed >= 0.8 * total,
+        "suite": "retrieval@tier1", "passed": passed, "total": total, "ok": builtin_ok and custom_ok,
         "metrics": {
             "recall_hybrid_discovery": avg("newd_all"), "precision_hybrid_discovery": avg("newd_all", 1),
             "recall_hybrid_default": avg("new_direct"),
             "experts_with_expert_calls": len(direct),
+            "custom": {"passed": c_passed, "total": len(custom), "per_question": custom},
             "per_question": [{"q": r["q"], "recall": r["newd_all"][0], "precision": r["newd_all"][1],
                               "missed": r["newd_all"][2], "path": r["paths"][1]} for r in rows],
         },
     }
-    print(f"\nTracked: hybrid+discovery {passed}/{total} pass -> {'OK' if summary['ok'] else 'BELOW BAR'}")
+    if custom:
+        print(f"\nYour questions: {c_passed}/{len(custom)} pass")
+    print(f"\nTracked: hybrid+discovery {passed}/{total} pass -> {'OK' if summary['ok'] else ('NOTHING MEASURED' if not total else 'BELOW BAR')}")
     return summary
+
+
+# User-defined questions (table eval_questions, eval_questions.sql) ----------------------------
+def custom_questions(synthetic=False):
+    """Active user-defined questions for the real data (synthetic=False) or the demo (True).
+    [] when the table hasn't been created yet."""
+    try:
+        return admin().table("eval_questions").select("id,query,expected_expert_ids,created_by,created_at") \
+            .eq("active", True).eq("is_synthetic", synthetic).order("created_at").execute().data
+    except Exception:
+        return []
+
+
+def run_custom(questions, synthetic_only=False):
+    """Search each question and score it against the experts the author said should come back
+    (same recall@5 bar as the built-in seven). A search that errors is recorded, not raised."""
+    names = {e["id"]: e["full_name"] for e in admin().table("experts").select("id,full_name").execute().data}
+    bar = PASS_CRITERIA["recall_at_k"]
+    out = []
+    for q in questions:
+        truth = {names[i] for i in q["expected_expert_ids"] if i in names}
+        row = {"id": q["id"], "q": q["query"], "expected": sorted(truth)}
+        try:
+            res = search_tier1.search(q["query"], limit=RETRIEVAL_K, include_discovery=True, synthetic_only=synthetic_only)
+            recall, precision, missed = score({e["full_name"] for e in res["experts"]}, truth)
+            row.update(recall=recall, precision=precision, missed=missed, path=res["path"],
+                       found=[e["full_name"] for e in res["experts"]],
+                       passed=recall is not None and recall >= bar)
+        except Exception as e:
+            row.update(recall=None, precision=None, missed=sorted(truth), path=f"error: {str(e)[:80]}", found=[], passed=False)
+        out.append(row)
+    return out
 
 
 def save(summary):

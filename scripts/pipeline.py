@@ -19,6 +19,7 @@ Every step writes an agent_runs row (model, tokens, cost, latency, error).
 Runs on Modal (modal_pipeline.py) on a schedule. Locally, for testing:
   python3 scripts/pipeline.py --list        # show what's in Inbox, change nothing (free)
   python3 scripts/pipeline.py               # process Inbox once (bills Claude, ~$0.01/transcript)
+  python3 scripts/pipeline.py --local synthetic/transcripts/SYN007.txt ...   # same steps, files on disk
 
 Credentials: GOOGLE_SERVICE_ACCOUNT_JSON (or secrets/drive-sa.json locally),
 SUPABASE_SECRET_KEY, VOYAGE_API_KEY, ANTHROPIC_API_KEY.
@@ -105,6 +106,25 @@ class Drive:
     def move(self, file_id, to):
         self.api.files().update(fileId=file_id, addParents=FOLDERS[to],
                                 removeParents=FOLDERS["inbox"], fields="id").execute()
+
+
+class LocalFiles:
+    """Same interface as Drive for files on disk (--local): used to load synthetic test calls
+    through exactly the same steps. Nothing is moved; files stay where they are."""
+
+    def __init__(self, paths):
+        self.paths = [Path(p).resolve() for p in paths]
+
+    def inbox(self):
+        return [{"id": f"local:{p.name}", "name": p.name, "mimeType": MIME_TXT if p.suffix == ".txt" else MIME_DOCX,
+                 "createdTime": datetime.fromtimestamp(p.stat().st_mtime, timezone.utc).isoformat(), "path": str(p)}
+                for p in self.paths]
+
+    def download(self, f):
+        return Path(f["path"]).read_bytes()
+
+    def move(self, file_id, to):
+        print(f"  ({file_id}: would move to {to})")
 
 
 # ---------------------------------------------------------------------------
@@ -387,6 +407,16 @@ def process(f, drive, db, runs, tax_ids):
             runs.end(crun, "failed", error=str(e))
             raise
         claims, shape = conform(claims, ec.TOOL["input_schema"])
+        # A tag that isn't in the taxonomy has nowhere to go, but it shouldn't cost the call all its claims
+        # (one invented tag once discarded 30): drop the tag, keep the claim, and flag the call for review.
+        dropped = []
+        for c in claims.get("claims", []):
+            bad = [t for t in c.get("tags", []) if t.get("id") not in ec.ALLOWED_SET]
+            if bad:
+                dropped += [t.get("id") for t in bad]
+                c["tags"] = [t for t in c["tags"] if t not in bad]
+        if dropped:
+            pproblems.append(f"claim tag(s) not in the taxonomy were dropped, claims kept: {sorted(set(map(str, dropped)))[:5]}")
         cproblems = [f"shape: {s}" for s in shape] + ec.validate(claims)
         runs.end(crun, "succeeded" if not cproblems else "failed", cusage, "; ".join(cproblems) or None)
 
@@ -418,8 +448,9 @@ def process(f, drive, db, runs, tax_ids):
         if old:
             db.table("review_queue").delete().in_("item_id", old).execute()
         db.table("review_queue").delete().eq("item_id", trans_id).execute()
+        _drop_link_queue_items(db, trans_id)       # their claim_links go with the claims (on delete cascade)
         db.table("claims").delete().eq("transcript_id", trans_id).execute()
-        db.table("expert_coverage").delete().eq("source_transcript_id", trans_id).execute()
+        _reset_coverage(db, trans_id)
 
         unmapped = []
 
@@ -484,6 +515,31 @@ def process(f, drive, db, runs, tax_ids):
                 "attempt": prior + 1, "error": f"{type(e).__name__}: {str(e)[:300]}"}
 
 
+def _reset_coverage(db, trans_id):
+    """Before reprocessing: drop the 'from calls' coverage this transcript wrote, but keep any
+    expertise an analyst claimed by hand on the same rows (tier1_experts.sql)."""
+    try:
+        db.table("expert_coverage").delete().eq("source_transcript_id", trans_id).is_("claimed_level", "null").execute()
+        db.table("expert_coverage").update({"confidence": None, "evidence": None, "source_transcript_id": None}) \
+            .eq("source_transcript_id", trans_id).execute()
+    except Exception:                         # claimed_level column not there yet
+        db.table("expert_coverage").delete().eq("source_transcript_id", trans_id).execute()
+
+
+def _drop_link_queue_items(db, trans_id):
+    """Review-queue items for disagreements involving this transcript's claims, before reprocessing."""
+    cids = [c["id"] for c in db.table("claims").select("id").eq("transcript_id", trans_id).execute().data]
+    try:
+        for i in range(0, len(cids), 100):
+            chunk = ",".join(cids[i:i + 100])
+            lids = [l["id"] for l in db.table("claim_links").select("id")
+                    .or_(f"from_claim_id.in.({chunk}),to_claim_id.in.({chunk})").execute().data]
+            for j in range(0, len(lids), 100):
+                db.table("review_queue").delete().eq("item_type", "claim_link").in_("item_id", lids[j:j + 100]).execute()
+    except Exception as e:                    # claim_links not created yet
+        print(f"  (skipped disagreement queue cleanup: {type(e).__name__})")
+
+
 def _quarantine(f, drive, db, trans_id, reason):
     drive.move(f["id"], "quarantine")
     if trans_id:
@@ -498,26 +554,62 @@ def _quarantine(f, drive, db, trans_id, reason):
 # One run over the Inbox
 # ---------------------------------------------------------------------------
 
-def run_once(limit=None):
+def run_once(limit=None, local=None):
     load_env()
     from db import admin
     db = admin()
-    drive = Drive()
+    drive = LocalFiles(local) if local else Drive()
     files = drive.inbox()
     if limit:
         files = files[:limit]
     print(f"{PIPELINE_VERSION}: {len(files)} file(s) in Inbox")
-    if not files:
-        return []
-    runs, tax_ids = Runs(db), taxonomy_index(db)
+    runs = Runs(db)
     results = []
-    for f in files:
-        if f["mimeType"] == "application/vnd.google-apps.folder":
-            continue
-        r = process(f, drive, db, runs, tax_ids)
-        print(f"  -> {json.dumps(r, ensure_ascii=False)}")
-        results.append(r)
+    if files:
+        tax_ids = taxonomy_index(db)
+        for f in files:
+            if f["mimeType"] == "application/vnd.google-apps.folder":
+                continue
+            r = process(f, drive, db, runs, tax_ids)
+            print(f"  -> {json.dumps(r, ensure_ascii=False)}")
+            results.append(r)
+    d = spot_disagreements(db, runs)
+    if d:
+        results.append(d)
+    a = auto_review(db, runs)
+    if a:
+        results.append(a)
     return results
+
+
+def auto_review(db, runs):
+    """Decide routine review-queue items and pre-check new forecasts (auto_review.run). Runs after
+    the disagreement check so new weak disagreements are closed in the same run. Never fails the run."""
+    import auto_review as AR
+    a = AR.run(db, runs)
+    if not a:
+        return None
+    busy = any((a.get("rules") or {}).values()) or (a.get("check") or {}).get("checked") or a.get("error")
+    if busy:
+        print(f"  -> {json.dumps(a)}")
+    return a if busy else None
+
+
+def spot_disagreements(db, runs):
+    """Compare claims not yet checked against other experts' claims (triangulate.sweep). Runs after
+    every Inbox run, including empty ones, so a backlog or an earlier failure is picked up within
+    15 minutes. Never fails the pipeline run."""
+    if os.environ.get("TRIANGULATE", "1") == "0":
+        return None
+    try:
+        from triangulate import sweep
+        d = sweep(db, runs)
+    except Exception as e:
+        runs.close_open(f"disagreement check interrupted: {type(e).__name__}: {str(e)[:300]}")
+        d = {"step": "disagreements", "error": f"{type(e).__name__}: {str(e)[:300]}"}
+    if d.get("checked") or d.get("failed") or d.get("error"):
+        print(f"  -> {json.dumps(d)}")
+    return d if (d.get("checked") or d.get("failed") or d.get("error")) else None
 
 
 def main():
@@ -527,7 +619,8 @@ def main():
             print(f"{f['name']}  [{f['mimeType']}]  uploaded {f['createdTime'][:10]}")
         return
     limit = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--limit=")), None)
-    results = run_once(limit)
+    local = [a for a in sys.argv[1:] if not a.startswith("--")] if "--local" in sys.argv else None
+    results = run_once(limit, local)
     print(f"Total Claude cost: ${sum(r.get('cost_usd', 0) for r in results):.4f}")
 
 

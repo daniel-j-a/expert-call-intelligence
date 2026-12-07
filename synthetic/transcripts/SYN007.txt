@@ -1,0 +1,114 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN007 | Date: 2026-02-05 | Language: en
+
+Sophie: Hi, Aishah, can you hear me okay?
+
+Aishah: Yes, hi, I can hear you fine. Sorry, I'm in the car park at the office, there's a lorry reversing somewhere behind me, so if I go quiet that's why.
+
+Sophie: No problem at all. Thanks for fitting this in, I know it's a busy week. Quick admin first: this call is recorded for compliance, you're speaking in your own capacity, and we won't name you or your firm in anything we send to clients. Is that still fine?
+
+Aishah: Yes, that's all fine. Kinabalu is happy for me to do these, we just have to avoid anything that's material non-public from our own clients.
+
+Sophie: Understood, and I don't want any of that. We're really after your general view on the sector. How's the weather been over there? I saw there was flooding in parts of the peninsula.
+
+Aishah: Oh, it's been a horrible couple of weeks, honestly. Rain every afternoon, and then some of the access roads to the estates in Pahang and Johor just turn to mud. Harvesting is a bit patchy because of it. Not a disaster, but it makes the field teams grumpy, and it means fruit sits on the ground a bit longer than you'd like, which hurts oil extraction rates.
+
+Sophie: Right. So that's a short-term thing, or does it matter for the year?
+
+Aishah: Short-term, mostly. Palm is pretty forgiving over a twelve-month cycle. What matters more is the underlying pattern of the trees, and that's been fairly good. Let's get into it, I think that's what you want.
+
+Sophie: Yes, please. Let's start with Malaysia, production for this year. What's your view?
+
+Aishah: So, our base case is that Malaysian palm oil production in 2026 will rise to more than 20.5 million tonnes, which would beat the 2025 record. The trees that were planted in the mid-2010s are now in their prime, and the age profile of the estates is quite favourable. You've got less of the old, low-yielding stock dragging the average down than you did a few years ago.
+
+Sophie: And how confident are you in that number? Because I've heard people say the output numbers have been disappointing for a while.
+
+Aishah: Yeah, I mean, there's a lot of noise in the monthly data, and the official figures get revised, so you have to be careful. My feeling is that the disappointment was more about the first part of the cycle, when rains were bad. If the weather stays reasonable, I think we get there. I wouldn't put a huge amount of weight on any single month, though.
+
+Sophie: Got it. What would make you wrong on the upside or downside?
+
+Aishah: Downside would be labour, which I'll come back to, and an El Niño type of dry spell, which nobody's really predicting at the moment. Upside would be if the younger estates in Sabah hit their targets, because they've been catching up for a while now.
+
+Sophie: Okay. Now let's move to Indonesia, because that's obviously the big swing factor for the whole market. Biodiesel is the big story there. What's the status of the mandate?
+
+Aishah: Right, so the big one is the B50 program. Our view is that Indonesia will have B50 biodiesel blending in place in the second half of 2026. Now, I want to be careful with that. The government has been talking about it for a long time, and the timelines have slipped more than once. So I'd say it's our central case, but the implementation details, the funding through the palm oil levy, and the testing on engines are all still moving parts.
+
+Sophie: Sure, so when you say it's in place, what does that actually mean on the ground? Is it a full national rollout or phased?
+
+Aishah: It'd probably be phased, with the big state-owned distributors going first, and then the rest of the fuel network catching up. For the market, what matters is the volume that's actually blended, and that's usually less clean than the headline. You can have a regulation in place and still have fuel distributors struggling with supply contracts.
+
+Sophie: And that levy, how does that feed into it? I know the fund has been a source of friction.
+
+Aishah: Yeah, the levy is the funding engine. When the gap between palm-based diesel and fossil diesel is wide, the fund has to pay the difference, and that gets expensive when the palm price is high relative to crude. So there's a bit of a tension. Higher blending needs a healthier levy, and a healthier levy needs cooperation from the exporters. It's a bit of a balancing act, and I think the government knows it.
+
+Sophie: Okay, so let's talk about Indonesian production itself. Is it growing?
+
+Aishah: It is, though not dramatically. Our view is that Indonesian crude palm oil production will grow by about 3 percent in 2026. That's a reasonable underlying trend. Indonesia has had a lot of replanting and some new area coming into production, but a lot of that is smallholder land, and smallholder yields are patchy. So you get growth, but it's not the kind of step change you see in some other years.
+
+Sophie: Hmm. And is there any sense that the official production figures are overstated or understated? I've heard people argue both ways.
+
+Aishah: Both, honestly. Some of the state-run estates have underreported in the past, and then there's the question of how much the government's satellite-based land cover data reflects what's on the ground. I wouldn't want to build a model that depends on a single source. We triangulate against shipping data, export licences, and mill throughput where we can get it.
+
+Sophie: Right, that makes sense. Can I ask about labour, because I think that's where your Malaysia view has a risk attached?
+
+Aishah: Yeah, labour is the big structural problem in Malaysia, and it's very much a policy issue. Malaysian estates are short of about 30,000 harvesters because of foreign labour quotas. The quotas have been tight, and recruitment through the official channels has been slow. Some estates have been paying more to keep the workers they have, and others simply leave fruit on the trees, which is a real loss.
+
+Sophie: So if quotas don't loosen, how much does that bite into the production forecast you gave me earlier?
+
+Aishah: Good question, and it's a bit of a hard one to quantify. I'd say the 20.5 million tonne view assumes the labour situation doesn't get worse. If it does get worse, you'd see more fruit left unharvested, particularly on the older estates with the taller trees, where harvesting is more expensive. Mechanisation helps a little, but it's not a quick fix for the steep blocks.
+
+Sophie: Yeah. Let me come back to the price side, because that's what most of our clients care about. How are you thinking about palm olein versus soybean oil?
+
+Aishah: Right. So the palm olein discount to soybean oil has been wide, and that's been a headache for Indian buyers, who are the biggest users of olein. Our view is that the discount will narrow to below 50 US dollars a tonne by the end of the second quarter of 2026, but only if the Argentine soybean crush recovers. That's the key condition for me. If Argentina's crushing stays weak, soybean oil stays tight and the discount doesn't close.
+
+Sophie: Okay, and why is Argentina so central? Because it's not the biggest producer of soybean oil, is it?
+
+Aishah: No, but it's the biggest exporter of soybean meal and oil, so when the crush slows, the oil availability in the export market gets tighter. And that supports soybean oil prices, which in turn narrows the spread against palm olein. The mechanism is pretty direct, though the timing is always messy. Crush plants run into strikes, drought, or currency problems, and suddenly you get surprises.
+
+Sophie: Got it. And if the crush does recover, you'd expect the discount to narrow without much else changing?
+
+Aishah: Broadly, yes. I wouldn't say it's the only factor. Indian import duty decisions can move the spread a lot, and there's always the question of how much Indonesian export tax and levy changes flow through to the landed price. But on a simple basis, the Argentine crush is the swing variable for me.
+
+Sophie: Okay, that's helpful. Now, the EU deforestation regulation. I know everybody has a view on EUDR. What's yours on smallholders specifically?
+
+Aishah: My view is that EUDR will on balance help certified smallholders, because buyers will pay them a premium for traceable fruit. Now, that's on balance, not for everyone. The compliance costs are real, and a lot of smallholders have no formal land titles or mapping, so they'll be left behind unless they get help from cooperatives or from the mills.
+
+Sophie: So the premium is the main carrot. How big is that premium likely to be?
+
+Aishah: I don't really want to put a number on it, because it varies a lot by region and by buyer. What I can say is that the premium is what the big consumer brands are trying to secure, because they need the traceability for their own reporting, and they're happy to pay for it. The question is whether the premium trickles down to the smallholder or gets absorbed by the middlemen and the mills.
+
+Sophie: Right, which is always the question with smallholders. Do you think the mills will pass it through?
+
+Aishah: Some will. The better-run groups have been building traceability systems for a while, and they've got incentives to pay for it properly, because they don't want to lose contracts. The smaller traders are the problem, and that's where the leakage is likely to be. I'd watch which cooperatives get certified fastest, because that will tell you who's capturing the premium.
+
+Sophie: That's a really clear way to put it. Okay, let me ask about biodiesel demand more broadly, because the mandate is only part of the story. What else is driving demand from the energy side?
+
+Aishah: Mostly the mandates, to be honest. The European demand for palm-based biofuel has been constrained by policy, so the growth is really coming from Indonesia and, to a lesser extent, Malaysia. There's some interest in sustainable aviation fuel, but it's small for palm right now. Most of the swing is domestic policy in the producing countries.
+
+Sophie: And India? Is there anything you're watching there on the demand side?
+
+Aishah: India is always the swing buyer. The import tariff decisions, the state of their refining margins, and the monsoon all matter. If the monsoon is weak, you get less domestic oilseed and more imports, which is good for palm. But that's a bit further out than your question, I think.
+
+Sophie: No, that's useful context. Coming back to Malaysia for a second, what's the stock position looking like? Are the tanks getting full?
+
+Aishah: Stocks have been building a little, which is typical in the rainy season, when production picks up. The question is whether exports keep pace, and the answer depends a lot on the price spread against soybean oil and on the Indian buying pattern. If olein stays expensive, Indian buyers pull back and stocks build further, which would be bearish for prices.
+
+Sophie: Okay. And do you think the consensus is too bullish or too bearish on prices at the moment?
+
+Aishah: I think the consensus has been a bit too focused on the biodiesel story. People assume B50 is a done deal and that it'll soak up the surplus. I'm less sure, because implementation risk is real. I'd be a bit more cautious than the sell-side notes I've seen.
+
+Sophie: Interesting. Are there any other things you'd flag to a client who's looking at this sector for the year?
+
+Aishah: Keep an eye on the labour quota decisions in Malaysia, because they'll move the production numbers more than people expect. Watch the Indonesian levy and the B50 timeline, which will probably slip. And watch Argentina's crush data every month, because that's the cleanest signal for the olein discount. Those three things would tell you most of what you need.
+
+Sophie: That's really helpful, thank you. One last housekeeping thing. Is there anything you said today that you'd want me to correct or qualify before we send the notes?
+
+Aishah: Hmm, no, I think I was reasonably clear. The main thing is that all of this is my view, based on public data and conversations with people on the ground, and it can change quickly. I'd rather you didn't quote the numbers as if they were firm forecasts.
+
+Sophie: Understood, I'll make sure the write-up reflects that. Thanks again, Aishah, this has been really useful.
+
+Aishah: No problem at all. Sorry again about the lorry. Speak soon.
+
+Sophie: Thanks, bye.
+
+Aishah: Bye.

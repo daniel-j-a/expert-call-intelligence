@@ -20,7 +20,13 @@
 -- Access: the new tables have RLS on and no anon policies. These functions run as the
 -- caller (security invoker) and EXECUTE is granted to service_role only, so they can be
 -- called with the secret key from server-side code, never with the publishable key.
--- =================a===========================================================
+-- Demo mode (2026-12-04): synthetic_only = true searches the synthetic test calls and nothing
+-- else, so a demo never shows real interview data. The functions gained a parameter, so the
+-- old signatures are dropped first (otherwise PostgREST sees two candidates).
+-- ============================================================================
+
+drop function if exists search_experts_hybrid(text, vector, int, boolean, boolean, float, int);
+drop function if exists search_claims_hybrid(text, vector, uuid[], int, boolean, float, int);
 
 create or replace function search_experts_hybrid(
   query_tsquery     text,
@@ -29,7 +35,8 @@ create or replace function search_experts_hybrid(
   include_discovery boolean default false,
   include_synthetic boolean default false,
   min_similarity    float   default 0.3,
-  rrf_k             int     default 60
+  rrf_k             int     default 60,
+  synthetic_only    boolean default false
 )
 returns table (
   expert_id      uuid,
@@ -52,7 +59,8 @@ as $$
                        where ee.expert_id = e.id and g.kind <> 'discovery') as discovery_only
     from experts e
     where e.deleted_at is null and e.is_active
-      and (include_synthetic or not e.is_synthetic)
+      and (include_synthetic or synthetic_only or not e.is_synthetic)
+      and (not synthetic_only or e.is_synthetic)
       -- at least one call whose transcript a reviewer hasn't rejected
       and exists (select 1 from engagement_experts ee
                   join transcripts t on t.engagement_id = ee.engagement_id
@@ -98,7 +106,8 @@ create or replace function search_claims_hybrid(
   match_count     int     default 20,
   include_synthetic boolean default false,
   min_similarity  float   default 0.3,
-  rrf_k           int     default 60
+  rrf_k           int     default 60,
+  synthetic_only  boolean default false
 )
 returns table (
   claim_id         uuid,
@@ -121,7 +130,8 @@ as $$
     select c.* from claims c
     join transcripts t on t.id = c.transcript_id
     where c.review_state <> 'rejected' and t.state <> 'rejected'
-      and (include_synthetic or not t.is_synthetic)
+      and (include_synthetic or synthetic_only or not t.is_synthetic)
+      and (not synthetic_only or t.is_synthetic)
       and (expert_ids is null or c.expert_id = any(expert_ids))
   ),
   vec as (
@@ -152,10 +162,10 @@ as $$
 $$;
 
 
-revoke execute on function search_experts_hybrid(text, vector, int, boolean, boolean, float, int) from public, anon, authenticated;
-revoke execute on function search_claims_hybrid(text, vector, uuid[], int, boolean, float, int) from public, anon, authenticated;
-grant execute on function search_experts_hybrid(text, vector, int, boolean, boolean, float, int) to service_role;
-grant execute on function search_claims_hybrid(text, vector, uuid[], int, boolean, float, int) to service_role;
+revoke execute on function search_experts_hybrid(text, vector, int, boolean, boolean, float, int, boolean) from public, anon, authenticated;
+revoke execute on function search_claims_hybrid(text, vector, uuid[], int, boolean, float, int, boolean) from public, anon, authenticated;
+grant execute on function search_experts_hybrid(text, vector, int, boolean, boolean, float, int, boolean) to service_role;
+grant execute on function search_claims_hybrid(text, vector, uuid[], int, boolean, float, int, boolean) to service_role;
 
 -- search_log gets a column for the question's settings, so ratings can be split by them later,
 -- and (step 7) the signed-in user who asked

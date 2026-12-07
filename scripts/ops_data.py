@@ -4,6 +4,7 @@ Synthetic test calls are left out unless include_synthetic=True.
 """
 
 from collections import Counter
+import re
 from datetime import date, datetime, timedelta, timezone
 
 
@@ -18,23 +19,31 @@ def _all(q, page=1000):
 
 
 def _ts(s):
-    return datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+    """Postgres timestamps; pads fractional seconds to 6 digits for Python 3.9's fromisoformat."""
+    if not s:
+        return None
+    s = re.sub(r"\.(\d{1,6})(?=[+-]|$)", lambda m: "." + m.group(1).ljust(6, "0"), s.replace("Z", "+00:00"))
+    return datetime.fromisoformat(s)
 
 
-def collect(db, include_synthetic=False, today=None):
+def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     today = today or date.today()
     now = datetime.now(timezone.utc)
     d7, d30 = now - timedelta(days=7), now - timedelta(days=30)
 
     trans = _all(db.table("transcripts").select(
         "id,legacy_interview_id,source,source_filename,state,quarantine_reason,is_synthetic,engagement_id,created_at,updated_at"))
-    if not include_synthetic:
+    if synthetic_only:          # demo mode
+        trans = [t for t in trans if t["is_synthetic"]]
+    elif not include_synthetic:
         trans = [t for t in trans if not t["is_synthetic"]]
     tids = {t["id"] for t in trans}
     engs = {e["id"]: e for e in _all(db.table("engagements").select("id,kind,call_date"))}
     ee = _all(db.table("engagement_experts").select("engagement_id,expert_id"))
     experts = {e["id"]: e for e in _all(db.table("experts").select("id,full_name,is_synthetic"))}
-    if not include_synthetic:
+    if synthetic_only:
+        experts = {k: v for k, v in experts.items() if v["is_synthetic"]}
+    elif not include_synthetic:
         experts = {k: v for k, v in experts.items() if not v["is_synthetic"]}
     direct_experts = {x["expert_id"] for x in ee
                       if engs.get(x["engagement_id"], {}).get("kind") != "discovery" and x["expert_id"] in experts}
@@ -44,7 +53,17 @@ def collect(db, include_synthetic=False, today=None):
         if c["transcript_id"] in tids]
     queue = _all(db.table("review_queue").select("id,item_type,item_id,priority,state,opened_at,reason"))
     claim_tid = {c["id"]: c["transcript_id"] for c in claims}
-    queue = [q for q in queue if (claim_tid.get(q["item_id"]) if q["item_type"] == "claim" else q["item_id"]) in tids]
+    try:
+        links = [l for l in _all(db.table("claim_links").select("id,from_claim_id,to_claim_id,kind,confidence,review_state"))
+                 if l["from_claim_id"] in claim_tid and l["to_claim_id"] in claim_tid]
+    except Exception:          # claim_links not created yet
+        links = []
+    link_tid = {l["id"]: claim_tid[l["from_claim_id"]] for l in links}
+
+    def _q_tid(q):
+        return (claim_tid.get(q["item_id"]) if q["item_type"] == "claim"
+                else link_tid.get(q["item_id"]) if q["item_type"] == "claim_link" else q["item_id"])
+    queue = [q for q in queue if _q_tid(q) in tids]
     open_q = [q for q in queue if q["state"] in ("pending", "in_review")]
 
     runs = _all(db.table("agent_runs").select("agent,state,cost_usd,error,trigger_ref,started_at,latency_ms")
@@ -57,14 +76,17 @@ def collect(db, include_synthetic=False, today=None):
     cov = _all(db.table("expert_coverage").select("expert_id,node_id"))
     nodes = {n["id"]: n for n in _all(db.table("taxonomy_nodes").select("id,kind,path,label"))}
     per_commodity, per_reg = Counter(), Counter()
+    cov_who = {}     # label -> {"node_id", "experts": {id: name}} for click-through
     for r in cov:
         if r["expert_id"] not in experts:
             continue
         n = nodes.get(r["node_id"])
         if n and n["kind"] == "commodity" and n["path"].count("/") == 1:
             per_commodity[n["label"]] += 1
+            cov_who.setdefault(n["label"], {"node_id": n["id"], "experts": {}})["experts"][r["expert_id"]] = experts[r["expert_id"]]["full_name"]
         elif n and n["kind"] == "regulation_certification":
             per_reg[n["label"]] += 1
+            cov_who.setdefault(n["label"], {"node_id": n["id"], "experts": {}})["experts"][r["expert_id"]] = experts[r["expert_id"]]["full_name"]
     l2_total = sum(1 for n in nodes.values() if n["kind"] == "commodity" and n["path"].count("/") == 1)
 
     # Claim ledger
@@ -120,10 +142,20 @@ def collect(db, include_synthetic=False, today=None):
     if old_q:
         attention.append(("info", f"{len(old_q)} review item(s) open for more than 7 days",
                           "Oldest opened " + min(q["opened_at"] for q in old_q)[:10]))
-    overdue = [c for c in fals if c["horizon_end"] and date.fromisoformat(c["horizon_end"]) < today]
-    if overdue:
-        attention.append(("info", f"{len(overdue)} forecast(s) past their horizon and not yet checked",
-                          "Resolution tracking comes with the ledger's next phase."))
+    try:
+        resolutions = {r["claim_id"]: r for r in _all(db.table("claim_resolutions").select(
+            "claim_id,outcome,score,beat_baseline,review_state"))}
+    except Exception:          # table not created yet
+        resolutions = {}
+    overdue = [c for c in fals if c["horizon_end"] and date.fromisoformat(c["horizon_end"]) <= today
+               and c["id"] not in resolutions]
+    ready = [c for c in overdue if c["review_state"] == "accepted" and c["horizon_source"] in ("stated", "confirmed")]
+    if ready:
+        attention.append(("warning", f"{len(ready)} confirmed forecast(s) past their horizon, waiting for an outcome",
+                          "Record them on the Forecast outcomes page."))
+    if len(overdue) > len(ready):
+        attention.append(("info", f"{len(overdue) - len(ready)} forecast(s) past their horizon but not confirmed",
+                          "Accept them and confirm the horizon in the review queue before they can be scored."))
     try:
         evals = db.table("eval_runs").select("suite,passed,total,ok,metrics,run_at") \
             .order("run_at", desc=True).limit(10).execute().data
@@ -136,6 +168,39 @@ def collect(db, include_synthetic=False, today=None):
     elif not last_eval or _ts(last_eval["run_at"]) < now - timedelta(days=8):
         attention.append(("info", "No retrieval eval in the last 8 days",
                           "The weekly eval runs on Modal on Mondays; check the expert-intel-app logs."))
+    open_contra = [l for l in links if l["kind"] == "contradicts" and l["review_state"] == "pending"]
+    if open_contra:
+        attention.append(("info", f"{len(open_contra)} disagreement(s) between experts waiting for review",
+                          "Real ones are leads for an Opinion Note or a follow-up call. See the Disagreements page."))
+    try:                                  # scheduled calls whose date passed with no transcript (tier1_experts.sql)
+        sched = _all(db.table("engagements").select("id,kind,status,call_date,scheduled_at").eq("status", "scheduled"))
+        who = {}
+        for x in _all(db.table("engagement_experts").select("engagement_id,expert_id")):
+            who.setdefault(x["engagement_id"], set()).add(x["expert_id"])
+        synth = {x["id"] for x in _all(db.table("experts").select("id").eq("is_synthetic", True))}
+
+        def _syn(g):
+            ids = who.get(g["id"]) or set()
+            return bool(ids) and ids <= synth
+        cutoff = (today - timedelta(days=3)).isoformat()
+        late = [g for g in sched if g["kind"] != "counsel" and ((g.get("scheduled_at") or "")[:10] or g.get("call_date") or "9999") < cutoff
+                and (_syn(g) if synthetic_only else (include_synthetic or not _syn(g)))]
+    except Exception:
+        late = []
+    if late:
+        attention.append(("warning", f"{len(late)} past call(s) still marked scheduled, with no transcript",
+                          "Upload the transcript to the Drive Inbox, or mark the call completed, cancelled or no-show "
+                          "on the expert's profile (Experts page)."))
+    try:
+        from triangulate import unchecked
+        n_unchecked = len(unchecked(db))
+    except Exception:                    # claim_links / function not created yet
+        n_unchecked = None
+    if n_unchecked:
+        attention.append(("warning" if n_unchecked > 80 else "info",
+                          f"{n_unchecked} claim(s) not yet checked for disagreements",
+                          "Checked automatically after each Drive run (every 15 min, up to 80 claims a run). "
+                          "If this number doesn't fall, look at Recent failed steps (step: triangulation)."))
     attention.append(("info", "No redaction step (internal prototype)",
                       "Client names stay in transcripts. Required before anything is client-facing (spec §14)."))
 
@@ -170,7 +235,7 @@ def collect(db, include_synthetic=False, today=None):
             "decided_30d": Counter(q["state"] for q in queue if q["state"] not in ("pending", "in_review")),
         },
         "coverage": {"commodities": per_commodity.most_common(), "regulations": per_reg.most_common(),
-                     "l2_covered": len(per_commodity), "l2_total": l2_total},
+                     "l2_covered": len(per_commodity), "l2_total": l2_total, "who": cov_who},
         "search": {
             "per_day": Counter(s["created_at"][:10] for s in searches),
             "paths": Counter(s["search_path"] for s in searches),
@@ -186,13 +251,25 @@ def collect(db, include_synthetic=False, today=None):
             "evals": evals,
         },
         "ledger": {
+            "resolved": len([c for c in fals if c["id"] in resolutions]),
+            "outcomes": Counter(resolutions[c["id"]]["outcome"] for c in fals if c["id"] in resolutions),
             "claims": len(live_claims),
             "by_kind": Counter(c["kind"] for c in live_claims),
             "by_review": Counter(c["review_state"] for c in fals),
             "horizon_source": Counter(c["horizon_source"] for c in fals),
             "due": [{"Resolves by": c["horizon_end"], "Expert": names.get(c["expert_id"], "?"),
                      "Call": legacy.get(c["transcript_id"]), "Horizon": c["horizon_source"],
-                     "Reviewed": c["review_state"], "Claim": c["claim_text"]} for c in due],
+                     "Reviewed": c["review_state"],
+                     "Outcome": (resolutions.get(c["id"]) or {}).get("outcome") or "",
+                     "Claim": c["claim_text"]} for c in due],
+        },
+        "links": {
+            "by_kind": Counter(l["kind"] for l in links if l["kind"] != "unrelated"),
+            "pairs_checked": len(links),
+            "contradictions_confirmed": sum(1 for l in links if l["kind"] == "contradicts" and l["review_state"] == "accepted"),
+            "contradictions_rejected": sum(1 for l in links if l["kind"] == "contradicts" and l["review_state"] == "rejected"),
+            "contradictions_open": len(open_contra),
+            "unchecked": n_unchecked,
         },
         "failures": [{"When": r["started_at"][:16].replace("T", " "), "Step": r["agent"],
                       "Ref": (r["trigger_ref"] or "")[:12], "Error": (r["error"] or "")[:200]}

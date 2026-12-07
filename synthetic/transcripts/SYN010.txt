@@ -1,0 +1,126 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN010 | Date: 2026-12-03 | Language: en
+
+Marco: Hi, Adjoua, can you hear me okay? The line was a bit crackly when I dialled in.
+
+Adjoua: Yes, I hear you. Sorry, the connection here is not always good. I am in the union office today, and the generator has been running since morning, so if it cuts out, do not worry, I will call back.
+
+Marco: Thanks. Where exactly are you based?
+
+Adjoua: We are in the Daloa area, in the centre-west. The union covers several sub-prefectures around the town, so I spend a lot of time driving between the collection points. Today I am stuck at a desk because of paperwork.
+
+Marco: Paperwork is never fun. Okay, so just to set the scene for the notes, can you tell me a bit about your role and the cooperative union?
+
+Adjoua: Sure. I am the procurement lead. My job is to manage how the cocoa moves from our member cooperatives into the warehouses, then to the buyers. So I negotiate with the exporters and the grinders who want our beans, I check the quality contracts, and I make sure the paperwork matches the bags. The union is a federation of primary cooperatives. Together we have roughly 8,000 members, mostly smallholders with small plots, some of them very small. Many of them have only a few hectares, and some have less.
+
+Marco: And you've been in this job for how long?
+
+Adjoua: Long enough to see a few bad seasons. Maybe I should not say the number, I am not sure I remember exactly. Let's say many years. Before this I worked on the field side, doing training for farmers on pruning and fermentation. So I know the farm side and the buyer side.
+
+Marco: That's useful, because that's the angle we're interested in. Can we start with the crop? How do you see the Ivory Coast 2025/26 crop shaping up?
+
+Adjoua: Okay, so, the main crop. Honestly, from what we see in our zones, the crop is looking good. The rains in the early part of the season were fairly regular, not too much flooding like last year, and the flowering was strong on most farms. Pod setting was also good. My view, and this is my own read, not an official number, is that the Ivory Coast 2025/26 cocoa crop will come in above 2 million tonnes.
+
+Marco: Above 2 million tonnes. That's a fairly firm call. What's the basis for that?
+
+Adjoua: It is based on what our cooperatives report, and also on what the farmers tell me when I visit. When they say the trees are loaded, you can see it. We had more pods on the trees at the same point in the cycle compared with the previous season. But—and I want to be careful here—pod counts on farms are not the same as beans in the warehouse. Black pod disease can still come in and take a lot. So my view assumes the disease pressure stays moderate. If it gets bad in the rainy months, all bets are off.
+
+Marco: Right, understood. Is the disease pressure something you're watching closely at the moment?
+
+Adjoua: Very closely. We have extension agents in every sub-prefecture, and they send us photos and reports every week. So far it is okay, but you never know. The farmers who spray on time are doing fine. The ones who cannot afford the products, they are the ones losing pods.
+
+Marco: On the spraying side, do you have a sense of how many farmers are actually able to buy the products?
+
+Adjoua: Hmm, I do not want to give you a figure I cannot back up. It is not most of them, let's say that. The union does some bulk purchasing to help, but the coverage is partial. Sorry, my colleague is asking me something, one second.
+
+Marco: No problem, take your time.
+
+Adjoua: Okay, sorry. Yes, so that is the situation.
+
+Marco: Let's move to the mid-crop. What are you seeing on that?
+
+Adjoua: The mid-crop is smaller in general, and it depends a lot on the timing of the rains. For the mid-crop, arrivals could slow sharply in April, but only if the rains arrive late. If the rains come on time, the flowering and pod setting on the secondary flush will be normal, and the arrivals will be fairly steady. But if the rains are late, you will see the farmers holding back, the trees will not flush properly, and the arrivals at the depots will drop off very quickly in April. So that is the one thing I would watch.
+
+Marco: So the late rains are the key variable for the mid-crop?
+
+Adjoua: Yes, exactly. And the farmers always know this before the statistics do. When they say it is dry, they stop bringing beans, or they sell to the local middlemen who pay cash. That is another point. Some of our members sell side-deals when the price is attractive and the cooperative payment is slow.
+
+Marco: Let's talk about that. Payment timing is something a lot of people ask me about. How slow is slow?
+
+Adjoua: It depends on the buyer and on the cash flow of the union. Sometimes the payment to the cooperative comes a few weeks after delivery, sometimes longer, and then the cooperative has to pay the farmers. When the cash is late, the farmers look for other options. So we try to tighten that cycle, but it is not simple.
+
+Marco: Makes sense. Now, the price side. London cocoa futures have been moving a lot. What's your view on where they go?
+
+Adjoua: I am not a trader, so I will tell you what I hear from the exporters and what I think the market feels like on the ground. My personal view is that London cocoa futures will be above 6,000 pounds a tonne at the end of September 2026. That is what I am expecting, but I hold that loosely, because the market can move on things far away from us, like demand in Europe or stock levels in other origins.
+
+Marco: And what would make you wrong on that?
+
+Adjoua: If the crop is bigger than people think from other origins, or if demand softens, the price could drop. Also if the currency moves. But the sense I get from the exporters is that the buyers are nervous about supply, so they are not in a hurry to sell forward cheap. That supports the price.
+
+Marco: Okay. Do you deal in forward contracts yourselves, or is it all spot?
+
+Adjoua: We try to fix some forward volumes for the union, but it is limited, because the cash needs upfront money and the banks are careful. Most of our volume goes through the exporters on a price formula that references London, plus a premium that depends on quality and on the origin. So the farmer price follows the market, but with a lag.
+
+Marco: And the farmers see that lag?
+
+Adjoua: They do, and they are not happy when the price goes down and the lag works in the other direction. Then they ask why the cooperative paid less. I have to explain that the cooperative is paying what it received. This is hard.
+
+Marco: I can imagine. Let's switch to planting. Are farmers planting new trees this year?
+
+Adjoua: Yes, there is more interest in replanting and new planting this year, which is good. Cooperative members will plant noticeably more new cocoa trees next season. The reason is the price, and also because many old trees are past their productive life. We have a nursery programme with the union, and the demand for seedlings has grown. Some farmers were waiting for the price to be high enough before they committed money, and now they feel it is worth it.
+
+Marco: When you say noticeably more, can you put a sense of scale on that?
+
+Adjoua: I can say the nursery orders are higher than last year, clearly higher. I do not have a precise total in my head right now, and I would rather not guess. But when I walk around the villages, you see new plots being cleared. It is visible.
+
+Marco: What's holding some farmers back?
+
+Adjoua: Labour, first. Many young people do not want to work on the farm, so the families with children have an advantage. Second, land. Some of the land is under disputes, and a farmer does not plant trees if he might lose the land. And third, inputs. Seedlings are one thing, but you also need the fertiliser and the spraying products. So the planting response depends on whether the other inputs are affordable.
+
+Marco: That brings me to fertiliser. There's been some talk about a subsidy scheme. Can you tell me about that?
+
+Adjoua: Yes, the new subsidy scheme for fertiliser has changed things a lot for the smallholders. The price they pay at the input shops is lower than before, and the scheme works through registered agro-dealers. Cheaper fertiliser from the new subsidy scheme is lifting yields on smallholder plots. I have seen this on the farms we work with. The trees that got the fertiliser on time are setting more pods, and the beans are heavier. It is not magic, it takes a season, but the difference is clear.
+
+Marco: Is that something you can quantify for your members?
+
+Adjoua: We do some trials, small ones, with about a dozen farms in each sub-prefecture. The results are encouraging but I would not generalise from that. The farmers who used the subsidy inputs are getting better results, and the ones who did not are still struggling. That is the honest picture.
+
+Marco: Are there problems with the scheme? Delays, leakage?
+
+Adjoua: Oh yes, there are always problems. Some agro-dealers run out of stock in the middle of the season, and then the farmers have to wait. Some people complain that the registration is complicated, especially for older farmers who do not have the phone or the documents. And some product is sold at higher prices on the side. The government and the agencies know this, and they are trying to fix it, but it takes time.
+
+Marco: Let's talk about data. Your union has been known for traceability work. Can you tell me where things stand?
+
+Adjoua: Yes, traceability is something we have invested in, because the buyers ask for it more and more, especially the European buyers with due diligence rules. We record the farmer, the plot, the cooperative, and the delivery. Last season the cooperative union gave its buyers traceability data for all of its roughly 8,000 members. So every member was in the system, with their plot information and their deliveries.
+
+Marco: All of them, not just a sample?
+
+Adjoua: All of them, yes. That was a big effort. The field agents had to visit the plots, take GPS points, and record the names and the ID numbers. It was slow and it caused a lot of stress, but we did it. Some members did not have documents and we had to help them with that. Now the buyers can see the data, and they like it, because it helps them with their own reporting.
+
+Marco: Is the data accurate? How do you verify it?
+
+Adjoua: We do spot checks. The data is as good as the field work, and the field work depends on the agents. When the agents are careful, the data is good. When they are rushed, there are errors. So we keep going back to the plots and updating. It is never finished, you know. Also the farmers themselves do not always understand why we need the GPS, so we have to explain it again and again.
+
+Marco: Do you think the traceability gives you a commercial advantage?
+
+Adjoua: Possibly. Some buyers are willing to pay a bit more for traceable beans, or at least they give us priority. But it is not automatic. The premium is small and it depends on the market. The bigger benefit is that we avoid being excluded from the buyers' supply chains. That matters more than the premium.
+
+Marco: Sure. Coming back to the crop, if you were advising a buyer today, what would you tell them to watch?
+
+Adjoua: Three things, I think. First, the rains in the coming months, especially for the mid-crop. Second, the disease pressure in the farms, because it can change the pod count quickly. Third, the cash flow to the farmers, because if they are not paid on time, they sell to the side buyers and the official arrivals suffer. So a buyer who only looks at the futures is missing the farm.
+
+Marco: That's a helpful framing. One last question on the cooperative side. Are there any changes in how the union is governed that might affect deliveries?
+
+Adjoua: There are discussions about board elections and about how the premiums are distributed to members. Nothing decided yet. If the premium rules change, the farmers will react, so the buyers should keep an eye on that too. But I do not want to speculate on the outcome.
+
+Marco: Understood. Anything I haven't asked that you think is important for a buyer to know?
+
+Adjoua: Just that the farmers are working hard, and they want to see the benefit. When the price is good, they invest. When the price falls, they cut back on inputs. The cycle repeats. The buyers who understand that and work with the cooperatives will have more stable supply.
+
+Marco: That's really helpful, Adjoua. Thank you for your time. If I have follow-up questions, is it okay to reach out through the same channel?
+
+Adjoua: Yes, of course. Send them to the network and they will pass them on to me. And if the connection is bad again, I will try to call back. Thank you, Marco. Have a good day.
+
+Marco: You too. Thanks again.
+
+Adjoua: Bye bye.

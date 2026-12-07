@@ -10,3 +10,4 @@ python-docx
 google-auth
 google-api-python-client
 modal
+pypdf==5.1.0

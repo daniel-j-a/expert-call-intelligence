@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A1",
+    "present": true,
+    "faithful": true,
+    "quote": "our base case is that Malaysian palm oil production in 2026 will rise to more than 20.5 million tonnes, which would beat the 2025 record."
+  },
+  {
+    "id": "A2",
+    "present": true,
+    "faithful": false,
+    "quote": "Our view is that Indonesia will have B50 biodiesel blending in place in the second half of 2026. Now, I want to be careful with that... it's our central case"
+  },
+  {
+    "id": "A3",
+    "present": true,
+    "faithful": true,
+    "quote": "Our view is that Indonesian crude palm oil production will grow by about 3 percent in 2026."
+  },
+  {
+    "id": "A4",
+    "present": true,
+    "faithful": true,
+    "quote": "Our view is that the discount will narrow to below 50 US dollars a tonne by the end of the second quarter of 2026, but only if the Argentine soybean crush recovers."
+  },
+  {
+    "id": "A5",
+    "present": true,
+    "faithful": false,
+    "quote": "My view is that EUDR will on balance help certified smallholders, because buyers will pay them a premium for traceable fruit. Now, that's on balance, not for everyone."
+  },
+  {
+    "id": "A6",
+    "present": true,
+    "faithful": true,
+    "quote": "Malaysian estates are short of about 30,000 harvesters because of foreign labour quotas."
+  }
+]

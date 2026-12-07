@@ -1,0 +1,145 @@
+[SYNTHETIC TEST TRANSCRIPT - fictional people and companies]
+ID: SYN008 | Date: 2026-03-10 | Language: en
+
+**Expert Network Call Transcript**
+**Date:** 10 March 2026
+**Topic:** West African cocoa crops, prices and farm economics
+**Participants:** Sophie (analyst), Kwame Asante (managing director, Akwaaba Cocoa Exports, Tema)
+
+---
+
+Sophie: Hi, can you hear me okay? I've got a bit of an echo on my end.
+
+Kwame: Yes, I can hear you. Just about. Are you in London today?
+
+Sophie: I am, yes. It's gray and miserable, so I'm glad to be talking about something warm.
+
+Kwame: Ha, cocoa is warm enough. Here in Tema it's already very hot, the sea breeze is the only thing keeping us alive. Sorry, my assistant just brought me tea, give me one second.
+
+Sophie: No problem, take your time.
+
+Kwame: Okay. Right. So, you said you wanted to talk about the crop, prices, farm economics. Where do you want to start?
+
+Sophie: Maybe a quick background first, just so I have the picture straight for the notes. How long has Akwaaba been exporting, and what does the business actually look like day to day?
+
+Kwame: Okay, so we started as a small buying house. We were buying beans from licensed buyers in the Eastern and Ashanti regions and selling to a couple of European grinders. Over time we moved into full export. Now we handle the bagging, the grading, the quality testing, the shipping paperwork, all of it from our warehouse here in Tema. Most of our volume goes to Northern Europe. Some goes to Asia, but that has been up and down.
+
+Sophie: And when you say buying house, is that different from what a licensed buyer does?
+
+Kwame: Yes, very different. A licensed buyer is the person who goes into the villages, deals with the farmers directly, gives them cash or credit. We are one level above. We buy from the licensed buyers, we consolidate, we are responsible for the quality going into the port. Honestly, the margins are thin. You need a lot of volume and a lot of discipline.
+
+Sophie: Okay, that makes sense. Let's get into the crop. How would you describe the 2025/26 season so far?
+
+Kwame: Hmm. Difficult. I think everybody will say that. The rains were irregular at the start, then we had a dry spell at the wrong time, and the pod counts in some areas were not what the farmers expected. But the bigger issue is not weather, it is disease. The weather you can live with. Disease is a structural problem.
+
+Sophie: Let's go there then. What's the main disease you're talking about?
+
+Kwame: Swollen shoot. Everybody in the business knows this virus. It's spread by mealybugs, and once a tree is infected it slowly loses productivity, and eventually it dies. The official approach is cut out the infected trees and replant with resistant or certified seedlings. In theory that's the answer. In practice, it is very difficult.
+
+Sophie: Why is it difficult? I'd assume a farmer would want to replant if the tree is dying.
+
+Kwame: You would think. But think about it from the farmer's side. If you cut out a tree, you lose its output immediately. A new tree takes years before it produces anything meaningful. So you are taking a hit on your income now for a benefit that comes later, and you need money to buy the seedlings, labour to remove the old trees, and you have to keep the family fed while you wait. Most of these farmers do not have that cash. They are living hand to mouth. So they leave the infected trees in the ground, and they keep harvesting what they can.
+
+Sophie: So the infected trees stay in the ground and keep pulling down yields.
+
+Kwame: Exactly. Swollen shoot keeps yields down because farmers cannot afford to cut out and replant infected trees. That is the whole story, really. You can talk about fertiliser, you can talk about spraying, but if the farmer cannot take the short-term loss, the disease just spreads from tree to tree and the farm gets weaker every year.
+
+Sophie: Did the government or the Cocoa Board try to fund cut-out programmes?
+
+Kwame: They have had programmes, yes. There is money in the system, and there are campaigns. But the execution is patchy. The money arrives late, the seedlings are not always ready, and the farmers in the remote areas often do not hear about it until it is too late. I am not criticising the people working on it, many of them are very committed. It's the logistics. Getting material to a village forty kilometres off a tarred road is hard in any country.
+
+Sophie: Okay. I want to come back to the farm economics, because I think that's where clients are most interested. But before that, can we talk about the farmgate price? I know that's a big part of the story in Ghana.
+
+Kwame: Yes, of course. The farmgate price in Ghana is fixed by the government, announced before the main crop season. The farmer knows what he will get per bag, whatever happens in London or New York. That is a very different system from many other countries, where the price floats with the world market.
+
+Sophie: And how do you see the effect of that? Does it help or hurt?
+
+Kwame: Honestly, I think it helps. Fixed farmgate price protects farmers and gives them the confidence to invest in their farms. When a farmer knows the price for the season, he can plan. He can buy fertiliser, he can hire labour, he can maybe think about replanting. If the price was swinging wildly, he would just keep his head down and hope. So from a farmer's point of view, stability is valuable.
+
+Sophie: Some people would argue that a fixed price means the farmer does not get the upside when world prices spike.
+
+Kwame: Yes, that's the other side of the argument, and it's a fair one. When world prices are very high, the farmer does not fully share in that. But I would say the farmer also does not suffer the full downside when prices collapse. Most farmers I speak to prefer certainty. They are not gamblers. They want to know they can pay school fees and buy a motorbike.
+
+Sophie: That's interesting. So the stability is worth more to them than the upside they might miss.
+
+Kwame: For most of them, yes. Maybe the big farmers with more land think differently. But for the small farmer with five or six hectares, which is most of the country, certainty is king.
+
+Sophie: Let's talk about the smuggling side then, because I know that comes up whenever prices move. How big a problem is it?
+
+Kwame: It is a real problem, and it is more of a problem when prices are high. When the official price in Ghana is lower than what beans are fetching across the border, the incentive to move beans out is enormous. About 20 percent of Ghana's cocoa is smuggled to neighbouring countries in a high-price year. That's my rough understanding from people on the ground, I can't give you an audited number, nobody can really. But when the gap is big, the beans find a way out through the bush roads and the small crossings.
+
+Sophie: And which neighbouring countries are we talking about?
+
+Kwame: Mostly the ones to the west and north, where the price dynamics are different. Sometimes beans go out and come back in with different paperwork. It is a messy trade. The authorities try to clamp down, they set up checkpoints, but the border is long and porous. You cannot police every farm road.
+
+Sophie: Does that affect your business directly? I'd imagine it's hard to plan volumes if beans are leaving the system.
+
+Kwame: Very directly. We plan our shipments based on what the licensed buyers tell us they can deliver. When beans are leaking out, the volume arriving at the port drops, and we have to renegotiate with our buyers. It makes our life difficult, and it makes the whole forecasting exercise harder.
+
+Sophie: Okay, that's helpful. I want to get to the numbers now, if that's alright. Can we start with the Ivory Coast? What's your read on their 2025/26 crop?
+
+Kwame: Okay. I am not in the Ivory Coast every week, so take this as a view from Accra, not from the farms. But my view is that the Ivory Coast 2025/26 cocoa crop will come in below 1.8 million tonnes. The same disease pressure is there, the same ageing trees, and the farmers there also have price issues, although their system works differently.
+
+Sophie: Below 1.8 million tonnes. Is that below what the market is expecting?
+
+Kwame: I think the market is a bit more optimistic than I am. Some of the analysts I have spoken to have been talking about a crop that is closer to the top of the range, but I don't see the evidence for that on the ground. The arrivals data from the ports and the reports from the cooperatives are not supporting a strong crop.
+
+Sophie: And what do you base that on specifically? Is it the arrivals, the weather, or something else?
+
+Kwame: It's a combination. The arrivals in the early part of the season were slower than usual. The rains in some key western areas were uneven. And the farmers I hear from are telling me the pods are not filling out the way they expected. None of these is decisive on its own. But together they point to a smaller crop.
+
+Sophie: Okay. And what about Ghana? Let's say what you think for Ghana's own crop this season.
+
+Kwame: Ghana's 2025/26 crop will be below 600,000 tonnes. That's my view. Here the disease problem I mentioned earlier is really the central factor. Yields have been declining for some years, and the cut-out programmes have not been fast enough to reverse that trend. Add the smuggling leakage on top of it, and the official numbers are going to look weak.
+
+Sophie: Below 600,000 tonnes. Are the official numbers likely to be the same as what the trade sees?
+
+Kwame: That's a good question. Official figures and what physically moves through the trade don't always match, because some beans leave through the unofficial routes we talked about. So the official number could look different from the true production number. But from my side, what we are seeing in terms of volume through Tema is consistent with a crop below 600,000 tonnes.
+
+Sophie: Got it. So the port data is supporting your view.
+
+Kwame: Largely, yes. I wouldn't say it's proof. But it's consistent.
+
+Sophie: Let's move on to prices then, since that's what the clients really care about. Where do you think London futures are heading?
+
+Kwame: Okay. Look, I have to be careful here, because prices are driven by a lot of things, speculative positions, currency moves, demand from grinders, what happens with the weather in the next crop cycle. But my view is that London cocoa futures will fall below 4,000 pounds a tonne before the end of the 2025/26 season in September 2026.
+
+Sophie: Below 4,000 pounds a tonne before September 2026. That's a meaningful move from where we are now.
+
+Kwame: Yes, it would be. But think about the fundamentals. If the Ivory Coast and Ghana both come in short, you would expect prices to stay firm. The thing that could bring prices down is demand. Grinders have been reducing the amount of cocoa in their products, switching to substitutes where they can, and that means less buying. When demand softens and the supply picture is less tight than people fear, prices can correct sharply.
+
+Sophie: So you're saying demand is the swing factor, not supply.
+
+Kwame: At the moment, I would say demand is the swing factor. The supply story is already well known and priced in, at least partly. What the market is less sure about is how much grinders will buy at these levels. If they step back, you can see prices fall quickly.
+
+Sophie: Are there any signals you're watching to tell you that's happening?
+
+Kwame: Yes. I watch the grind data when it comes out, I watch the positioning in the futures market, and I talk to our buyers in Northern Europe. When they tell me they are cutting back on forward purchases, that is a warning sign for me. And honestly, when I hear their own customers are asking for cheaper recipes, that tells me the pressure is coming.
+
+Sophie: That's useful. Let's go back to the farm economics for a second. If prices do fall, how does that play out for the farmer in Ghana, given the fixed farmgate price?
+
+Kwame: That's the interesting thing. If world prices fall a lot, the Ghanaian farmer is somewhat insulated, at least in the short term. The farmgate price stays where it is, which is good for him. But the Cocoa Board and the government then have to deal with the financial side, because the sales revenue is lower. If the gap between what they pay and what they earn becomes too large, that creates problems down the line, for payments, for the budget, for the whole system.
+
+Sophie: So the stability has a cost somewhere else in the chain.
+
+Kwame: Exactly. Nothing is free. Fixed price protects the farmer in the short term, but someone is carrying the risk, and eventually that risk comes back to the system.
+
+Sophie: Okay. I think I have most of what I need. Is there anything you think I should be watching that we haven't covered?
+
+Kwame: Hmm. Maybe the labour question. A lot of young people are leaving the farms, going to the cities or to mining. If you do not have young people working the farms, the replanting and the spraying and the pod harvesting all suffer. That is a long-term issue, not something you will see in one season, but it matters for where this industry is in ten years.
+
+Sophie: That's a good point. I hadn't thought about the labour angle as much.
+
+Kwame: People focus on the price, but the labour is a quiet problem. Gold mining is paying well in some areas, and a young man can earn more in a week at a small mine than he can earn from a cocoa farm in a month. So the farm loses him.
+
+Sophie: Makes sense. Thank you, this has been really helpful. Would you be happy for me to follow up if I have a couple of clarifying questions later?
+
+Kwame: Of course, send me a message through the network and I will try to reply within a day or two. My assistant is very good at finding me.
+
+Sophie: Perfect. Thanks again, Kwame. Enjoy the rest of your afternoon, and I hope the heat lets up a bit.
+
+Kwame: Thank you, Sophie. It was a pleasure. Good luck with the report.
+
+Sophie: Thanks, bye.
+
+Kwame: Bye now.

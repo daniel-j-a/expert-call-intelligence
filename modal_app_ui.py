@@ -2,9 +2,10 @@
 Expert Insights on Modal (Tier 1 step 7).
 
   ui            the Streamlit app (search, review queue, ops dashboard) behind Google sign-in,
-                at https://<modal-workspace>--expert-intel-insights.modal.run. Refuses to start if
+                at https://<modal-workspace>--expert-insights.modal.run. Refuses to start if
                 sign-in isn't configured, so it can't be exposed without auth by mistake.
-                Scales to zero when idle (first visit after a quiet spell takes ~20-30 s).
+                Keeps one container warm (min_containers=1) so there is no cold start; this
+                bills around the clock.
   weekly_eval   the free retrieval eval every Monday 06:00 UTC; results go to eval_runs and
                 show on the ops dashboard.
 
@@ -15,9 +16,15 @@ Secrets (Modal):
 Deploy: modal deploy modal_app_ui.py
 """
 
+from pathlib import Path
+
 import modal
 
-APP_LABEL = "expert-intel-insights"
+HERE = Path(__file__).parent       # paths below don't depend on where `modal deploy` is run from
+
+APP_LABEL = "expert-insights"
+# Must match the redirect URI registered in the Google OAuth client (<URL>/oauth2callback);
+# if the Modal workspace or APP_LABEL changes, update the Google console too or sign-in fails.
 import os
 URL = f"https://{os.environ.get('MODAL_WORKSPACE', 'your-workspace')}--{APP_LABEL}.modal.run"
 
@@ -29,18 +36,20 @@ image = (
     # Authlib pinned to 1.6.5: from 1.6.6 set_state_data writes to the session even in cache mode,
     # and Streamlit passes session=None -> sign-in fails with "'NoneType' object does not support
     # item assignment" (2026-12-01).
-    .pip_install("streamlit==1.50.0", "Authlib==1.6.5", "anthropic==0.120.2", "supabase", "requests",
-                 "pandas", "jsonschema", "python-docx", "google-auth", "google-api-python-client")
-    .add_local_file("commodity_taxonomy.json", "/root/commodity_taxonomy.json")
-    .add_local_file("extraction_prompt.md", "/root/extraction_prompt.md")
-    .add_local_file("extraction_schema.json", "/root/extraction_schema.json")
-    .add_local_dir("scripts", "/root/scripts", ignore=["__pycache__", "*.pyc"])
+    .pip_install("streamlit==1.50.0", "Authlib==1.6.5", "anthropic==0.120.2", "supabase==2.31.0",
+                 "requests==2.32.5", "pandas==2.3.3", "jsonschema==4.25.1", "python-docx==1.2.0",
+                 "google-auth==2.50.0", "google-api-python-client==2.198.0", "pypdf==5.1.0", "openpyxl==3.1.5")
+    .add_local_file(str(HERE / "commodity_taxonomy.json"), "/root/commodity_taxonomy.json")
+    .add_local_file(str(HERE / "extraction_prompt.md"), "/root/extraction_prompt.md")
+    .add_local_file(str(HERE / "extraction_schema.json"), "/root/extraction_schema.json")
+    .add_local_dir(str(HERE / "scripts"), "/root/scripts", ignore=["__pycache__", "*.pyc"])
 )
 
 
 @app.function(image=image,
               secrets=[modal.Secret.from_name("expert-intel-tier1"), modal.Secret.from_name("expert-intel-app-auth")],
-              max_containers=1, scaledown_window=900, timeout=3600)
+              max_containers=1, min_containers=1, timeout=3600,
+              region="eu-west")     # next to the Supabase database: 80 ms per query instead of 350 ms from the US
 @modal.concurrent(max_inputs=50)
 @modal.web_server(8000, startup_timeout=120, label=APP_LABEL)
 def ui():
@@ -57,11 +66,13 @@ def ui():
         raise RuntimeError("ALLOWED_EMAILS is empty; nobody could sign in")
     os.environ.pop("DEMO_PASSWORD", None)
 
+    from ui_common import THEME_FLAGS
+
     subprocess.Popen(
-        ["streamlit", "run", "/root/scripts/app.py",
+        ["streamlit", "run", "/root/scripts/Expert_Insights.py",
          "--server.port", "8000", "--server.address", "0.0.0.0", "--server.headless", "true",
-         "--server.enableCORS", "false", "--server.enableXsrfProtection", "false",
-         "--browser.gatherUsageStats", "false"],
+         "--browser.gatherUsageStats", "false", "--client.toolbarMode", "viewer",   # no "Deploy" button
+         *THEME_FLAGS],
         cwd="/root")
 
 
@@ -70,8 +81,12 @@ def ui():
 def weekly_eval():
     import sys
     sys.path.insert(0, "/root/scripts")
-    sys.argv = ["eval_search_tier1", "--retrieval-only"]   # eval_rag must not need Claude
-    import eval_search_tier1 as ev
-    summary = ev.main()
+    import eval_search_tier1 as ev     # retrieval only (search + embeddings): makes no Claude calls
+    try:
+        summary = ev.main()
+    except Exception as e:             # leave a failed row so the gap shows on the ops dashboard
+        ev.save({"suite": "retrieval@tier1", "passed": 0, "total": 0, "ok": False,
+                 "metrics": {"error": f"{type(e).__name__}: {e}"[:500]}})
+        raise
     ev.save(summary)
     return {k: summary[k] for k in ("passed", "total", "ok")}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "D1",
+    "present": true,
+    "faithful": true,
+    "quote": "My view, and this is my own read, not an official number, is that the Ivory Coast 2025/26 cocoa crop will come in above 2 million tonnes."
+  },
+  {
+    "id": "D2",
+    "present": true,
+    "faithful": true,
+    "quote": "My personal view is that London cocoa futures will be above 6,000 pounds a tonne at the end of September 2026. That is what I am expecting, but I hold that loosely"
+  },
+  {
+    "id": "D3",
+    "present": true,
+    "faithful": false,
+    "quote": "Cooperative members will plant noticeably more new cocoa trees next season. The reason is the price..."
+  },
+  {
+    "id": "D4",
+    "present": true,
+    "faithful": true,
+    "quote": "For the mid-crop, arrivals could slow sharply in April, but only if the rains arrive late."
+  },
+  {
+    "id": "D5",
+    "present": true,
+    "faithful": true,
+    "quote": "Last season the cooperative union gave its buyers traceability data for all of its roughly 8,000 members."
+  },
+  {
+    "id": "D6",
+    "present": true,
+    "faithful": false,
+    "quote": "Yes, the new subsidy scheme for fertiliser has changed things a lot... Cheaper fertiliser from the new subsidy scheme is lifting yields on smallholder plots. I have seen this on the farms we work with."
+  }
+]
