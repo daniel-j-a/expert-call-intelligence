@@ -116,12 +116,16 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     cost_search = sum(float(s["answer_cost_usd"] or 0) for s in searches)
     per_transcript = [float(r["cost_usd"] or 0) for r in runs if r["agent"] in ("profile", "claims")]
 
+    # each item: (level, title, detail, links); a link is ("page", path, label), ("anchor", id, label) or ("url", url, label)
+    PIPE = ("anchor", "pipeline", "Pipeline")
     attention = []
     stuck = [t for t in trans if t["state"] in ("received", "converting", "extracting")
              and _ts(t["updated_at"]) < now - timedelta(hours=1)]
     if stuck:
         attention.append(("warning", f"{len(stuck)} transcript(s) stuck mid-pipeline for over an hour",
-                          ", ".join(t["legacy_interview_id"] or t["source_filename"] for t in stuck)))
+                          ", ".join(t["legacy_interview_id"] or t["source_filename"] for t in stuck)
+                          + ". Check Recent failed steps below; if nothing moves, drop the file into the Drive Inbox again.",
+                          [PIPE]))
     # Quarantine covers files rejected before a transcript row exists (e.g. unreadable), so it
     # comes from the pipeline runs (30 days), not from transcripts.state
     q_files = [r for r in latest.values() if r["state"] == "failed"
@@ -130,18 +134,23 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     if q_files:
         attention.append(("warning", f"{len(q_files)} file(s) sent to Quarantine in the last 30 days",
                           "; ".join((r["error"] or "")[13:110] for r in q_files[:3])
-                          + ". Fix and re-upload, or delete from the Quarantine folder."))
+                          + ". In Google Drive: open the Quarantine folder, fix the file, and move it back to the Inbox (or delete it).",
+                          [PIPE]))
     if retrying:
         attention.append(("warning", f"{len(retrying)} file(s) failing and waiting to retry",
-                          (retrying[-1]["error"] or "")[:160]))
+                          (retrying[-1]["error"] or "")[:160]
+                          + ". Retries automatically every 15 min; if it keeps failing, see Recent failed steps below.",
+                          [PIPE]))
     fallback = [s for s in searches if "failed" in (s["search_path"] or "")]
     if fallback:
         attention.append(("warning", f"{len(fallback)} search(es) ran keyword-only because vector search failed",
-                          "Usually the Voyage rate limit; add a payment method in Voyage to lift it."))
+                          "Usually the Voyage rate limit. In the Voyage dashboard, add a payment method under Billing to lift it.",
+                          [("url", "https://dashboard.voyageai.com/", "Voyage dashboard"), ("anchor", "search-health-30-days", "Search health")]))
     old_q = [q for q in open_q if _ts(q["opened_at"]) < now - timedelta(days=7)]
     if old_q:
         attention.append(("info", f"{len(old_q)} review item(s) open for more than 7 days",
-                          "Oldest opened " + min(q["opened_at"] for q in old_q)[:10]))
+                          "Oldest opened " + min(q["opened_at"] for q in old_q)[:10],
+                          [("page", "pages/1_Review_queue.py", "Review queue")]))
     try:
         resolutions = {r["claim_id"]: r for r in _all(db.table("claim_resolutions").select(
             "claim_id,outcome,score,beat_baseline,review_state"))}
@@ -152,10 +161,12 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     ready = [c for c in overdue if c["review_state"] == "accepted" and c["horizon_source"] in ("stated", "confirmed")]
     if ready:
         attention.append(("warning", f"{len(ready)} confirmed forecast(s) past their horizon, waiting for an outcome",
-                          "Record them on the Forecast outcomes page."))
+                          "Record them on the Forecasts page: check against public data where available, or record the outcome by hand.",
+                          [("page", "pages/3_Forecast_outcomes.py", "Forecasts")]))
     if len(overdue) > len(ready):
         attention.append(("info", f"{len(overdue) - len(ready)} forecast(s) past their horizon but not confirmed",
-                          "Accept them and confirm the horizon in the review queue before they can be scored."))
+                          "Accept them and confirm the horizon in the review queue before they can be scored.",
+                          [("page", "pages/1_Review_queue.py", "Review queue")]))
     try:
         evals = db.table("eval_runs").select("suite,passed,total,ok,metrics,run_at") \
             .order("run_at", desc=True).limit(10).execute().data
@@ -164,14 +175,19 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     last_eval = evals[0] if evals else None
     if last_eval and not last_eval["ok"]:
         attention.append(("warning", f"Retrieval eval below the bar: {last_eval['passed']}/{last_eval['total']} questions pass",
-                          f"Run {last_eval['run_at'][:10]}. See the per-question results under Search health."))
+                          f"Run {last_eval['run_at'][:10]}. See the per-question results under Weekly retrieval eval.",
+                          [("anchor", "weekly-retrieval-eval", "Weekly eval")]))
     elif not last_eval or _ts(last_eval["run_at"]) < now - timedelta(days=8):
         attention.append(("info", "No retrieval eval in the last 8 days",
-                          "The weekly eval runs on Modal on Mondays; check the expert-intel-app logs."))
+                          "The weekly eval runs on Modal on Mondays. In Modal (Apps → expert-intel-app), open the logs for the weekly_eval run, "
+                          "or run a custom question here to test search now.",
+                          [("url", "https://modal.com/apps", "Modal logs"),
+                           ("anchor", "weekly-retrieval-eval", "Weekly eval")]))
     open_contra = [l for l in links if l["kind"] == "contradicts" and l["review_state"] == "pending"]
     if open_contra:
         attention.append(("info", f"{len(open_contra)} disagreement(s) between experts waiting for review",
-                          "Real ones are leads for an Opinion Note or a follow-up call. See the Disagreements page."))
+                          "Real ones are leads for an Opinion Note or a follow-up call. Open them on the Disagreements page.",
+                          [("page", "pages/4_Disagreements.py", "Disagreements")]))
     try:                                  # scheduled calls whose date passed with no transcript (tier1_experts.sql)
         sched = _all(db.table("engagements").select("id,kind,status,call_date,scheduled_at").eq("status", "scheduled"))
         who = {}
@@ -190,7 +206,8 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
     if late:
         attention.append(("warning", f"{len(late)} past call(s) still marked scheduled, with no transcript",
                           "Upload the transcript to the Drive Inbox, or mark the call completed, cancelled or no-show "
-                          "on the expert's profile (Experts page)."))
+                          "on the expert's profile (Experts page).",
+                          [("page", "pages/5_Experts.py", "Experts")]))
     try:
         from triangulate import unchecked
         n_unchecked = len(unchecked(db))
@@ -200,9 +217,11 @@ def collect(db, include_synthetic=False, today=None, synthetic_only=False):
         attention.append(("warning" if n_unchecked > 80 else "info",
                           f"{n_unchecked} claim(s) not yet checked for disagreements",
                           "Checked automatically after each Drive run (every 15 min, up to 80 claims a run). "
-                          "If this number doesn't fall, look at Recent failed steps (step: triangulation)."))
+                          "If this number doesn't fall, look at Recent failed steps (step: triangulation).",
+                          [PIPE]))
     attention.append(("info", "No redaction step (internal prototype)",
-                      "Client names stay in transcripts. Required before anything is client-facing (spec §14)."))
+                      "Client names stay in transcripts. Required before anything is client-facing (spec §14). "
+                      "Outside the app: see docs/client_name_clearing_plan.md.", []))
 
     return {
         "overview": {

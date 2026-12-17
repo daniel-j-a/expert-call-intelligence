@@ -65,9 +65,15 @@ if att:
     with st.container(border=True):
         st.markdown(f"**Needs attention** · {n_warn} warning{'' if n_warn == 1 else 's'}, "
                     f"{n_note} note{'' if n_note == 1 else 's'}")
-        st.markdown(esc("  \n".join(
-            f"{':orange[:material/warning:]' if level == 'warning' else ':blue[:material/info:]'} **{title}** · :gray[{detail}]"
-            for level, title, detail in att)))
+        for level, title, detail, links in att:
+            t, k = st.columns([7, 2])
+            t.markdown(esc(f"{':orange[:material/warning:]' if level == 'warning' else ':blue[:material/info:]'} "
+                           f"**{title}** · :gray[{detail}]"))
+            for kind, target, label in links:
+                if kind == "page":
+                    k.page_link(target, label=label, icon=":material/arrow_forward:")
+                else:                       # anchor on this page, or an outside site
+                    k.markdown(f"[{label} {'↗' if kind == 'url' else '↓'}]({target if kind == 'url' else '#' + target})")
 
 left, right = st.columns([3, 2])
 

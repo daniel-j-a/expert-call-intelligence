@@ -131,7 +131,7 @@ if not expert_id:
     g1, g2, g3, g4 = st.columns(4)
     counsel_only = g1.checkbox("Open to Counsel only")
     gaps_only = g2.checkbox("With expertise gaps")
-    show_disc = g3.checkbox("Include discovery-only interviewees", help="People we interviewed for customer research only.")
+    show_disc = False if demo else g3.checkbox("Include discovery-only interviewees", help="People we interviewed for customer research only.")
     show_dnu = g4.checkbox("Include do-not-use")
 
     want = [X.descendants(N, nid) for nid in pick]

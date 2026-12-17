@@ -55,7 +55,7 @@ gate("VOYAGE_API_KEY", "ANTHROPIC_API_KEY", "SUPABASE_SECRET_KEY")
 demo = demo_mode()
 st.session_state.setdefault("history", [])
 
-include_discovery = st.toggle(
+include_discovery = False if demo else st.toggle(      # the demo data has no discovery calls to include
     "Include discovery-call interviewees",
     help="Off: only people interviewed as subject-matter experts. On: also potential clients "
          "interviewed about how they buy research (their commodity interest isn't expertise).")
